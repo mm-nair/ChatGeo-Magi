@@ -1,8 +1,13 @@
 import argparse
+import csv
 import hashlib
 import json
 from pathlib import Path
 import time
+
+import numpy as np
+
+from benchmark_metrics import bootstrap, write_csv
 
 JUDGE_INSTRUCTIONS = (
     "You are an independent scientific factuality judge evaluating a geomagnetic question-answering system.\n"
@@ -186,6 +191,119 @@ def run_calibration(client, model: str, seed: int):
     return results
 
 
+def condition_summary(scores, empties, retriever_calls):
+    scores = np.asarray(scores, dtype=float)
+    low, high = bootstrap(scores)
+    quartiles = np.percentile(scores, [25, 75])
+    return {
+        "n": len(scores),
+        "mean": round(float(scores.mean()), 4),
+        "sd": round(float(scores.std(ddof=1)), 4),
+        "median": round(float(np.median(scores)), 4),
+        "iqr": round(float(quartiles[1] - quartiles[0]), 4),
+        "ci95_low": round(low, 4),
+        "ci95_high": round(high, 4),
+        "exact_1_0_count": int((scores == 1.0).sum()),
+        "empty_count": int(sum(empties)),
+        "questions_calling_retriever": int(sum(calls > 0 for calls in retriever_calls)),
+        "total_retriever_calls": int(sum(retriever_calls)),
+    }
+
+
+def paired_summary(first, second, empty_pairs):
+    differences = np.asarray(second, dtype=float) - np.asarray(first, dtype=float)
+    low, high = bootstrap(differences)
+    nonempty = differences[~np.asarray(empty_pairs)]
+    nonempty_low, nonempty_high = bootstrap(nonempty) if len(nonempty) else (None, None)
+    return {
+        "n": len(differences),
+        "mean_diff": round(float(differences.mean()), 4),
+        "ci95_low": round(low, 4),
+        "ci95_high": round(high, 4),
+        "improved_count": int((differences > 1e-9).sum()),
+        "unchanged_count": int((np.abs(differences) <= 1e-9).sum()),
+        "worsened_count": int((differences < -1e-9).sum()),
+        "nonempty_n": len(nonempty),
+        "nonempty_mean_diff": round(float(nonempty.mean()), 4) if len(nonempty) else None,
+        "nonempty_ci95_low": None if nonempty_low is None else round(nonempty_low, 4),
+        "nonempty_ci95_high": None if nonempty_high is None else round(nonempty_high, 4),
+    }
+
+
+def write_rag_results(results_dir, all_results, metadata, benchmark_path, traces_dir):
+    results_dir = Path(results_dir)
+    benchmark = json.loads(Path(benchmark_path).read_text())
+    scores = {(row["condition"], row["id"]): row for row in all_results}
+    retrieval_hits = {}
+    retrieval_path = results_dir / "retrieval_per_question.csv"
+    if retrieval_path.is_file():
+        with retrieval_path.open(newline="", encoding="utf-8") as stream:
+            retrieval_hits = {row["id"]: row["hit_at_4"] for row in csv.DictReader(stream)}
+    question_rows = []
+    for item in benchmark:
+        no_rag, rag = scores[("no_rag", item["id"])], scores[("rag_15doc", item["id"])]
+        calls = {}
+        for condition, source in (("no_rag", "no_rag"), ("rag_15doc", "rag")):
+            trace = json.loads((Path(traces_dir) / f"{item['id']}_{source}.json").read_text())
+            calls[condition] = sum(call["name"] == "retrieve_geomag_docs" for call in trace["calls"])
+        question_rows.append(
+            {
+                "id": item["id"],
+                "source_document": item["source_document"],
+                "topic": item.get("topic", ""),
+                "question": item["question"],
+                "expanded_15doc_stella_s2p_hit4": retrieval_hits.get(item["id"], ""),
+                "no_rag_score_gpt4omini": no_rag["score"],
+                "rag_15doc_score_gpt4omini": rag["score"],
+                "diff_15doc_minus_norag_gpt4omini": round(rag["score"] - no_rag["score"], 4),
+                "no_rag_empty": no_rag["empty_response"],
+                "rag_15doc_empty": rag["empty_response"],
+                "no_rag_retriever_calls": calls["no_rag"],
+                "rag_15doc_retriever_calls": calls["rag_15doc"],
+                "no_rag_reason_gpt4omini": no_rag["reason"],
+                "rag_15doc_reason_gpt4omini": rag["reason"],
+            }
+        )
+    subset = {"subset": f"all_{len(question_rows)}_questions", "n": len(question_rows), "judge_model": ", ".join(metadata["returned_models"])}
+    for condition in ("no_rag", "rag_15doc"):
+        key = "no_rag" if condition == "no_rag" else "rag_15doc_corrected"
+        subset[key] = condition_summary(
+            [row[f"{condition}_score_gpt4omini"] for row in question_rows],
+            [row[f"{condition}_empty"] for row in question_rows],
+            [row[f"{condition}_retriever_calls"] for row in question_rows],
+        )
+    subset["paired_15doc_minus_no_rag"] = paired_summary(
+        [row["no_rag_score_gpt4omini"] for row in question_rows],
+        [row["rag_15doc_score_gpt4omini"] for row in question_rows],
+        [row["no_rag_empty"] or row["rag_15doc_empty"] for row in question_rows],
+    )
+    summary = {"primary_openai_judge": {subset["subset"]: subset, "judge_metadata": metadata}}
+    (results_dir / "rag_statistical_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    write_csv(results_dir / "rag_question_scores.csv", question_rows)
+    paired = subset["paired_15doc_minus_no_rag"]
+    labels = {"no_rag": "No RAG (Parametric Baseline)", "rag_15doc_corrected": "15-Doc Full-Corpus RAG (stella_s2p_cosine)"}
+    model_rows = []
+    for key, label in labels.items():
+        is_rag = key != "no_rag"
+        model_rows.append(
+            {
+                "judge": subset["judge_model"],
+                "subset": subset["subset"],
+                "condition_code": key,
+                "condition_label": label,
+                **subset[key],
+                "paired_diff_vs_no_rag": paired["mean_diff"] if is_rag else 0.0,
+                "paired_diff_ci95_low": paired["ci95_low"] if is_rag else "",
+                "paired_diff_ci95_high": paired["ci95_high"] if is_rag else "",
+                "improved_vs_no_rag": paired["improved_count"] if is_rag else "",
+                "unchanged_vs_no_rag": paired["unchanged_count"] if is_rag else "",
+                "worsened_vs_no_rag": paired["worsened_count"] if is_rag else "",
+            }
+        )
+    write_csv(results_dir / "rag_model_scores.csv", model_rows)
+    return summary
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Evaluate public-corpus answers using reference-aware OpenAI GPT-4o-mini judging."
@@ -203,7 +321,12 @@ def main():
         type=Path,
         required=True,
     )
+    parser.add_argument("--results-dir", type=Path, default=None)
+    parser.add_argument("--benchmark", type=Path, default=None)
+    parser.add_argument("--traces", type=Path, default=None)
     args = parser.parse_args()
+    if args.results_dir and not (args.benchmark and args.traces):
+        parser.error("--results-dir requires --benchmark and --traces")
     args.output.mkdir(parents=True, exist_ok=True)
 
     try:
@@ -331,6 +454,8 @@ def main():
     }
     (args.output / "metadata.json").write_text(json.dumps(summary_meta, indent=2))
     (args.output / "all_scores.json").write_text(json.dumps(all_results, indent=2))
+    if args.results_dir:
+        write_rag_results(args.results_dir, all_results, summary_meta, args.benchmark, args.traces)
     print(
         f"Completed {len(all_results)} evaluations. Total tokens: {grand_prompt + grand_completion}, est. cost: ${estimated_cost_usd:.4f}",
         flush=True,

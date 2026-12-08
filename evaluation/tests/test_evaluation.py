@@ -127,7 +127,7 @@ class EvaluationTests(unittest.TestCase):
         FakeChroma.stores.clear()
 
     def test_original_headerless_goldens(self):
-        self.assertEqual(len(load_goldens(ROOT / "evaluation/goldens.csv")), 25)
+        self.assertEqual(len(load_goldens(ROOT / "evaluation/archive/benchmark_v1_25q/goldens.csv")), 25)
 
     def test_duplicate_goldens_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -445,7 +445,7 @@ class EvaluationTests(unittest.TestCase):
             self.assertEqual(chunks_a[0].metadata["chunk_id"], expected_id)
             self.assertEqual(chunks_b[0].metadata["chunk_id"], expected_id)
 
-        bench_dir = ROOT / "evaluation/benchmarks"
+        bench_dir = ROOT / "evaluation/archive/benchmark_v1_25q/benchmarks"
         benchmarks = {
             name: json.loads((bench_dir / name).read_text(encoding="utf-8"))
             for name in (
@@ -850,8 +850,8 @@ class EvaluationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify_reusable_no_rag(reuse_dir, args_bad, hashes)
 
-    def test_published_results_match_manuscript_statistics(self):
-        results_dir = ROOT / "evaluation/results"
+    def test_archived_25_question_results_statistics(self):
+        results_dir = ROOT / "evaluation/archive/benchmark_v1_25q/results"
 
         with (results_dir / "retrieval_summary.csv").open() as handle:
             ret_rows = {r["run_id"]: r for r in csv.DictReader(handle)}
@@ -889,18 +889,65 @@ class EvaluationTests(unittest.TestCase):
         ci = [round(v, 3) for v in bootstrap(diffs, seed=20261115, resamples=100000)]
         self.assertEqual(ci, [0.024, 0.224])
 
-        tool_stats = json.loads((results_dir / "tool_summary.json").read_text())
+        tool_stats = json.loads((ROOT / "evaluation/results/tool_summary.json").read_text())
         self.assertEqual(tool_stats["tool_selection"]["passed"], 16)
         self.assertEqual(tool_stats["tool_selection"]["n"], 16)
         self.assertEqual(tool_stats["tool_numerical_agreement"]["passed"], 16)
         self.assertEqual(tool_stats["parameters_and_order"]["passed"], 12)
         self.assertEqual(tool_stats["execution"]["passed"], 16)
-        with (results_dir / "tool_per_question.csv").open() as handle:
+        with (ROOT / "evaluation/results/tool_per_question.csv").open() as handle:
             tool_rows = list(csv.DictReader(handle))
         self.assertEqual(sum(row["execution"] == "True" for row in tool_rows), 16)
         self.assertEqual(sum(row["parameters_and_order"] == "True" for row in tool_rows), 12)
         self.assertEqual(tool_stats["invalid_request_handling"]["passed"], 3)
         self.assertEqual(tool_stats["invalid_request_handling"]["n"], 4)
+
+    def test_balanced_50_question_results_statistics(self):
+        results_dir = ROOT / "evaluation/results"
+        benchmark = json.loads((ROOT / "evaluation/benchmarks/retrieval.json").read_text())
+        self.assertEqual(len(benchmark), 50)
+        self.assertEqual(len({item["question"] for item in benchmark}), 50)
+        self.assertEqual(len(load_goldens(ROOT / "evaluation/goldens.csv")), 50)
+        sources = {item["source_document"] for item in benchmark}
+        self.assertEqual(len(sources), 15)
+        self.assertLessEqual(
+            max(sum(item["source_document"] == source for item in benchmark) for source in sources), 6
+        )
+        for item in benchmark:
+            self.assertIn(item["source_chunk_id"], item["relevant_chunk_ids"])
+            self.assertNotEqual(item["verification_status"], "human_verified")
+
+        with (results_dir / "retrieval_summary.csv").open() as handle:
+            retrieval = list(csv.DictReader(handle))
+        self.assertEqual(len(retrieval), 1)
+        self.assertEqual(int(retrieval[0]["scored_questions"]), 50)
+        self.assertEqual(int(retrieval[0]["hits_at_4"]), 40)
+        with (results_dir / "retrieval_per_question.csv").open() as handle:
+            self.assertEqual(sum(int(row["hit_at_4"]) for row in csv.DictReader(handle)), 40)
+
+        rag_stats = json.loads((results_dir / "rag_statistical_summary.json").read_text())[
+            "primary_openai_judge"
+        ]["all_50_questions"]
+        self.assertAlmostEqual(rag_stats["no_rag"]["mean"], 0.682, places=6)
+        self.assertAlmostEqual(rag_stats["rag_15doc_corrected"]["mean"], 0.836, places=6)
+        comparison = rag_stats["paired_15doc_minus_no_rag"]
+        self.assertAlmostEqual(comparison["mean_diff"], 0.154, places=6)
+        self.assertEqual([comparison["ci95_low"], comparison["ci95_high"]], [0.058, 0.256])
+        self.assertEqual(
+            (comparison["improved_count"], comparison["unchanged_count"], comparison["worsened_count"]),
+            (25, 13, 12),
+        )
+
+        with (results_dir / "rag_question_scores.csv").open() as handle:
+            question_rows = list(csv.DictReader(handle))
+        self.assertEqual(len(question_rows), 50)
+        differences = [
+            float(row["rag_15doc_score_gpt4omini"]) - float(row["no_rag_score_gpt4omini"])
+            for row in question_rows
+        ]
+        self.assertAlmostEqual(sum(differences) / len(differences), 0.154, places=6)
+        interval = [round(value, 3) for value in bootstrap(differences, seed=20261115, resamples=100000)]
+        self.assertEqual(interval, [0.058, 0.256])
 
     def test_plots_generate_offline_without_api_keys(self):
         import os

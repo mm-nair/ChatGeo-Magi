@@ -20,6 +20,17 @@ def chunk_identifier(text, metadata):
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
 
+def document_chunk_id(document):
+    return document.metadata.get("chunk_id") or chunk_identifier(
+        document.page_content,
+        {
+            "source_file": Path(document.metadata.get("source", "")).name,
+            "page": document.metadata.get("page"),
+            "start_index": document.metadata.get("start_index"),
+        },
+    )
+
+
 def _resolve_entry_path(entry, manifest_dir: Path, data_dir=None) -> Path:
     raw_path = entry.get("path") or entry.get("filename")
     if not raw_path:

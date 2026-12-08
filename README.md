@@ -21,7 +21,8 @@ For the web interface, use `streamlit run cgmwebsite.py`.
 ## Evaluation Data
 
 - [Results](evaluation/results/): retrieval, RAG/no-RAG, tool-calling, and London case-study results, including [experimental settings](evaluation/results/experimental_configuration.json).
-- [Benchmarks](evaluation/benchmarks/) and [reference answers](evaluation/goldens.csv): questions, source annotations, and NOAA reference values.
+- [Benchmarks](evaluation/benchmarks/) and [reference answers](evaluation/goldens.csv): one balanced 50-question benchmark drawn from all 15 public corpus documents (at most 6 per document), used for both retrieval Hit@4 and RAG/no-RAG correctness, plus NOAA reference values. Questions, answers, and relevant chunks were generated and checked by GPT-4.1 ([`goldens.py`](evaluation/goldens.py)) and are not expert-verified.
+- [Archive](evaluation/archive/benchmark_v1_25q/): the earlier 25-question and 14-question held-out benchmarks, their results, and figures, kept for reference.
 - [Figures](evaluation/plot_outputs/): publication figures in PDF and PNG formats.
 - [Historical email experiment](evaluation/legacy_email_experiment/): original email/no-email outputs. Publication permission for email-derived text remains subject to author/NOAA review.
 

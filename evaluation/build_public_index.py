@@ -14,6 +14,7 @@ from agentic.config import RETRIEVAL_PRESETS
 from benchmark_metrics import retrieval_metrics, write_csv
 from public_retrieval import (
     build_config_for_preset,
+    document_chunk_id,
     load_public_chunks,
     open_retriever,
     validate_manifest,
@@ -113,7 +114,7 @@ def evaluate_retrieval(
         docs = retriever.invoke(item["question"])
         retrieved = [
             {
-                "chunk_id": doc.metadata["chunk_id"],
+                "chunk_id": document_chunk_id(doc),
                 "source": doc.metadata.get("source_file")
                 or Path(doc.metadata.get("source", "")).name,
                 "page": doc.metadata.get("page"),
@@ -193,6 +194,46 @@ def evaluate_retrieval(
     return rows, summary
 
 
+def write_retrieval_results(results_dir, benchmark_path, output_path, summary):
+    benchmark = {item["id"]: item for item in json.loads(Path(benchmark_path).read_text())}
+    traces = json.loads((Path(output_path) / "traces.json").read_text())
+    write_csv(
+        Path(results_dir) / "retrieval_summary.csv",
+        [
+            {
+                "run_id": f"expanded_{summary['preset']}_{summary['total_questions']}q",
+                "corpus": "expanded_15_doc_8863_chunks",
+                "benchmark": f"balanced_{summary['total_questions']}q",
+                "preset": summary["preset"],
+                "k": summary["k"],
+                "scored_questions": summary["scored_questions"],
+                "hits_at_4": summary["hits_at_4"],
+                "hit_at_4": round(summary["hit_at_4"], 4),
+                "recall_at_4": round(summary["recall_at_4"], 4),
+                "precision_at_4": round(summary["precision_at_4"], 4),
+                "unique_chunks_scored": summary["unique_chunks_scored"],
+                "max_chunk_frequency_scored": summary["max_chunk_frequency_scored"],
+            }
+        ],
+    )
+    write_csv(
+        Path(results_dir) / "retrieval_per_question.csv",
+        [
+            {
+                "id": trace["id"],
+                "source_document": benchmark[trace["id"]]["source_document"],
+                "topic": benchmark[trace["id"]].get("topic", ""),
+                "question": trace["question"],
+                "relevant_chunks": len(benchmark[trace["id"]]["relevant_chunk_ids"]),
+                "hit_at_4": trace["metrics"]["hit_at_4"],
+                "recall_at_4": trace["metrics"]["recall_at_4"],
+                "top_sources": "; ".join(f"{item['source']}:p{(item['page'] or 0) + 1}" for item in trace["retrieved"]),
+            }
+            for trace in traces
+        ],
+    )
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Build a public-corpus Chroma index and evaluate top-k retrieval."
@@ -217,6 +258,7 @@ if __name__ == "__main__":
         default=ROOT / "evaluation/benchmarks/retrieval.json",
     )
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--results-dir", type=Path, default=None)
     parser.add_argument("--skip-build", action="store_true")
     parser.add_argument("--overwrite-index", action="store_true")
     args = parser.parse_args()
@@ -241,4 +283,6 @@ if __name__ == "__main__":
         k=args.k,
         data_dir=args.data_dir,
     )
+    if args.results_dir:
+        write_retrieval_results(args.results_dir, args.benchmark, args.output, summary)
     print(json.dumps(summary, indent=2))

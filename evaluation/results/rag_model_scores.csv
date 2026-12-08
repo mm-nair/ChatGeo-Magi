@@ -1,0 +1,3 @@
+judge,subset,condition_code,condition_label,n,mean,sd,median,iqr,ci95_low,ci95_high,exact_1_0_count,empty_count,questions_calling_retriever,total_retriever_calls,paired_diff_vs_no_rag,paired_diff_ci95_low,paired_diff_ci95_high,improved_vs_no_rag,unchanged_vs_no_rag,worsened_vs_no_rag
+gpt-4o-mini-2024-07-18,all_50_questions,no_rag,No RAG (Parametric Baseline),50,0.682,0.3115,0.8,0.4,0.594,0.764,7,5,0,0,0.0,,,,,
+gpt-4o-mini-2024-07-18,all_50_questions,rag_15doc_corrected,15-Doc Full-Corpus RAG (stella_s2p_cosine),50,0.836,0.2202,0.9,0.2,0.77,0.892,16,2,31,31,0.154,0.058,0.256,25,13,12

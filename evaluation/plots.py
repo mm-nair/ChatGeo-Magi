@@ -70,28 +70,15 @@ def save_figure(fig, output_stem: Path, export_png: bool = True):
 
 def plot_retrieval(results_dir: Path = RESULTS_DIR, output_dir: Path = OUTPUT_DIR, export_png: bool = True):
     apply_style()
-    summary_rows = {
-        row["run_id"]: row
-        for row in read_csv_rows(Path(results_dir) / "retrieval_summary.csv")
-    }
-
-    full15 = summary_rows["expanded_stella_s2p_cosine_full25"]
-    held15 = summary_rows["expanded_stella_s2p_cosine_heldout14"]
+    overall = read_csv_rows(Path(results_dir) / "retrieval_summary.csv")[0]
 
     entries = [
         (
-            f"Primary (n={int(full15['scored_questions'])})",
-            int(full15["hits_at_4"]),
-            int(full15["scored_questions"]),
-            float(full15["hit_at_4"]) * 100.0,
+            f"All questions (n={int(overall['scored_questions'])})",
+            int(overall["hits_at_4"]),
+            int(overall["scored_questions"]),
+            float(overall["hit_at_4"]) * 100.0,
             COLORS["navy"],
-        ),
-        (
-            f"Held-out (n={int(held15['scored_questions'])})",
-            int(held15["hits_at_4"]),
-            int(held15["scored_questions"]),
-            float(held15["hit_at_4"]) * 100.0,
-            COLORS["teal"],
         ),
     ]
 
@@ -101,7 +88,7 @@ def plot_retrieval(results_dir: Path = RESULTS_DIR, output_dir: Path = OUTPUT_DI
     colors = [item[4] for item in entries]
 
     ax.set_axisbelow(True)
-    bars = ax.bar(x, rates, width=0.5, color=colors)
+    bars = ax.bar(x, rates, width=0.4, color=colors)
     for bar, (_, hits, total, rate, _) in zip(bars, entries):
         ax.text(
             bar.get_x() + bar.get_width() / 2.0,
@@ -114,7 +101,7 @@ def plot_retrieval(results_dir: Path = RESULTS_DIR, output_dir: Path = OUTPUT_DI
             color="#222222",
         )
 
-    ax.set_xlim(-0.55, 1.55)
+    ax.set_xlim(-0.6, 0.6)
     ax.set_ylim(0, 100)
     ax.set_yticks([0, 20, 40, 60, 80, 100])
     ax.set_xticks(x)
@@ -127,15 +114,16 @@ def plot_retrieval(results_dir: Path = RESULTS_DIR, output_dir: Path = OUTPUT_DI
 
 def plot_rag_comparison(results_dir: Path = RESULTS_DIR, output_dir: Path = OUTPUT_DIR, export_png: bool = True):
     apply_style()
-    s_all25 = json.loads(
+    judged = json.loads(
         (Path(results_dir) / "rag_statistical_summary.json").read_text(encoding="utf-8")
-    )["primary_openai_judge"]["all_25_questions"]
+    )["primary_openai_judge"]
+    all_questions_summary = next(value for key, value in judged.items() if key.startswith("all_"))
 
     conditions = [
-        ("No RAG", s_all25["no_rag"], COLORS["navy"]),
-        ("15-doc RAG", s_all25["rag_15doc_corrected"], COLORS["teal"]),
+        ("No RAG", all_questions_summary["no_rag"], COLORS["navy"]),
+        ("15-doc RAG", all_questions_summary["rag_15doc_corrected"], COLORS["teal"]),
     ]
-    paired = s_all25["paired_15doc_minus_no_rag"]
+    paired = all_questions_summary["paired_15doc_minus_no_rag"]
 
     fig, ax = plt.subplots(figsize=FIGSIZE_RAG, layout="constrained")
     x = np.arange(len(conditions))
@@ -227,7 +215,8 @@ def plot_question_differences(results_dir: Path = RESULTS_DIR, output_dir: Path 
                 f"{d:+.1f}",
                 ha="center",
                 va="bottom" if d > 0 else "top",
-                fontsize=FONT_SIZE - 2.0,
+                rotation=90,
+                fontsize=FONT_SIZE - 2.5,
                 fontweight="bold",
                 color="#222222",
             )
@@ -238,10 +227,11 @@ def plot_question_differences(results_dir: Path = RESULTS_DIR, output_dir: Path 
     ]
 
     ax.set_xlim(-0.7, len(qids) - 0.3)
-    ax.set_ylim(-0.46, 1.16)
-    ax.set_yticks([-0.4, -0.2, 0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
+    lowest_tick = min(-0.4, np.floor(min(diffs_15_nr) / 0.2) * 0.2)
+    ax.set_ylim(lowest_tick - 0.22, 1.3)
+    ax.set_yticks(np.arange(lowest_tick, 1.0001, 0.2))
     ax.set_xticks(xq)
-    ax.set_xticklabels(qids, fontsize=FONT_SIZE - 1.5)
+    ax.set_xticklabels(qids, fontsize=FONT_SIZE - 1.5, rotation=90)
     ax.set_xlabel("Question")
     ax.set_ylabel("Score diff (15-doc RAG & No RAG)")
     ax.grid(axis="y", linestyle="--", alpha=0.35)
