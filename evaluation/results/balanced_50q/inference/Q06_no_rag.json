@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "The Sun\u2019s outer layers are a hot, ionised plasma that behaves like a **high\u2011conductivity fluid**.  \nBecause the electrical conductivity is so large (resistivity is essentially zero on the scales of interest), the magnetic field is **\u201cfrozen\u2011in\u201d** to the plasma: the field lines move with the fluid rather than slipping through it.  \n\nThis frozen\u2011in condition is a direct consequence of the plasma\u2019s conductivity. In ideal magnetohydrodynamics (MHD) the induction equation reduces to\n\n\\[\n\\frac{\\partial \\mathbf{B}}{\\partial t}= \\nabla \\times (\\mathbf{v}\\times\\mathbf{B}),\n\\]\n\nwhich shows that the magnetic field is advected by the velocity field \\(\\mathbf{v}\\). The high conductivity ensures that the diffusion term \\(\\eta\\nabla^2\\mathbf{B}\\) (with \\(\\eta\\) the magnetic diffusivity) is negligible, so the field lines are effectively \u201ccarried along\u201d by the convective motions.\n\nWhen a conductive gas moves through a magnetic field, an **electric field** is induced in the plasma. In the ideal MHD limit the electric field in the plasma\u2019s rest frame is\n\n\\[\n\\mathbf{E} = -\\,\\mathbf{v}\\times\\mathbf{B},\n\\]\n\nwhich is the motional electromotive force. Thus, the same property that locks the magnetic field to the plasma (high conductivity) also produces electric fields whenever the plasma moves relative to the magnetic field. These electric fields are essential for driving currents, heating, and the dynamo processes that sustain the Sun\u2019s magnetic activity.",
+  "messages": [
+    {
+      "content": "What physical property of the Sun enables the magnetic fields to be carried along with the convective motions, and how does this relate to the presence of electric fields in the moving gas?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "5572f0a8-617c-44c4-b647-ae5fca3c64ea",
+      "example": false
+    },
+    {
+      "content": "The Sun\u2019s outer layers are a hot, ionised plasma that behaves like a **high\u2011conductivity fluid**.  \nBecause the electrical conductivity is so large (resistivity is essentially zero on the scales of interest), the magnetic field is **\u201cfrozen\u2011in\u201d** to the plasma: the field lines move with the fluid rather than slipping through it.  \n\nThis frozen\u2011in condition is a direct consequence of the plasma\u2019s conductivity. In ideal magnetohydrodynamics (MHD) the induction equation reduces to\n\n\\[\n\\frac{\\partial \\mathbf{B}}{\\partial t}= \\nabla \\times (\\mathbf{v}\\times\\mathbf{B}),\n\\]\n\nwhich shows that the magnetic field is advected by the velocity field \\(\\mathbf{v}\\). The high conductivity ensures that the diffusion term \\(\\eta\\nabla^2\\mathbf{B}\\) (with \\(\\eta\\) the magnetic diffusivity) is negligible, so the field lines are effectively \u201ccarried along\u201d by the convective motions.\n\nWhen a conductive gas moves through a magnetic field, an **electric field** is induced in the plasma. In the ideal MHD limit the electric field in the plasma\u2019s rest frame is\n\n\\[\n\\mathbf{E} = -\\,\\mathbf{v}\\times\\mathbf{B},\n\\]\n\nwhich is the motional electromotive force. Thus, the same property that locks the magnetic field to the plasma (high conductivity) also produces electric fields whenever the plasma moves relative to the magnetic field. These electric fields are essential for driving currents, heating, and the dynamo processes that sustain the Sun\u2019s magnetic activity.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:20:52.410822262Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4378343965,
+        "load_duration": 275284819,
+        "prompt_eval_count": 1341,
+        "prompt_eval_duration": 324952698,
+        "eval_count": 505,
+        "eval_duration": 3421362315,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--0cbbb218-41ed-4220-8c18-4c1570d6951f-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1341,
+        "output_tokens": 505,
+        "total_tokens": 1846
+      }
+    }
+  ],
+  "id": "Q06",
+  "condition": "no_rag",
+  "question": "What physical property of the Sun enables the magnetic fields to be carried along with the convective motions, and how does this relate to the presence of electric fields in the moving gas?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

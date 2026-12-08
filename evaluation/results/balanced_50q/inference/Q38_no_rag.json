@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Using inclination to estimate geomagnetic latitude**\n\nThe magnetic inclination \\(I\\) (the angle between the magnetic field vector and the horizontal plane) is a direct observable that can be inverted to give the geomagnetic latitude \\(\\lambda\\) (the latitude measured from the magnetic dipole axis).  \nFor a *pure dipole* field the relationship is exact; for the real Earth it is an approximation that is still useful for many practical purposes (e.g., navigation, mapping, and geomagnetic studies).\n\n---\n\n### 1.  Dipole geometry\n\nIn a centered dipole the magnetic field lines are described by\n\n\\[\n\\mathbf{B} = \\frac{B_0}{r^3}\\bigl(2\\cos\\theta\\,\\hat{r} + \\sin\\theta\\,\\hat{\\theta}\\bigr)\n\\]\n\nwhere  \n\n* \\(r\\) is the radial distance from the Earth\u2019s centre,  \n* \\(\\theta\\) is the **colatitude** (angle from the dipole axis, so \\(\\theta = 90^\\circ - \\lambda\\)),  \n* \\(\\hat{r}\\) and \\(\\hat{\\theta}\\) are the radial and meridional unit vectors.\n\nThe inclination is the angle between the field vector and the horizontal plane, i.e. the angle between \\(\\mathbf{B}\\) and the local \\(\\hat{\\theta}\\) direction.  From the dipole expression:\n\n\\[\n\\tan I = \\frac{B_r}{B_\\theta} = \\frac{2\\cos\\theta}{\\sin\\theta} = 2\\cot\\theta\n\\]\n\n---\n\n### 2.  Relationship between inclination and colatitude\n\n\\[\n\\boxed{\\;\\tan I = 2\\cot\\theta\\;}\n\\]\n\nor, equivalently,\n\n\\[\n\\boxed{\\;I = \\arctan\\!\\bigl(2\\cot\\theta\\bigr)\\;}\n\\]\n\nBecause \\(\\theta = 90^\\circ - \\lambda\\),\n\n\\[\n\\boxed{\\;I = \\arctan\\!\\bigl(2\\tan\\lambda\\bigr)\\;}\n\\]\n\nand the inverse relation (to get geomagnetic latitude from a measured inclination) is\n\n\\[\n\\boxed{\\;\\lambda = \\arctan\\!\\left(\\frac{\\tan I}{2}\\right)\\;}\n\\]\n\n---\n\n### 3.  Practical use\n\n1. **Measure** the inclination \\(I\\) at a location (e.g., with a magnetometer or a compass that can read the vertical component).  \n2. **Compute** the geomagnetic latitude \\(\\lambda\\) using the inverse formula above.  \n3. **Interpret** the result:  \n   * \\(\\lambda = 0^\\circ\\) at the magnetic equator (where \\(I = 0^\\circ\\)).  \n   * \\(\\lambda = +90^\\circ\\) at the magnetic north pole (where \\(I = +90^\\circ\\)).  \n   * \\(\\lambda = -90^\\circ\\) at the magnetic south pole (where \\(I = -90^\\circ\\)).\n\n---\n\n### 4.  Caveats\n\n* The Earth\u2019s magnetic field is not a perfect dipole; higher\u2011order terms (quadrupole, octupole, etc.) and secular variation introduce small errors.  \n* The dipole approximation is usually accurate to within a few degrees of latitude for most practical purposes.  \n* For high\u2011precision work (e.g., satellite navigation, geomagnetic anomaly studies), use full geomagnetic field models such as the World Magnetic Model (WMM) or the International Geomagnetic Reference Field (IGRF).\n\n---\n\n**Bottom line:**  \nThe inclination \\(I\\) is a convenient observable that, through the simple dipole relation \\(I = \\arctan(2\\tan\\lambda)\\), gives you the geomagnetic latitude \\(\\lambda\\).  This relationship is foundational in geomagnetism and is routinely used in navigation, geophysical surveys, and magnetic field modeling.",
+  "messages": [
+    {
+      "content": "How can the inclination (I) of the Earth's magnetic field be used to determine geomagnetic latitude, and what is the mathematical relationship between inclination and colatitude for a dipole field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "3dade2a1-0c39-477f-b9a4-0a0a2b38591c",
+      "example": false
+    },
+    {
+      "content": "**Using inclination to estimate geomagnetic latitude**\n\nThe magnetic inclination \\(I\\) (the angle between the magnetic field vector and the horizontal plane) is a direct observable that can be inverted to give the geomagnetic latitude \\(\\lambda\\) (the latitude measured from the magnetic dipole axis).  \nFor a *pure dipole* field the relationship is exact; for the real Earth it is an approximation that is still useful for many practical purposes (e.g., navigation, mapping, and geomagnetic studies).\n\n---\n\n### 1.  Dipole geometry\n\nIn a centered dipole the magnetic field lines are described by\n\n\\[\n\\mathbf{B} = \\frac{B_0}{r^3}\\bigl(2\\cos\\theta\\,\\hat{r} + \\sin\\theta\\,\\hat{\\theta}\\bigr)\n\\]\n\nwhere  \n\n* \\(r\\) is the radial distance from the Earth\u2019s centre,  \n* \\(\\theta\\) is the **colatitude** (angle from the dipole axis, so \\(\\theta = 90^\\circ - \\lambda\\)),  \n* \\(\\hat{r}\\) and \\(\\hat{\\theta}\\) are the radial and meridional unit vectors.\n\nThe inclination is the angle between the field vector and the horizontal plane, i.e. the angle between \\(\\mathbf{B}\\) and the local \\(\\hat{\\theta}\\) direction.  From the dipole expression:\n\n\\[\n\\tan I = \\frac{B_r}{B_\\theta} = \\frac{2\\cos\\theta}{\\sin\\theta} = 2\\cot\\theta\n\\]\n\n---\n\n### 2.  Relationship between inclination and colatitude\n\n\\[\n\\boxed{\\;\\tan I = 2\\cot\\theta\\;}\n\\]\n\nor, equivalently,\n\n\\[\n\\boxed{\\;I = \\arctan\\!\\bigl(2\\cot\\theta\\bigr)\\;}\n\\]\n\nBecause \\(\\theta = 90^\\circ - \\lambda\\),\n\n\\[\n\\boxed{\\;I = \\arctan\\!\\bigl(2\\tan\\lambda\\bigr)\\;}\n\\]\n\nand the inverse relation (to get geomagnetic latitude from a measured inclination) is\n\n\\[\n\\boxed{\\;\\lambda = \\arctan\\!\\left(\\frac{\\tan I}{2}\\right)\\;}\n\\]\n\n---\n\n### 3.  Practical use\n\n1. **Measure** the inclination \\(I\\) at a location (e.g., with a magnetometer or a compass that can read the vertical component).  \n2. **Compute** the geomagnetic latitude \\(\\lambda\\) using the inverse formula above.  \n3. **Interpret** the result:  \n   * \\(\\lambda = 0^\\circ\\) at the magnetic equator (where \\(I = 0^\\circ\\)).  \n   * \\(\\lambda = +90^\\circ\\) at the magnetic north pole (where \\(I = +90^\\circ\\)).  \n   * \\(\\lambda = -90^\\circ\\) at the magnetic south pole (where \\(I = -90^\\circ\\)).\n\n---\n\n### 4.  Caveats\n\n* The Earth\u2019s magnetic field is not a perfect dipole; higher\u2011order terms (quadrupole, octupole, etc.) and secular variation introduce small errors.  \n* The dipole approximation is usually accurate to within a few degrees of latitude for most practical purposes.  \n* For high\u2011precision work (e.g., satellite navigation, geomagnetic anomaly studies), use full geomagnetic field models such as the World Magnetic Model (WMM) or the International Geomagnetic Reference Field (IGRF).\n\n---\n\n**Bottom line:**  \nThe inclination \\(I\\) is a convenient observable that, through the simple dipole relation \\(I = \\arctan(2\\tan\\lambda)\\), gives you the geomagnetic latitude \\(\\lambda\\).  This relationship is foundational in geomagnetism and is routinely used in navigation, geophysical surveys, and magnetic field modeling.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:31:26.704792736Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8693997402,
+        "load_duration": 283696907,
+        "prompt_eval_count": 1343,
+        "prompt_eval_duration": 325425694,
+        "eval_count": 1079,
+        "eval_duration": 7332876478,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--3cadd1d0-6188-4252-af28-826b4b809156-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1343,
+        "output_tokens": 1079,
+        "total_tokens": 2422
+      }
+    }
+  ],
+  "id": "Q38",
+  "condition": "no_rag",
+  "question": "How can the inclination (I) of the Earth's magnetic field be used to determine geomagnetic latitude, and what is the mathematical relationship between inclination and colatitude for a dipole field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

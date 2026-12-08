@@ -27,11 +27,7 @@ def write_csv(path, rows):
 
 def summarize_paired_scores(records, seed=20261115, resamples=100000):
     summaries, paired = [], []
-    conditions = (
-        ("no_rag", "rag")
-        if any(row.get("condition") == "rag" for row in records)
-        else ("noemails", "emails")
-    )
+    conditions = ("no_rag", "rag")
     models = sorted({row.get("model", "default") for row in records})
     for model in models:
         groups = {}

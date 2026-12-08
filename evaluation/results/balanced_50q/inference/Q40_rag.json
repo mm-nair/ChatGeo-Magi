@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Fundamental SI units**\n\n| Quantity | Symbol | SI unit | Physical meaning |\n|----------|--------|---------|------------------|\n| Magnetic flux density | **B** | **tesla (T)** | 1\u202fT = 1\u202fkg\u202fs\u207b\u00b2\u202fA\u207b\u00b9 = 1\u202fN\u202fA\u207b\u00b9\u202fm\u207b\u00b9 |\n| Magnetic field strength | **H** | **ampere per metre (A\u202fm\u207b\u00b9)** | Field that would exist in free space if no material were present |\n| Current density | **J** | **ampere per square metre (A\u202fm\u207b\u00b2)** | Current flowing per unit cross\u2011sectional area |\n| Magnetization per unit volume | **M\\_v** | **ampere per metre (A\u202fm\u207b\u00b9)** | Magnetic moment per unit volume of a material |\n\n> **Note** \u2013 In the SI system the magnetic field **H** and the magnetization **M\\_v** share the same unit (A\u202fm\u207b\u00b9).  The magnetic flux density **B** is related to them through the vacuum permeability \u03bc\u2080.\n\n---\n\n### Relationship with magnetic susceptibility\n\n1. **Magnetization and susceptibility**\n\n   The volume magnetic susceptibility, \u03c7, is defined by the linear relation between the magnetization of a material and the applied magnetic field strength:\n\n   \\[\n   \\boxed{M_v = \\chi\\, H}\n   \\]\n\n   * \u03c7 is dimensionless (it is a pure number).  \n   * For paramagnetic materials \u03c7\u202f>\u202f0, for diamagnetic \u03c7\u202f<\u202f0, and for ferromagnetic materials \u03c7 can be very large and nonlinear.\n\n2. **Flux density in a material**\n\n   The magnetic flux density **B** in a linear, isotropic medium is\n\n   \\[\n   \\boxed{B = \\mu_0\\,(H + M_v)}\n   \\]\n\n   Substituting \\(M_v = \\chi H\\) gives\n\n   \\[\n   \\boxed{B = \\mu_0\\,(1 + \\chi)\\,H = \\mu\\,H}\n   \\]\n\n   where \u03bc\u202f=\u202f\u03bc\u2080(1\u202f+\u202f\u03c7) is the magnetic permeability of the material.\n\n3. **Current density and Amp\u00e8re\u2019s law**\n\n   In magnetostatics (no time\u2011varying electric field) Amp\u00e8re\u2019s law relates the curl of **H** to the current density **J**:\n\n   \\[\n   \\boxed{\\nabla \\times H = J}\n   \\]\n\n   In the presence of a time\u2011varying electric field, the displacement current term appears:\n\n   \\[\n   \\nabla \\times H = J + \\frac{\\partial D}{\\partial t}\n   \\]\n\n   Here **J** retains its unit of A\u202fm\u207b\u00b2.\n\n---\n\n### Quick reference\n\n| Symbol | Unit | Relation involving \u03c7 |\n|--------|------|----------------------|\n| **B** | T | \\(B = \\mu_0(1+\\chi)H\\) |\n| **H** | A\u202fm\u207b\u00b9 | \\(M_v = \\chi H\\) |\n| **J** | A\u202fm\u207b\u00b2 | \\(\\nabla \\times H = J\\) (magnetostatics) |\n| **M\\_v** | A\u202fm\u207b\u00b9 | \\(M_v = \\chi H\\) |\n\nThese equations are the cornerstone of classical magnetism in the SI system and are routinely used in geophysics, materials science, and electrical engineering.  For authoritative derivations and further reading, see the *American National Standard* (ANSI/IEEE 300) and the *USGS Geomagnetism* reference materials.",
+  "messages": [
+    {
+      "content": "How are the fundamental units of the magnetic quantities B, H, J, and M_v defined in the SI system, and what is the relationship between these quantities and magnetic susceptibility?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "668e24d7-2b91-440d-9a60-9b4512e845f8",
+      "example": false
+    },
+    {
+      "content": "**Fundamental SI units**\n\n| Quantity | Symbol | SI unit | Physical meaning |\n|----------|--------|---------|------------------|\n| Magnetic flux density | **B** | **tesla (T)** | 1\u202fT = 1\u202fkg\u202fs\u207b\u00b2\u202fA\u207b\u00b9 = 1\u202fN\u202fA\u207b\u00b9\u202fm\u207b\u00b9 |\n| Magnetic field strength | **H** | **ampere per metre (A\u202fm\u207b\u00b9)** | Field that would exist in free space if no material were present |\n| Current density | **J** | **ampere per square metre (A\u202fm\u207b\u00b2)** | Current flowing per unit cross\u2011sectional area |\n| Magnetization per unit volume | **M\\_v** | **ampere per metre (A\u202fm\u207b\u00b9)** | Magnetic moment per unit volume of a material |\n\n> **Note** \u2013 In the SI system the magnetic field **H** and the magnetization **M\\_v** share the same unit (A\u202fm\u207b\u00b9).  The magnetic flux density **B** is related to them through the vacuum permeability \u03bc\u2080.\n\n---\n\n### Relationship with magnetic susceptibility\n\n1. **Magnetization and susceptibility**\n\n   The volume magnetic susceptibility, \u03c7, is defined by the linear relation between the magnetization of a material and the applied magnetic field strength:\n\n   \\[\n   \\boxed{M_v = \\chi\\, H}\n   \\]\n\n   * \u03c7 is dimensionless (it is a pure number).  \n   * For paramagnetic materials \u03c7\u202f>\u202f0, for diamagnetic \u03c7\u202f<\u202f0, and for ferromagnetic materials \u03c7 can be very large and nonlinear.\n\n2. **Flux density in a material**\n\n   The magnetic flux density **B** in a linear, isotropic medium is\n\n   \\[\n   \\boxed{B = \\mu_0\\,(H + M_v)}\n   \\]\n\n   Substituting \\(M_v = \\chi H\\) gives\n\n   \\[\n   \\boxed{B = \\mu_0\\,(1 + \\chi)\\,H = \\mu\\,H}\n   \\]\n\n   where \u03bc\u202f=\u202f\u03bc\u2080(1\u202f+\u202f\u03c7) is the magnetic permeability of the material.\n\n3. **Current density and Amp\u00e8re\u2019s law**\n\n   In magnetostatics (no time\u2011varying electric field) Amp\u00e8re\u2019s law relates the curl of **H** to the current density **J**:\n\n   \\[\n   \\boxed{\\nabla \\times H = J}\n   \\]\n\n   In the presence of a time\u2011varying electric field, the displacement current term appears:\n\n   \\[\n   \\nabla \\times H = J + \\frac{\\partial D}{\\partial t}\n   \\]\n\n   Here **J** retains its unit of A\u202fm\u207b\u00b2.\n\n---\n\n### Quick reference\n\n| Symbol | Unit | Relation involving \u03c7 |\n|--------|------|----------------------|\n| **B** | T | \\(B = \\mu_0(1+\\chi)H\\) |\n| **H** | A\u202fm\u207b\u00b9 | \\(M_v = \\chi H\\) |\n| **J** | A\u202fm\u207b\u00b2 | \\(\\nabla \\times H = J\\) (magnetostatics) |\n| **M\\_v** | A\u202fm\u207b\u00b9 | \\(M_v = \\chi H\\) |\n\nThese equations are the cornerstone of classical magnetism in the SI system and are routinely used in geophysics, materials science, and electrical engineering.  For authoritative derivations and further reading, see the *American National Standard* (ANSI/IEEE 300) and the *USGS Geomagnetism* reference materials.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:32:01.029729523Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 9656702006,
+        "load_duration": 284713124,
+        "prompt_eval_count": 1383,
+        "prompt_eval_duration": 319055247,
+        "eval_count": 1208,
+        "eval_duration": 8211932552,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--4025783d-ca0a-4f6e-83f1-22d7c2494333-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1383,
+        "output_tokens": 1208,
+        "total_tokens": 2591
+      }
+    }
+  ],
+  "id": "Q40",
+  "condition": "rag",
+  "question": "How are the fundamental units of the magnetic quantities B, H, J, and M_v defined in the SI system, and what is the relationship between these quantities and magnetic susceptibility?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

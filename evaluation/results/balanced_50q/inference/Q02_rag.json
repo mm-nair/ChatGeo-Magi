@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "79e7fb27-c23e-462c-882c-93129533c2fe",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "IAGA science geomagnetic field utilized to study processes Earth environment major ways"
+      },
+      "output": "support to INTERMAGNET (q.v.), the international program promoting\nthe modernization of magnetic observatory practice and the distribution\nof data in near real time. IAGA advises bodies such as the International\nOrganization for Standardization (ISO).\nIAGA science in the 21st century\nIAGA science, because of the pervasiveness of the geomagnetic field\nand its interactions with charged particles and electrically conducting\nmaterials, is useful for studies of properties and processes in practi-\ncally all parts of the solid Earth, the atmosphere, and the surrounding\nspace environment. As well as covering a vast range of length scales,\nIAGA science covers timescales from seconds to billions of years.\nModern-day observatories record rapid variations during magnetic\nstorms caused by the interaction of the solar wind with the magneto-\nsphere; the imprinting of the paleomagnetic field in rocks provides\nrecords of geodynamic changes on geological timescales.\n\nthe effects of earthquakes and volcanoes.\nIAGA is responsible for the production of the International Geo-\nmagnetic Reference Field, used in a variety of scientific and \u201creal\nworld\u201d applications, including navigation, and hydrocarbons explora-\ntion and production. The Association is responsible for the definition\nof the most widely used magnetic activity indices, and works closely\nwith the International Service for Geomagnetic Indices, the body\nresponsible for their production and distribution.\nIAGA has a long history, and its science remains vigorous and rele-\nvant. Rapid advances in scientific understanding are resulting from\nimproved instruments, better observations and data analysis techni-\nques, the wealth of satellite data now routinely available, and the\npower of modern computer technology. As the 50th anniversary of\nthe IGY approaches, IAGA is promoting the concept of an\u201cElectronic\nGeophysical Year\u201d (eGY), for 2007\u20132008, taking advantage of the\n\nGEOMAGNETISM APPLICATIONS \nBy Wallace H. Campbell1 \nABSTRACT \nThe societal uses of knowledge acquired from geomag\u00ad\nnetism studies include research on space environment and \nsatellite damage, pipeline management, electric power grid \nfailure, communication interference, global position deter\u00ad\nmination, mineral resource detection, Earth formation and \nstructure, navigation, weather, and magnetoreception in \norganisms. Continuing observation of the geomagnetic field, \ntogeth~r with careful archiving of these records and develop\u00ad\nment of mechanisms for disseminating these data, guaran\u00ad\ntees the enduring utility of geomagnetism studies in today' s \nworld. \nINTRODUCTION \nThe observation of the Earth's magnetic field is a mod\u00ad\nern multiuse technology. Results obtained from such studies \nare used in many ways. Each period range of natural geo\u00ad\nmagnetic field fluctuations is applicable to specific areas of \nstudy. For example, consider these:\n\nstorms caused by the interaction of the solar wind with the magneto-\nsphere; the imprinting of the paleomagnetic field in rocks provides\nrecords of geodynamic changes on geological timescales.\nWhile IAGA provides an international focus for fundamental research\nresulting in advances in understanding in specialist areas, national and\ninternational funding for research often focuses on issues of societal\nconcern. IAGA science is providing answers to many important ques-\ntions, and through its links to other bodies and projects the Association\nis able to foster the building of the interdisciplinary teams required to\naddress complex problems of interest to society.\nFor instance, a natural goal for IAGA scientists is to be able to\nunderstand and model the whole Sun-Earth system including the com-\nplex interactions and feedbacks controlling the transfer of energy\nmomentum and matter between parts of the system. Research in this",
+      "success": true
+    }
+  ],
+  "final": "IAGA science emphasizes that the geomagnetic field is a **dual\u2011scale probe** of Earth\u2011system processes:\n\n| # | How the field is used | What it reveals |\n|---|-----------------------|-----------------|\n| **1. Space\u2011weather monitoring** | Continuous, high\u2011time\u2011resolution measurements of the magnetic field at ground observatories capture the rapid variations that occur during magnetic storms. These storms are driven by the interaction of the solar wind with the Earth\u2019s magnetosphere. | By analysing the storm\u2011time field changes, scientists can infer the dynamics of the magnetosphere, the coupling of the solar wind to the ionosphere, and the resulting impacts on satellites, power grids, and radio communications. |\n| **2. Paleomagnetic reconstruction** | The magnetic signature that rocks acquire when they form (the \u201cpaleomagnetic field\u201d) records the direction and intensity of the Earth\u2019s magnetic field at the time of their crystallisation. | By measuring these remanent magnetisations in a stratigraphic or tectonic sequence, researchers reconstruct the long\u2011term evolution of the geomagnetic field. This provides a time\u2011stamp for plate\u2011tectonic motions, core\u2011mantle boundary processes, and the history of the Earth\u2019s dynamo. |\n\nThese two approaches\u2014**real\u2011time space\u2011weather monitoring** and **geologic\u2011time paleomagnetism**\u2014are highlighted by IAGA as the principal ways the geomagnetic field is exploited to study processes in the solid Earth, the atmosphere, and the surrounding space environment.",
+  "messages": [
+    {
+      "content": "What are two major ways in which the geomagnetic field is utilized to study processes in the Earth and its environment, as highlighted by IAGA science?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "3b46b164-5252-4488-851a-dbf1ccf02fb3",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:19:36.413352591Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1483318180,
+        "load_duration": 274551210,
+        "prompt_eval_count": 1377,
+        "prompt_eval_duration": 318364313,
+        "eval_count": 119,
+        "eval_duration": 799098411,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--0bc5d7be-ea07-42ed-a742-e3d616131de5-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "IAGA science geomagnetic field utilized to study processes Earth environment major ways"
+          },
+          "id": "79e7fb27-c23e-462c-882c-93129533c2fe",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1377,
+        "output_tokens": 119,
+        "total_tokens": 1496
+      }
+    },
+    {
+      "content": "support to INTERMAGNET (q.v.), the international program promoting\nthe modernization of magnetic observatory practice and the distribution\nof data in near real time. IAGA advises bodies such as the International\nOrganization for Standardization (ISO).\nIAGA science in the 21st century\nIAGA science, because of the pervasiveness of the geomagnetic field\nand its interactions with charged particles and electrically conducting\nmaterials, is useful for studies of properties and processes in practi-\ncally all parts of the solid Earth, the atmosphere, and the surrounding\nspace environment. As well as covering a vast range of length scales,\nIAGA science covers timescales from seconds to billions of years.\nModern-day observatories record rapid variations during magnetic\nstorms caused by the interaction of the solar wind with the magneto-\nsphere; the imprinting of the paleomagnetic field in rocks provides\nrecords of geodynamic changes on geological timescales.\n\nthe effects of earthquakes and volcanoes.\nIAGA is responsible for the production of the International Geo-\nmagnetic Reference Field, used in a variety of scientific and \u201creal\nworld\u201d applications, including navigation, and hydrocarbons explora-\ntion and production. The Association is responsible for the definition\nof the most widely used magnetic activity indices, and works closely\nwith the International Service for Geomagnetic Indices, the body\nresponsible for their production and distribution.\nIAGA has a long history, and its science remains vigorous and rele-\nvant. Rapid advances in scientific understanding are resulting from\nimproved instruments, better observations and data analysis techni-\nques, the wealth of satellite data now routinely available, and the\npower of modern computer technology. As the 50th anniversary of\nthe IGY approaches, IAGA is promoting the concept of an\u201cElectronic\nGeophysical Year\u201d (eGY), for 2007\u20132008, taking advantage of the\n\nGEOMAGNETISM APPLICATIONS \nBy Wallace H. Campbell1 \nABSTRACT \nThe societal uses of knowledge acquired from geomag\u00ad\nnetism studies include research on space environment and \nsatellite damage, pipeline management, electric power grid \nfailure, communication interference, global position deter\u00ad\nmination, mineral resource detection, Earth formation and \nstructure, navigation, weather, and magnetoreception in \norganisms. Continuing observation of the geomagnetic field, \ntogeth~r with careful archiving of these records and develop\u00ad\nment of mechanisms for disseminating these data, guaran\u00ad\ntees the enduring utility of geomagnetism studies in today' s \nworld. \nINTRODUCTION \nThe observation of the Earth's magnetic field is a mod\u00ad\nern multiuse technology. Results obtained from such studies \nare used in many ways. Each period range of natural geo\u00ad\nmagnetic field fluctuations is applicable to specific areas of \nstudy. For example, consider these:\n\nstorms caused by the interaction of the solar wind with the magneto-\nsphere; the imprinting of the paleomagnetic field in rocks provides\nrecords of geodynamic changes on geological timescales.\nWhile IAGA provides an international focus for fundamental research\nresulting in advances in understanding in specialist areas, national and\ninternational funding for research often focuses on issues of societal\nconcern. IAGA science is providing answers to many important ques-\ntions, and through its links to other bodies and projects the Association\nis able to foster the building of the interdisciplinary teams required to\naddress complex problems of interest to society.\nFor instance, a natural goal for IAGA scientists is to be able to\nunderstand and model the whole Sun-Earth system including the com-\nplex interactions and feedbacks controlling the transfer of energy\nmomentum and matter between parts of the system. Research in this",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "0aa3bb58-b07f-4b1d-b474-9d5c9731540b",
+      "tool_call_id": "79e7fb27-c23e-462c-882c-93129533c2fe",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "IAGA science emphasizes that the geomagnetic field is a **dual\u2011scale probe** of Earth\u2011system processes:\n\n| # | How the field is used | What it reveals |\n|---|-----------------------|-----------------|\n| **1. Space\u2011weather monitoring** | Continuous, high\u2011time\u2011resolution measurements of the magnetic field at ground observatories capture the rapid variations that occur during magnetic storms. These storms are driven by the interaction of the solar wind with the Earth\u2019s magnetosphere. | By analysing the storm\u2011time field changes, scientists can infer the dynamics of the magnetosphere, the coupling of the solar wind to the ionosphere, and the resulting impacts on satellites, power grids, and radio communications. |\n| **2. Paleomagnetic reconstruction** | The magnetic signature that rocks acquire when they form (the \u201cpaleomagnetic field\u201d) records the direction and intensity of the Earth\u2019s magnetic field at the time of their crystallisation. | By measuring these remanent magnetisations in a stratigraphic or tectonic sequence, researchers reconstruct the long\u2011term evolution of the geomagnetic field. This provides a time\u2011stamp for plate\u2011tectonic motions, core\u2011mantle boundary processes, and the history of the Earth\u2019s dynamo. |\n\nThese two approaches\u2014**real\u2011time space\u2011weather monitoring** and **geologic\u2011time paleomagnetism**\u2014are highlighted by IAGA as the principal ways the geomagnetic field is exploited to study processes in the solid Earth, the atmosphere, and the surrounding space environment.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:19:41.167073287Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4706124505,
+        "load_duration": 279153371,
+        "prompt_eval_count": 2181,
+        "prompt_eval_duration": 225839197,
+        "eval_count": 556,
+        "eval_duration": 3793311116,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--b8bc8c31-be70-447b-8e09-a23518a324dd-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2181,
+        "output_tokens": 556,
+        "total_tokens": 2737
+      }
+    }
+  ],
+  "id": "Q02",
+  "condition": "rag",
+  "question": "What are two major ways in which the geomagnetic field is utilized to study processes in the Earth and its environment, as highlighted by IAGA science?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

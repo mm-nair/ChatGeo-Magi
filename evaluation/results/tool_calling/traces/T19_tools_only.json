@@ -1,0 +1,110 @@
+{
+  "calls": [
+    {
+      "id": "92c86540-3c36-4863-8b21-e722f679c2d5",
+      "name": "noaa_mag_api",
+      "args": {
+        "data_name": "inclination",
+        "location": "0,95",
+        "start_time": "2026",
+        "end_time": "2026"
+      },
+      "output": "{\"component\": \"inclination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2026, \"value\": -17.1268, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.29, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 0.0, \"longitude\": 95.0, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "success": true
+    }
+  ],
+  "final": "**Inclination at 0\u202f\u00b0\u202fN, 95\u202f\u00b0\u202fE (2026)**  \n\n| Parameter | Value | Units | Notes |\n|-----------|-------|-------|-------|\n| Inclination | **\u201117.13\u202f\u00b0** | degrees | Negative value indicates the field points downward (south\u2011ward) relative to the horizontal plane. |\n| Model | **WMM\u20112025** | \u2013 | The World Magnetic Model (WMM) for the 2025\u20112029 epoch. |\n| Uncertainty | **\u00b1\u202f0.20\u202f\u00b0** | degrees | 1\u2011\u03c3 statistical uncertainty from the WMM\u20112025 model. |\n\n**Interpretation**\n\n- The magnetic field at this location in 2026 is inclined about 17\u202f\u00b0 below the horizontal, pointing toward the magnetic south pole.\n- To convert a magnetic compass heading to a true heading, add the declination (not requested here) to the magnetic heading.  \n- The value is a model prediction; it is not an in\u2011situ measurement.\n\n**Source**  \nNOAA National Centers for Environmental Information (NCEI) \u2013 WMM\u20112025 calculation.  \n(See the detailed provenance in the API response.)",
+  "messages": [
+    {
+      "content": "Calculate inclination at 95,0 in 2026.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "8fe18c7f-de50-4cac-9fc9-373120dc2737",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:53:55.01459473Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3183463269,
+        "load_duration": 270237461,
+        "prompt_eval_count": 1256,
+        "prompt_eval_duration": 30753332,
+        "eval_count": 385,
+        "eval_duration": 2603053339,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--f2f9f270-c2bd-4f4c-bfb8-e01aa76c4cc8-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "noaa_mag_api",
+          "args": {
+            "data_name": "inclination",
+            "location": "0,95",
+            "start_time": "2026",
+            "end_time": "2026"
+          },
+          "id": "92c86540-3c36-4863-8b21-e722f679c2d5",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1256,
+        "output_tokens": 385,
+        "total_tokens": 1641
+      }
+    },
+    {
+      "content": "{\"component\": \"inclination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2026, \"value\": -17.1268, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.29, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 0.0, \"longitude\": 95.0, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "noaa_mag_api",
+      "id": "1544991d-bc6b-464e-8f7d-79b4c16e8f2f",
+      "tool_call_id": "92c86540-3c36-4863-8b21-e722f679c2d5",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Inclination at 0\u202f\u00b0\u202fN, 95\u202f\u00b0\u202fE (2026)**  \n\n| Parameter | Value | Units | Notes |\n|-----------|-------|-------|-------|\n| Inclination | **\u201117.13\u202f\u00b0** | degrees | Negative value indicates the field points downward (south\u2011ward) relative to the horizontal plane. |\n| Model | **WMM\u20112025** | \u2013 | The World Magnetic Model (WMM) for the 2025\u20112029 epoch. |\n| Uncertainty | **\u00b1\u202f0.20\u202f\u00b0** | degrees | 1\u2011\u03c3 statistical uncertainty from the WMM\u20112025 model. |\n\n**Interpretation**\n\n- The magnetic field at this location in 2026 is inclined about 17\u202f\u00b0 below the horizontal, pointing toward the magnetic south pole.\n- To convert a magnetic compass heading to a true heading, add the declination (not requested here) to the magnetic heading.  \n- The value is a model prediction; it is not an in\u2011situ measurement.\n\n**Source**  \nNOAA National Centers for Environmental Information (NCEI) \u2013 WMM\u20112025 calculation.  \n(See the detailed provenance in the API response.)",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:53:58.128581925Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3057334061,
+        "load_duration": 283620547,
+        "prompt_eval_count": 1772,
+        "prompt_eval_duration": 201546299,
+        "eval_count": 342,
+        "eval_duration": 2312910397,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--a0aaa7d9-29a2-4846-aca1-a63dbdc0b610-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1772,
+        "output_tokens": 342,
+        "total_tokens": 2114
+      }
+    }
+  ],
+  "id": "T19",
+  "condition": "tools_only",
+  "question": "Calculate inclination at 95,0 in 2026."
+}

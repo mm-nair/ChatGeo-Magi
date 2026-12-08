@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "The spherical\u2011harmonic expansion of the Earth\u2019s magnetic field was first introduced by **Pierre\u2011Simon Laplace**.  He developed the method in the late 18th\u202fcentury (the key work dates to 1799), marking the beginning of modern geomagnetic field analysis.",
+  "messages": [
+    {
+      "content": "Who introduced the spherical harmonic method for geomagnetic field analysis, and in which century did this advancement occur?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "3fd943a5-e187-4323-bd0a-830c2d69604a",
+      "example": false
+    },
+    {
+      "content": "The spherical\u2011harmonic expansion of the Earth\u2019s magnetic field was first introduced by **Pierre\u2011Simon Laplace**.  He developed the method in the late 18th\u202fcentury (the key work dates to 1799), marking the beginning of modern geomagnetic field analysis.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:30:44.818964894Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4997928041,
+        "load_duration": 280726400,
+        "prompt_eval_count": 1326,
+        "prompt_eval_duration": 319159821,
+        "eval_count": 585,
+        "eval_duration": 3978520819,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--7a5eed61-7651-4bef-a797-6f74417d4325-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1326,
+        "output_tokens": 585,
+        "total_tokens": 1911
+      }
+    }
+  ],
+  "id": "Q36",
+  "condition": "no_rag",
+  "question": "Who introduced the spherical harmonic method for geomagnetic field analysis, and in which century did this advancement occur?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

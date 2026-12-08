@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "1b3d1218-5a99-4aa3-b7aa-4c7a4c69a457",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "State of the Geomagnetic Field report December 2023 drift speeds northern southern magnetic dip poles 2020 2024 WMM2020 forecast"
+      },
+      "output": "12\nDecember 2023      State of the Geomagnetic Field\nEpoch WMM2020 vs. actual north \nmagnetic pole locations (km)\nWMM2020 vs. actual south \nmagnetic pole locations (km)\n2020.0 0.4 1.0\n2021.0 3.6 1.3\n2022.0 6.4 1.7\n2023.0 8.9 2.1\n2024.0 8.6 2.4\nTable 3: Distances between annual WMM2020 predicted magnetic pole locations and the actual magnetic pole locations in the \nnorthern and southern hemispheres.\nFigure 6: Drift speed of the north and south magnetic poles, as predicted by a recent model derived from satellite \nmagnetometer data (black solid and dashed lines), WMM2015 (blue circles and diamonds), WMM2015v2 (green stars and \ncrosses), and WMM2020 (red circles and diamonds).\n\n10\nDecember 2023      State of the Geomagnetic Field\nMAGNETIC DIP POLES AND BLACKOUT ZONES\nMagnetic dip poles, defined as the points where the geomagnetic field is exactly vertical (i.e., \nperpendicular to the ellipsoid), drift in time as the main magnetic field slowly changes. WMM2020 pole \nlocations are available at https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles and \nhttps://geomag.bgs.ac.uk/education/poles.html. Figures 4 and 5 show the pole locations at 2024.0 \nand at the beginning (2020.0) and end (2025.0, predicted) of the WMM2020 cycle.\nActual pole locations from 2020.0 to 2024.0 were determined using the same model derived from \nsatellite magnetometer data that was used to assess the WMM2020\u2019s performance (see above). We \nfound that the distances between WMM2020 and actual pole locations remained small compared to \nthe distances covered every year by each pole (Table 3). This shows that the WMM2020 has remained\n\nfound that the distances between WMM2020 and actual pole locations remained small compared to \nthe distances covered every year by each pole (Table 3). This shows that the WMM2020 has remained \nvery accurate in both polar regions since its release. (As WMM2020 and actual pole locations are so \nclose to each other, only the WMM2020 locations are shown in Figures 4 and 5.)\nThe fastest moving pole between 2020\u20132024 was the one located in the northern hemisphere, with an \naverage drift speed of 41 km/year compared to 9 km/year for the southern magnetic pole. The actual \ndrift speed has remained close to the drift speed forecast by WMM2020 (Figure 6). This is unlike in \nthe previous WMM cycle (2015\u20132020), when a sudden acceleration of the north magnetic pole just \nafter the release of WMM2015 led to differences as large as 10 km/yr between the forecast and actual \nnorth magnetic pole drift speeds. The release of WMM2015v2, an out of cycle update, corrected for\n\n2\nDecember 2023      State of the Geomagnetic Field\nCONTENTS\nSummary ..................................................................................................................................3\nIntroduction ..............................................................................................................................3\nWMM Performance: Model Errors at 2024.0.......................................................................... 4\nWMM Performance: Secular Variation Assessment .............................................................6\nMagnetic Dip Poles and Blackout Zones ............................................................................ 10\nSouth Atlantic Anomaly ........................................................................................................13\nSolar Cycle Progression and Magnetic Storms.................................................................. 14",
+      "success": true
+    }
+  ],
+  "final": "**Drift\u2011speed comparison (2020\u202f\u2013\u202f2024)**  \n| Pole | Average drift speed (2020\u202f\u2013\u202f2024) | Units |\n|------|----------------------------------|-------|\n| Northern magnetic dip pole | **\u2248\u202f41\u202fkm\u202fyr\u207b\u00b9** | km\u202fyr\u207b\u00b9 |\n| Southern magnetic dip pole | **\u2248\u202f9\u202fkm\u202fyr\u207b\u00b9** | km\u202fyr\u207b\u00b9 |\n\n*The northern pole moved roughly four\u2011times faster than the southern pole during this five\u2011year interval.*\n\n**Relation of the actual northern\u2011pole drift to the WMM2020 forecast**  \nThe State of the Geomagnetic Field report (Dec\u202f2023) notes that the *actual* drift speed of the northern magnetic dip pole remained **close to the drift\u2011speed forecast by the WMM2020 model** (Figure\u202f6). Unlike the 2015\u20132020 cycle, where the north pole accelerated and diverged from the WMM2015 forecast by up to ~10\u202fkm\u202fyr\u207b\u00b9, the WMM2020 predictions for the north pole\u2019s motion were accurate and did not exhibit such a sudden acceleration.\n\n> *Source: \u201cState of the Geomagnetic Field\u201d \u2013 December\u202f2023, Table\u202f3 and Figure\u202f6.*",
+  "messages": [
+    {
+      "content": "According to the State of the Geomagnetic Field report for December 2023, how do the drift speeds of the northern and southern magnetic dip poles compare between 2020 and 2024, and how did the actual drift speed of the northern pole relate to the WMM2020 forecast during this period?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "afe74a22-73cf-467e-a8db-9e0d83a15828",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:33:53.289951096Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2837779534,
+        "load_duration": 288123314,
+        "prompt_eval_count": 1410,
+        "prompt_eval_duration": 324050456,
+        "eval_count": 297,
+        "eval_duration": 2007450846,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--46ae545c-519d-4e2c-ac6d-ef5ca5a840c9-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "State of the Geomagnetic Field report December 2023 drift speeds northern southern magnetic dip poles 2020 2024 WMM2020 forecast"
+          },
+          "id": "1b3d1218-5a99-4aa3-b7aa-4c7a4c69a457",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1410,
+        "output_tokens": 297,
+        "total_tokens": 1707
+      }
+    },
+    {
+      "content": "12\nDecember 2023      State of the Geomagnetic Field\nEpoch WMM2020 vs. actual north \nmagnetic pole locations (km)\nWMM2020 vs. actual south \nmagnetic pole locations (km)\n2020.0 0.4 1.0\n2021.0 3.6 1.3\n2022.0 6.4 1.7\n2023.0 8.9 2.1\n2024.0 8.6 2.4\nTable 3: Distances between annual WMM2020 predicted magnetic pole locations and the actual magnetic pole locations in the \nnorthern and southern hemispheres.\nFigure 6: Drift speed of the north and south magnetic poles, as predicted by a recent model derived from satellite \nmagnetometer data (black solid and dashed lines), WMM2015 (blue circles and diamonds), WMM2015v2 (green stars and \ncrosses), and WMM2020 (red circles and diamonds).\n\n10\nDecember 2023      State of the Geomagnetic Field\nMAGNETIC DIP POLES AND BLACKOUT ZONES\nMagnetic dip poles, defined as the points where the geomagnetic field is exactly vertical (i.e., \nperpendicular to the ellipsoid), drift in time as the main magnetic field slowly changes. WMM2020 pole \nlocations are available at https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles and \nhttps://geomag.bgs.ac.uk/education/poles.html. Figures 4 and 5 show the pole locations at 2024.0 \nand at the beginning (2020.0) and end (2025.0, predicted) of the WMM2020 cycle.\nActual pole locations from 2020.0 to 2024.0 were determined using the same model derived from \nsatellite magnetometer data that was used to assess the WMM2020\u2019s performance (see above). We \nfound that the distances between WMM2020 and actual pole locations remained small compared to \nthe distances covered every year by each pole (Table 3). This shows that the WMM2020 has remained\n\nfound that the distances between WMM2020 and actual pole locations remained small compared to \nthe distances covered every year by each pole (Table 3). This shows that the WMM2020 has remained \nvery accurate in both polar regions since its release. (As WMM2020 and actual pole locations are so \nclose to each other, only the WMM2020 locations are shown in Figures 4 and 5.)\nThe fastest moving pole between 2020\u20132024 was the one located in the northern hemisphere, with an \naverage drift speed of 41 km/year compared to 9 km/year for the southern magnetic pole. The actual \ndrift speed has remained close to the drift speed forecast by WMM2020 (Figure 6). This is unlike in \nthe previous WMM cycle (2015\u20132020), when a sudden acceleration of the north magnetic pole just \nafter the release of WMM2015 led to differences as large as 10 km/yr between the forecast and actual \nnorth magnetic pole drift speeds. The release of WMM2015v2, an out of cycle update, corrected for\n\n2\nDecember 2023      State of the Geomagnetic Field\nCONTENTS\nSummary ..................................................................................................................................3\nIntroduction ..............................................................................................................................3\nWMM Performance: Model Errors at 2024.0.......................................................................... 4\nWMM Performance: Secular Variation Assessment .............................................................6\nMagnetic Dip Poles and Blackout Zones ............................................................................ 10\nSouth Atlantic Anomaly ........................................................................................................13\nSolar Cycle Progression and Magnetic Storms.................................................................. 14",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "16bcaa43-15c8-4db0-9c5b-cdea87c0a2f7",
+      "tool_call_id": "1b3d1218-5a99-4aa3-b7aa-4c7a4c69a457",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Drift\u2011speed comparison (2020\u202f\u2013\u202f2024)**  \n| Pole | Average drift speed (2020\u202f\u2013\u202f2024) | Units |\n|------|----------------------------------|-------|\n| Northern magnetic dip pole | **\u2248\u202f41\u202fkm\u202fyr\u207b\u00b9** | km\u202fyr\u207b\u00b9 |\n| Southern magnetic dip pole | **\u2248\u202f9\u202fkm\u202fyr\u207b\u00b9** | km\u202fyr\u207b\u00b9 |\n\n*The northern pole moved roughly four\u2011times faster than the southern pole during this five\u2011year interval.*\n\n**Relation of the actual northern\u2011pole drift to the WMM2020 forecast**  \nThe State of the Geomagnetic Field report (Dec\u202f2023) notes that the *actual* drift speed of the northern magnetic dip pole remained **close to the drift\u2011speed forecast by the WMM2020 model** (Figure\u202f6). Unlike the 2015\u20132020 cycle, where the north pole accelerated and diverged from the WMM2015 forecast by up to ~10\u202fkm\u202fyr\u207b\u00b9, the WMM2020 predictions for the north pole\u2019s motion were accurate and did not exhibit such a sudden acceleration.\n\n> *Source: \u201cState of the Geomagnetic Field\u201d \u2013 December\u202f2023, Table\u202f3 and Figure\u202f6.*",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:33:57.451663563Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4114970932,
+        "load_duration": 283439678,
+        "prompt_eval_count": 2279,
+        "prompt_eval_duration": 235576187,
+        "eval_count": 473,
+        "eval_duration": 3233692905,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--878d1c8a-8ec2-413f-b68c-7a1b694b8233-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2279,
+        "output_tokens": 473,
+        "total_tokens": 2752
+      }
+    }
+  ],
+  "id": "Q46",
+  "condition": "rag",
+  "question": "According to the State of the Geomagnetic Field report for December 2023, how do the drift speeds of the northern and southern magnetic dip poles compare between 2020 and 2024, and how did the actual drift speed of the northern pole relate to the WMM2020 forecast during this period?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

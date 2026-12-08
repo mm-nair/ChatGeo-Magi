@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "92159c38-8d61-4b0e-85fd-758b9e71fba7",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "WMM2020 report Gauss coefficients two sets"
+      },
+      "output": "12 \n \n1.3 THE WMM20 20 COEFFICIENTS  \nThe model coefficients, also referred to as Gauss coefficients, are listed in Table 2. These \ncoefficients can be used to compute values for the field elements and their annual rates of change \nat any location near the surface of the Earth, and at any date between 2020.0 and 2025.0.  \nTable 2: Final coefficients for WMM2020. Units are nT for the main field, and nT per year for the secular variation. \nThe index n is the degree and m is the order. Since \ud835\udc89\ud835\udc89\ud835\udc8f\ud835\udc8f\n\ud835\udc8e\ud835\udc8e(\ud835\udc95\ud835\udc95\ud835\udfce\ud835\udfce) and \ud835\udc89\ud835\udc89\ud835\udc8f\ud835\udc8f\ud835\udc8e\ud835\udc8e\u0307 (\ud835\udc95\ud835\udc95\ud835\udfce\ud835\udfce) are not defined for \ud835\udc8e\ud835\udc8e = \ud835\udfce\ud835\udfce, the corresponding \nfields are left blank. (The corresponding coefficients are set to zero in the WMM2020 coefficient file.)\nn m g m\nn (t0 )  hm\nn (t0 )  g\uf026m\nn (t0 )  hm\uf026\nn (t0 )  \n1 0 -29404.5  6.7  \n1 1 -1450.7 4652.9 7.7 -25.1 \n2 0 -2500.0  -11.5  \n2 1 2982.0 -2991.6 -7.1 -30.2 \n2 2 1676.8 -734.8 -2.2 -23.9 \n3 0 1363.9  2.8  \n3 1 -2381.0 -82.2 -6.2 5.7 \n3 2 1236.2 241.8 3.4 -1.0 \n3 3 525.7 -542.9 -12.2 1.1 \n4 0 903.1  -1.1\n\n7 \n \nHere, the definition of \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b,\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) is commonly used in geodesy and geomagnetism (e.g., Heiskanen \nand Moritz, 1967, equation 1-60; Langel, 1987, equation 8). Sample functions, for geocentric \nlatitude \ud835\udf11\ud835\udf11\u2032, are: \n \n) 3 'sin5 )( '(sin2\n1) '(sin 2\n0 , 3 \u2212= \u03d5 \u03d5\u03d5P  \n) 'sin5 1 )( ' (cos2\n3) '(sin 2\n1 , 3 \u03d5\u03d5\u03d5 \u2212\u2212 =P\n \n) 'sin1 )( '(sin15 ) '(sin 2\n2 , 3 \u03d5\u03d5\u03d5 \u2212=P  \n'cos15 )'(sin 3\n3 , 3 \u03d5\u03d5 =P  \n(6) \n   \nThese \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b,\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) are related to the \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b\n\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) defined in Abramowitz and Stegun (1972, Chapter 8) or \nGradshteyn and Ryzhik (1994, Chapter 8.7) by \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b,\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) = (\u22121)\ud835\udc5a\ud835\udc5a\ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b\n\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07).  \n \nWMM2020 comprises two sets of Gauss coefficients to degree and order N=12. One set provides a \nspherical harmonic main field model for 2020.0 in units of nT, the other set provides a predictive \nsecular variation model for the period 2020.0 to 2025.0 in units of nT/year. The secular variation \nmodel was derived from geomagnetic data prior to 2020.0. Specifically, it is the average of two\n\nBackground\n\nThe WMM consists of a degree and order 12 spherical-harmonic main (i.e., core-generated) field model of 168 spherical-harmonic Gauss coefficients and degree and order 12 spherical-harmonic Secular Variation (SV) (core-generated, slow temporal variation) field model. WMM2025 supersedes WMM2020 and should replace this model in navigation systems. Also included with the model is computer software (available in C) for computing the magnetic field components X, Y, Z, F, D, I, and H in geodetic coordinates and their temporal variations. The spherical-harmonic expansions used to compute the magnetic field components are the same as the ones described in The US/UK World Magnetic Model for 2015\u20132020: Technical Report.\n\nThe current WMM.COF file uses coefficients with only one decimal place. However, the WMMHR needs more precision to achieve sufficient accuracy due to the increase in degree from 12 to 133. To accommodate this increased precision, the WMMHR has a new coefficient format with 58 character lines (compared to 48-character lines for the WMM).\n\nThe WMMHR coefficients are written to this file in a specific format. If implemented correctly, the WMMHR.COF file format updates to a new WMMHR by replacing the old \u201cWMMHR.COF\u201d file with the new one without any changes to the software. The coefficient file is in ASCII format with one header line, 9044 lines of coefficients data, and two terminating lines. Each data line has 58 characters, ending with a carriage return and a linefeed (\\n\\r).\nWMMHR format\n\nLine 1: \"Header\"\n    2025.0           WMMHR-2025       11/13/2024\n    ^\t                ^\t           ^\n    Epoch\t          Model-name\t      Date of release",
+      "success": true
+    }
+  ],
+  "final": "**WMM2020 Gauss Coefficients**\n\n| Set | What it represents | Units |\n|-----|--------------------|-------|\n| **Main\u2011field coefficients** | The spherical\u2011harmonic model of the Earth\u2019s core\u2011generated magnetic field for the epoch **2020.0**. These coefficients are used to compute the magnetic field components (X, Y, Z, F, D, I, H) at any location on or near the Earth\u2019s surface. | **nanotesla (nT)** |\n| **Secular\u2011variation coefficients** | The predictive model of the slow, long\u2011term change (secular variation) of the core\u2011generated field for the period **2020.0\u202f\u2013\u202f2025.0**. They give the annual rate of change of the main\u2011field coefficients. | **nanotesla per year (nT\u202fyr\u207b\u00b9)** |\n\nThese two sets are the only Gauss\u2011coefficient tables supplied in the WMM2020 report. The main\u2011field set provides the static field for the reference epoch, while the secular\u2011variation set allows users to extrapolate the field forward (or backward) in time within the 2020\u20112025 window.  \n\n*Source: WMM2020 Technical Report \u2013 \u201cWMM2020 comprises two sets of Gauss coefficients to degree and order N\u202f=\u202f12. One set provides a spherical harmonic main field model for 2020.0 in units of nT, the other set provides a predictive secular variation model for the period 2020.0 to 2025.0 in units of nT/year.\u201d*",
+  "messages": [
+    {
+      "content": "According to the WMM2020 report, what are the two sets of Gauss coefficients provided by the World Magnetic Model, what do they represent, and in what units are they expressed?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "2ef0c5a3-ec4c-492f-a43e-b649005b332b",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:20:54.560468969Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2106499832,
+        "load_duration": 286293669,
+        "prompt_eval_count": 1385,
+        "prompt_eval_duration": 319323038,
+        "eval_count": 198,
+        "eval_duration": 1350518679,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--9da365c5-3339-431b-92c4-6221cf4d61f9-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "WMM2020 report Gauss coefficients two sets"
+          },
+          "id": "92159c38-8d61-4b0e-85fd-758b9e71fba7",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1385,
+        "output_tokens": 198,
+        "total_tokens": 1583
+      }
+    },
+    {
+      "content": "12 \n \n1.3 THE WMM20 20 COEFFICIENTS  \nThe model coefficients, also referred to as Gauss coefficients, are listed in Table 2. These \ncoefficients can be used to compute values for the field elements and their annual rates of change \nat any location near the surface of the Earth, and at any date between 2020.0 and 2025.0.  \nTable 2: Final coefficients for WMM2020. Units are nT for the main field, and nT per year for the secular variation. \nThe index n is the degree and m is the order. Since \ud835\udc89\ud835\udc89\ud835\udc8f\ud835\udc8f\n\ud835\udc8e\ud835\udc8e(\ud835\udc95\ud835\udc95\ud835\udfce\ud835\udfce) and \ud835\udc89\ud835\udc89\ud835\udc8f\ud835\udc8f\ud835\udc8e\ud835\udc8e\u0307 (\ud835\udc95\ud835\udc95\ud835\udfce\ud835\udfce) are not defined for \ud835\udc8e\ud835\udc8e = \ud835\udfce\ud835\udfce, the corresponding \nfields are left blank. (The corresponding coefficients are set to zero in the WMM2020 coefficient file.)\nn m g m\nn (t0 )  hm\nn (t0 )  g\uf026m\nn (t0 )  hm\uf026\nn (t0 )  \n1 0 -29404.5  6.7  \n1 1 -1450.7 4652.9 7.7 -25.1 \n2 0 -2500.0  -11.5  \n2 1 2982.0 -2991.6 -7.1 -30.2 \n2 2 1676.8 -734.8 -2.2 -23.9 \n3 0 1363.9  2.8  \n3 1 -2381.0 -82.2 -6.2 5.7 \n3 2 1236.2 241.8 3.4 -1.0 \n3 3 525.7 -542.9 -12.2 1.1 \n4 0 903.1  -1.1\n\n7 \n \nHere, the definition of \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b,\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) is commonly used in geodesy and geomagnetism (e.g., Heiskanen \nand Moritz, 1967, equation 1-60; Langel, 1987, equation 8). Sample functions, for geocentric \nlatitude \ud835\udf11\ud835\udf11\u2032, are: \n \n) 3 'sin5 )( '(sin2\n1) '(sin 2\n0 , 3 \u2212= \u03d5 \u03d5\u03d5P  \n) 'sin5 1 )( ' (cos2\n3) '(sin 2\n1 , 3 \u03d5\u03d5\u03d5 \u2212\u2212 =P\n \n) 'sin1 )( '(sin15 ) '(sin 2\n2 , 3 \u03d5\u03d5\u03d5 \u2212=P  \n'cos15 )'(sin 3\n3 , 3 \u03d5\u03d5 =P  \n(6) \n   \nThese \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b,\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) are related to the \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b\n\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) defined in Abramowitz and Stegun (1972, Chapter 8) or \nGradshteyn and Ryzhik (1994, Chapter 8.7) by \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b,\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) = (\u22121)\ud835\udc5a\ud835\udc5a\ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b\n\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07).  \n \nWMM2020 comprises two sets of Gauss coefficients to degree and order N=12. One set provides a \nspherical harmonic main field model for 2020.0 in units of nT, the other set provides a predictive \nsecular variation model for the period 2020.0 to 2025.0 in units of nT/year. The secular variation \nmodel was derived from geomagnetic data prior to 2020.0. Specifically, it is the average of two\n\nBackground\n\nThe WMM consists of a degree and order 12 spherical-harmonic main (i.e., core-generated) field model of 168 spherical-harmonic Gauss coefficients and degree and order 12 spherical-harmonic Secular Variation (SV) (core-generated, slow temporal variation) field model. WMM2025 supersedes WMM2020 and should replace this model in navigation systems. Also included with the model is computer software (available in C) for computing the magnetic field components X, Y, Z, F, D, I, and H in geodetic coordinates and their temporal variations. The spherical-harmonic expansions used to compute the magnetic field components are the same as the ones described in The US/UK World Magnetic Model for 2015\u20132020: Technical Report.\n\nThe current WMM.COF file uses coefficients with only one decimal place. However, the WMMHR needs more precision to achieve sufficient accuracy due to the increase in degree from 12 to 133. To accommodate this increased precision, the WMMHR has a new coefficient format with 58 character lines (compared to 48-character lines for the WMM).\n\nThe WMMHR coefficients are written to this file in a specific format. If implemented correctly, the WMMHR.COF file format updates to a new WMMHR by replacing the old \u201cWMMHR.COF\u201d file with the new one without any changes to the software. The coefficient file is in ASCII format with one header line, 9044 lines of coefficients data, and two terminating lines. Each data line has 58 characters, ending with a carriage return and a linefeed (\\n\\r).\nWMMHR format\n\nLine 1: \"Header\"\n    2025.0           WMMHR-2025       11/13/2024\n    ^\t                ^\t           ^\n    Epoch\t          Model-name\t      Date of release",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "664198bf-874e-40cc-98db-10c38f137445",
+      "tool_call_id": "92159c38-8d61-4b0e-85fd-758b9e71fba7",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**WMM2020 Gauss Coefficients**\n\n| Set | What it represents | Units |\n|-----|--------------------|-------|\n| **Main\u2011field coefficients** | The spherical\u2011harmonic model of the Earth\u2019s core\u2011generated magnetic field for the epoch **2020.0**. These coefficients are used to compute the magnetic field components (X, Y, Z, F, D, I, H) at any location on or near the Earth\u2019s surface. | **nanotesla (nT)** |\n| **Secular\u2011variation coefficients** | The predictive model of the slow, long\u2011term change (secular variation) of the core\u2011generated field for the period **2020.0\u202f\u2013\u202f2025.0**. They give the annual rate of change of the main\u2011field coefficients. | **nanotesla per year (nT\u202fyr\u207b\u00b9)** |\n\nThese two sets are the only Gauss\u2011coefficient tables supplied in the WMM2020 report. The main\u2011field set provides the static field for the reference epoch, while the secular\u2011variation set allows users to extrapolate the field forward (or backward) in time within the 2020\u20112025 window.  \n\n*Source: WMM2020 Technical Report \u2013 \u201cWMM2020 comprises two sets of Gauss coefficients to degree and order N\u202f=\u202f12. One set provides a spherical harmonic main field model for 2020.0 in units of nT, the other set provides a predictive secular variation model for the period 2020.0 to 2025.0 in units of nT/year.\u201d*",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:20:58.845310262Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4236763524,
+        "load_duration": 282549349,
+        "prompt_eval_count": 2773,
+        "prompt_eval_duration": 363047300,
+        "eval_count": 468,
+        "eval_duration": 3230295115,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--c151b30c-c6ad-4ac7-8224-0ecd1e5aa833-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2773,
+        "output_tokens": 468,
+        "total_tokens": 3241
+      }
+    }
+  ],
+  "id": "Q07",
+  "condition": "rag",
+  "question": "According to the WMM2020 report, what are the two sets of Gauss coefficients provided by the World Magnetic Model, what do they represent, and in what units are they expressed?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

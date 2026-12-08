@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Magnetic moment of a current loop**\n\n| Symbol | Meaning | Units |\n|--------|---------|-------|\n| **\u03bc** | Magnetic dipole moment vector of the loop | A\u00b7m\u00b2 (ampere\u2011square\u2011metre) |\n| **I** | Conventional current flowing in the loop | A (ampere) |\n| **A** | Area of the loop (m\u00b2) | m\u00b2 |\n| **n** | Unit vector normal to the loop\u2019s plane | \u2013 |\n\nThe magnetic moment is defined as\n\n\\[\n\\boxed{\\displaystyle \\boldsymbol{\\mu}= I\\,A\\,\\hat{\\mathbf{n}}}\n\\]\n\n* The magnitude is the product of the current and the area of the loop.  \n* The direction is perpendicular to the plane of the loop, following the **right\u2011hand rule** for conventional current.\n\n---\n\n### Direction rule (right\u2011hand rule)\n\n1. **Curl your fingers** around the loop in the direction of the conventional current (positive charges).  \n2. **Thumb** points in the direction of the magnetic moment vector **\u03bc**.  \n3. The thumb\u2019s direction is the same as the axis of a bar magnet that would produce the same magnetic field outside the loop.\n\n> **Example**  \n> For a square loop lying in the *xy*\u2011plane with current flowing counter\u2011clockwise when viewed from +z, the magnetic moment points **upward** (+z).  \n> If the current were clockwise, the magnetic moment would point downward (\u2013z).\n\n---\n\n### Quick reference\n\n| Current direction (viewed from +z) | Magnetic moment direction |\n|-----------------------------------|---------------------------|\n| Counter\u2011clockwise (CCW)           | +z (upward)               |\n| Clockwise (CW)                   | \u2013z (downward)             |\n\n---\n\n**Sources & Further Reading**\n\n* J. D. Jackson, *Classical Electrodynamics*, 3rd\u202fed., \u00a75.2.  \n* National Oceanic and Atmospheric Administration (NOAA) \u2013 *Magnetic Field Basics* (online guide).  \n* USGS \u2013 *Geomagnetism: Fundamentals* (PDF).\n\nFeel free to ask if you\u2019d like a visual illustration or a deeper dive into how the magnetic moment relates to the magnetic field it produces!",
+  "messages": [
+    {
+      "content": "How is the magnetic moment of a current loop defined, and what rule determines its direction?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "718ed22f-81dc-4e73-aaa1-38443032c3e2",
+      "example": false
+    },
+    {
+      "content": "**Magnetic moment of a current loop**\n\n| Symbol | Meaning | Units |\n|--------|---------|-------|\n| **\u03bc** | Magnetic dipole moment vector of the loop | A\u00b7m\u00b2 (ampere\u2011square\u2011metre) |\n| **I** | Conventional current flowing in the loop | A (ampere) |\n| **A** | Area of the loop (m\u00b2) | m\u00b2 |\n| **n** | Unit vector normal to the loop\u2019s plane | \u2013 |\n\nThe magnetic moment is defined as\n\n\\[\n\\boxed{\\displaystyle \\boldsymbol{\\mu}= I\\,A\\,\\hat{\\mathbf{n}}}\n\\]\n\n* The magnitude is the product of the current and the area of the loop.  \n* The direction is perpendicular to the plane of the loop, following the **right\u2011hand rule** for conventional current.\n\n---\n\n### Direction rule (right\u2011hand rule)\n\n1. **Curl your fingers** around the loop in the direction of the conventional current (positive charges).  \n2. **Thumb** points in the direction of the magnetic moment vector **\u03bc**.  \n3. The thumb\u2019s direction is the same as the axis of a bar magnet that would produce the same magnetic field outside the loop.\n\n> **Example**  \n> For a square loop lying in the *xy*\u2011plane with current flowing counter\u2011clockwise when viewed from +z, the magnetic moment points **upward** (+z).  \n> If the current were clockwise, the magnetic moment would point downward (\u2013z).\n\n---\n\n### Quick reference\n\n| Current direction (viewed from +z) | Magnetic moment direction |\n|-----------------------------------|---------------------------|\n| Counter\u2011clockwise (CCW)           | +z (upward)               |\n| Clockwise (CW)                   | \u2013z (downward)             |\n\n---\n\n**Sources & Further Reading**\n\n* J. D. Jackson, *Classical Electrodynamics*, 3rd\u202fed., \u00a75.2.  \n* National Oceanic and Atmospheric Administration (NOAA) \u2013 *Magnetic Field Basics* (online guide).  \n* USGS \u2013 *Geomagnetism: Fundamentals* (PDF).\n\nFeel free to ask if you\u2019d like a visual illustration or a deeper dive into how the magnetic moment relates to the magnetic field it produces!",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:32:22.176847516Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5039353394,
+        "load_duration": 277373646,
+        "prompt_eval_count": 1365,
+        "prompt_eval_duration": 325552452,
+        "eval_count": 591,
+        "eval_duration": 4020187293,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--4bbf67b9-eb23-401f-b7bf-b02bb386314e-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1365,
+        "output_tokens": 591,
+        "total_tokens": 1956
+      }
+    }
+  ],
+  "id": "Q41",
+  "condition": "rag",
+  "question": "How is the magnetic moment of a current loop defined, and what rule determines its direction?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

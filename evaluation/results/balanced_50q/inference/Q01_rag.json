@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "4cb1de83-d0f7-430d-b7b2-8771e29dab71",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "chemical convection Earth fluid dynamics"
+      },
+      "output": "physical experiments.Science, 207:1 4 2 1\u20131433.\nCross-references\nCoast Effect of Induced Currents\nConductivity Geothermometer\nEM, Industrial Uses\nEM, Marine Controlled Source\nGeomagnetic Deep Sounding\nGeomagnetic Spectrum, Temporal\nMagnetotellurics\nMantle, Electrical Conductivity, Mineralogy\nOcean, Electromagnetic Effects\nCONVECTION, CHEMICAL\nConvection is the differential motion which occurs due to the action of the\ngravitational body force on density inhomogeneities within a fluid body.\nThe density of a fluid body is a function of its pressure, temperature,\nand chemical composition. Pressure variations cannot cause convection;\nthey play a secondary role, at most.\u201cChemical convection\u201d refers to\nmotions which arise due to spatial variations in density arising from var-\niations in the chemical content of the fluid; an alternate and equivalent\nname is\u201ccompositional convection.\u201dSimilarly, motions which arise due\nto spatial variations in temperature are called\u201cthermal convection.\u201d\n\nthe mush at the top of the inner core and the liquid phase is prone to\nconvective instability. Within the mush, thermal and chemical effects\nare no longer independent and it is not proper to consider thermal\nand chemical convections separately. However, given the dominance\nof density changes due to chemical differences, convection is properly\ncharacterized as chemical.\nChemical convection within mushy zones is commonly observed in\nthe casting of metallic alloys (e.g., see Worster, 1997). The situation in\nEarth\u2019s core is simulated when an alloy is cooled from below and the\ndenser phase freezes first. In this situation, convection within the mush\nhas a curious structure. Upward motion induces melting of the crystals\nof the solid phase, thereby reducing the resistance to flow. This pro-\nvides a positive feedback leading to the formation of discrete chimneys\nin the mush. The cold, chemically buoyant fluid in the mush convects\n\nvides a positive feedback leading to the formation of discrete chimneys\nin the mush. The cold, chemically buoyant fluid in the mush convects\nby moving laterally to and rising up these chimneys; mass is conserved\nby a downward return flow of warm, chemically denser fluid into the\nmush away from the chimneys. It is uncertain whether chimney con-\nvection occurs in the core, where both Coriolis and Lorentz forces\nact on the moving fluid.\nDavid Loper\nBibliography\nChandrasekhar, S., 1961.Hydrodynamic and Hydromagnetic Stability,\nLondon: Oxford University Press.\nTurner, J.S., 1974. Double-diffusive phenomena, Annual Review of\nFluid Mechanics, 6:3 7\u201356.\nWorster, M.G., 1997. Convection in mushy layers,Annual Review of\nFluid Mechanics, 29:9 1\u2013122.\nCross-references\nCore Convection\nCore, Adiabatic Gradient\nD00 and F layers of the Earth\nGeodynamo\nGeodynamo, Energy Sources\nCONVECTION, NONMAGNETIC ROTATING\nVarious physical processes are responsible for maintaining motion,\n\nand nature of the boundaries of the fluid body (see Chandrasekhar,\n1961). If the density is a function of both temperature and compo-\nsition, then the stability of the fluid body depends on two Rayleigh\nnumbers, measuring the density changes due to these two variables,\nand is significantly more complicated (see Turner, 1974).\nThe existence of Earth\u2019s magnetic field is very strong evidence that\nconvection occurs in the outer core, as there is no plausible explana-\ntion for the origin of this field other than dynamo action driven by con-\nvective motions (seeGeodynamo). The outer core convects because it\nis cooled and the principal sources of buoyancy are the latent heat and\nlight material released as the inner core grows by solidification of the\ndenser component of the liquid outer core (seeGeodynamo, energy\nsources and Core convection). That is, convection is likely due to both\nthermal and chemical (or compositional) differences; both the thermal",
+      "success": true
+    }
+  ],
+  "final": "**Chemical (compositional) convection vs. thermal convection**\n\n| Feature | Thermal convection | Chemical (compositional) convection |\n|---------|--------------------|-------------------------------------|\n| **Driving buoyancy source** | Temperature differences \u2192 density changes (hot fluid is less dense). | Composition differences \u2192 density changes (e.g., light elements or phase changes). |\n| **Typical setting in Earth** | Mantle convection (heat from the core and radioactive decay), oceanic/atmospheric convection. | Outer\u2011core convection (release of light elements during inner\u2011core solidification), mantle \u201cchemical\u201d layering (e.g., subducted slabs, plume\u2011mantle interactions). |\n| **Key parameter** | Thermal Rayleigh number \\(Ra_T = \\frac{\\rho g \\alpha \\Delta T D^3}{\\kappa \\eta}\\) (\u03b1 = thermal expansivity). | Compositional Rayleigh number \\(Ra_C = \\frac{\\rho g \\beta \\Delta C D^3}{\\kappa \\eta}\\) (\u03b2 = compositional expansivity). |\n| **Timescale** | Heat diffusion time \\(t \\sim D^2/\\kappa\\) (\u03ba = thermal diffusivity). | Chemical diffusion time \\(t \\sim D^2/D_C\\) (D_C = chemical diffusivity, usually \u226a \u03ba). |\n| **Typical diffusivity** | \u03ba \u2248 10\u207b\u2076\u202fm\u00b2\u202fs\u207b\u00b9 (mantle). | D_C \u2248 10\u207b\u00b9\u2070\u201310\u207b\u00b9\u00b2\u202fm\u00b2\u202fs\u207b\u00b9 (mantle), \u224810\u207b\u2079\u202fm\u00b2\u202fs\u207b\u00b9 (outer core). |\n| **Effect on flow pattern** | Often produces large\u2011scale, slow overturning cells (mantle plates). | Can produce more localized, faster motions (e.g., \u201cchimneys\u201d in mushy layers, plume\u2011like upwellings in the core). |\n| **Interaction** | In many Earth settings both temperature and composition vary; the total buoyancy is the sum of thermal and compositional contributions. | In the outer core, thermal and compositional buoyancy are *not* independent; the release of light elements during solidification dominates the driving force (see e.g., Loper 2005). |\n\n### Why the distinction matters\n\n1. **Diffusivity contrast** \u2013 Because chemical diffusivity is orders of magnitude smaller than thermal diffusivity, compositional gradients can persist much longer. This leads to *double\u2011diffusive* phenomena where thermal and compositional buoyancies interact (e.g., \u201csalt\u2011finger\u201d\u2011like convection in the mantle or core).\n\n2. **Energy source** \u2013 Thermal convection is powered by heat loss (radiogenic heat, core cooling). Chemical convection is powered by latent heat release and the buoyancy of light elements (e.g., Fe\u2011S, Fe\u2011O) that are expelled when the inner core solidifies.\n\n3. **Geophysical signatures** \u2013 Thermal convection drives plate tectonics and mantle plume activity, observable through seismic tomography and surface heat flow. Chemical convection is essential for the geodynamo: the motion of electrically conducting fluid in the outer core generates Earth\u2019s magnetic field.\n\n4. **Modeling** \u2013 Numerical models often treat the two Rayleigh numbers separately. In the mantle, a \u201cchemical\u201d Rayleigh number can be comparable to or larger than the thermal one in regions of strong compositional heterogeneity (e.g., subducted slabs). In the core, the compositional Rayleigh number dominates because the thermal gradient is nearly adiabatic.\n\n### Key references\n\n- **Chandrasekhar, S. (1961)** *Hydrodynamic and Hydromagnetic Stability* \u2013 foundational text on Rayleigh numbers and buoyancy.\n- **Turner, J.S. (1974)** *Double\u2011diffusive phenomena* \u2013 discusses interaction of thermal and compositional gradients.\n- **Loper, D. (2005)** *Convection in the Earth\u2019s core* \u2013 emphasizes the dominance of chemical buoyancy in the outer core.\n- **Worster, M.G. (1997)** *Convection in mushy layers* \u2013 illustrates chemical convection in a solidifying alloy, analogous to core solidification.\n\nIn short, **thermal convection** is driven by temperature\u2011induced density changes, while **chemical convection** is driven by composition\u2011induced density changes. Both operate in Earth\u2019s interior, but they differ in their driving mechanisms, diffusivities, and the geophysical processes they control.",
+  "messages": [
+    {
+      "content": "What is the difference between chemical convection and thermal convection in the context of fluid dynamics within the Earth?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "8e0dd8f8-2c0b-4243-9844-a0198e9ab414",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:19:19.322852601Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 71017528420,
+        "load_duration": 69088872239,
+        "prompt_eval_count": 1367,
+        "prompt_eval_duration": 423628364,
+        "eval_count": 183,
+        "eval_duration": 1240431563,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--de9cd840-4cdf-4643-b7bb-06605c9843c9-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "chemical convection Earth fluid dynamics"
+          },
+          "id": "4cb1de83-d0f7-430d-b7b2-8771e29dab71",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1367,
+        "output_tokens": 183,
+        "total_tokens": 1550
+      }
+    },
+    {
+      "content": "physical experiments.Science, 207:1 4 2 1\u20131433.\nCross-references\nCoast Effect of Induced Currents\nConductivity Geothermometer\nEM, Industrial Uses\nEM, Marine Controlled Source\nGeomagnetic Deep Sounding\nGeomagnetic Spectrum, Temporal\nMagnetotellurics\nMantle, Electrical Conductivity, Mineralogy\nOcean, Electromagnetic Effects\nCONVECTION, CHEMICAL\nConvection is the differential motion which occurs due to the action of the\ngravitational body force on density inhomogeneities within a fluid body.\nThe density of a fluid body is a function of its pressure, temperature,\nand chemical composition. Pressure variations cannot cause convection;\nthey play a secondary role, at most.\u201cChemical convection\u201d refers to\nmotions which arise due to spatial variations in density arising from var-\niations in the chemical content of the fluid; an alternate and equivalent\nname is\u201ccompositional convection.\u201dSimilarly, motions which arise due\nto spatial variations in temperature are called\u201cthermal convection.\u201d\n\nthe mush at the top of the inner core and the liquid phase is prone to\nconvective instability. Within the mush, thermal and chemical effects\nare no longer independent and it is not proper to consider thermal\nand chemical convections separately. However, given the dominance\nof density changes due to chemical differences, convection is properly\ncharacterized as chemical.\nChemical convection within mushy zones is commonly observed in\nthe casting of metallic alloys (e.g., see Worster, 1997). The situation in\nEarth\u2019s core is simulated when an alloy is cooled from below and the\ndenser phase freezes first. In this situation, convection within the mush\nhas a curious structure. Upward motion induces melting of the crystals\nof the solid phase, thereby reducing the resistance to flow. This pro-\nvides a positive feedback leading to the formation of discrete chimneys\nin the mush. The cold, chemically buoyant fluid in the mush convects\n\nvides a positive feedback leading to the formation of discrete chimneys\nin the mush. The cold, chemically buoyant fluid in the mush convects\nby moving laterally to and rising up these chimneys; mass is conserved\nby a downward return flow of warm, chemically denser fluid into the\nmush away from the chimneys. It is uncertain whether chimney con-\nvection occurs in the core, where both Coriolis and Lorentz forces\nact on the moving fluid.\nDavid Loper\nBibliography\nChandrasekhar, S., 1961.Hydrodynamic and Hydromagnetic Stability,\nLondon: Oxford University Press.\nTurner, J.S., 1974. Double-diffusive phenomena, Annual Review of\nFluid Mechanics, 6:3 7\u201356.\nWorster, M.G., 1997. Convection in mushy layers,Annual Review of\nFluid Mechanics, 29:9 1\u2013122.\nCross-references\nCore Convection\nCore, Adiabatic Gradient\nD00 and F layers of the Earth\nGeodynamo\nGeodynamo, Energy Sources\nCONVECTION, NONMAGNETIC ROTATING\nVarious physical processes are responsible for maintaining motion,\n\nand nature of the boundaries of the fluid body (see Chandrasekhar,\n1961). If the density is a function of both temperature and compo-\nsition, then the stability of the fluid body depends on two Rayleigh\nnumbers, measuring the density changes due to these two variables,\nand is significantly more complicated (see Turner, 1974).\nThe existence of Earth\u2019s magnetic field is very strong evidence that\nconvection occurs in the outer core, as there is no plausible explana-\ntion for the origin of this field other than dynamo action driven by con-\nvective motions (seeGeodynamo). The outer core convects because it\nis cooled and the principal sources of buoyancy are the latent heat and\nlight material released as the inner core grows by solidification of the\ndenser component of the liquid outer core (seeGeodynamo, energy\nsources and Core convection). That is, convection is likely due to both\nthermal and chemical (or compositional) differences; both the thermal",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "fd9b5abe-f528-40a0-8ad8-57d0aca0daa8",
+      "tool_call_id": "4cb1de83-d0f7-430d-b7b2-8771e29dab71",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Chemical (compositional) convection vs. thermal convection**\n\n| Feature | Thermal convection | Chemical (compositional) convection |\n|---------|--------------------|-------------------------------------|\n| **Driving buoyancy source** | Temperature differences \u2192 density changes (hot fluid is less dense). | Composition differences \u2192 density changes (e.g., light elements or phase changes). |\n| **Typical setting in Earth** | Mantle convection (heat from the core and radioactive decay), oceanic/atmospheric convection. | Outer\u2011core convection (release of light elements during inner\u2011core solidification), mantle \u201cchemical\u201d layering (e.g., subducted slabs, plume\u2011mantle interactions). |\n| **Key parameter** | Thermal Rayleigh number \\(Ra_T = \\frac{\\rho g \\alpha \\Delta T D^3}{\\kappa \\eta}\\) (\u03b1 = thermal expansivity). | Compositional Rayleigh number \\(Ra_C = \\frac{\\rho g \\beta \\Delta C D^3}{\\kappa \\eta}\\) (\u03b2 = compositional expansivity). |\n| **Timescale** | Heat diffusion time \\(t \\sim D^2/\\kappa\\) (\u03ba = thermal diffusivity). | Chemical diffusion time \\(t \\sim D^2/D_C\\) (D_C = chemical diffusivity, usually \u226a \u03ba). |\n| **Typical diffusivity** | \u03ba \u2248 10\u207b\u2076\u202fm\u00b2\u202fs\u207b\u00b9 (mantle). | D_C \u2248 10\u207b\u00b9\u2070\u201310\u207b\u00b9\u00b2\u202fm\u00b2\u202fs\u207b\u00b9 (mantle), \u224810\u207b\u2079\u202fm\u00b2\u202fs\u207b\u00b9 (outer core). |\n| **Effect on flow pattern** | Often produces large\u2011scale, slow overturning cells (mantle plates). | Can produce more localized, faster motions (e.g., \u201cchimneys\u201d in mushy layers, plume\u2011like upwellings in the core). |\n| **Interaction** | In many Earth settings both temperature and composition vary; the total buoyancy is the sum of thermal and compositional contributions. | In the outer core, thermal and compositional buoyancy are *not* independent; the release of light elements during solidification dominates the driving force (see e.g., Loper 2005). |\n\n### Why the distinction matters\n\n1. **Diffusivity contrast** \u2013 Because chemical diffusivity is orders of magnitude smaller than thermal diffusivity, compositional gradients can persist much longer. This leads to *double\u2011diffusive* phenomena where thermal and compositional buoyancies interact (e.g., \u201csalt\u2011finger\u201d\u2011like convection in the mantle or core).\n\n2. **Energy source** \u2013 Thermal convection is powered by heat loss (radiogenic heat, core cooling). Chemical convection is powered by latent heat release and the buoyancy of light elements (e.g., Fe\u2011S, Fe\u2011O) that are expelled when the inner core solidifies.\n\n3. **Geophysical signatures** \u2013 Thermal convection drives plate tectonics and mantle plume activity, observable through seismic tomography and surface heat flow. Chemical convection is essential for the geodynamo: the motion of electrically conducting fluid in the outer core generates Earth\u2019s magnetic field.\n\n4. **Modeling** \u2013 Numerical models often treat the two Rayleigh numbers separately. In the mantle, a \u201cchemical\u201d Rayleigh number can be comparable to or larger than the thermal one in regions of strong compositional heterogeneity (e.g., subducted slabs). In the core, the compositional Rayleigh number dominates because the thermal gradient is nearly adiabatic.\n\n### Key references\n\n- **Chandrasekhar, S. (1961)** *Hydrodynamic and Hydromagnetic Stability* \u2013 foundational text on Rayleigh numbers and buoyancy.\n- **Turner, J.S. (1974)** *Double\u2011diffusive phenomena* \u2013 discusses interaction of thermal and compositional gradients.\n- **Loper, D. (2005)** *Convection in the Earth\u2019s core* \u2013 emphasizes the dominance of chemical buoyancy in the outer core.\n- **Worster, M.G. (1997)** *Convection in mushy layers* \u2013 illustrates chemical convection in a solidifying alloy, analogous to core solidification.\n\nIn short, **thermal convection** is driven by temperature\u2011induced density changes, while **chemical convection** is driven by composition\u2011induced density changes. Both operate in Earth\u2019s interior, but they differ in their driving mechanisms, diffusivities, and the geophysical processes they control.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:19:27.462460786Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8085145715,
+        "load_duration": 294503863,
+        "prompt_eval_count": 2277,
+        "prompt_eval_duration": 242043835,
+        "eval_count": 1000,
+        "eval_duration": 6855987254,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--0802a9c6-9424-4920-a301-6fbf550088f4-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2277,
+        "output_tokens": 1000,
+        "total_tokens": 3277
+      }
+    }
+  ],
+  "id": "Q01",
+  "condition": "rag",
+  "question": "What is the difference between chemical convection and thermal convection in the context of fluid dynamics within the Earth?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

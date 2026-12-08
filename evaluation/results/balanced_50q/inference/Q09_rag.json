@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Positive annual change in the northward (X) component**\n\n| Symbol | Meaning | Typical units | What a *positive* \u0394X (annual change) indicates |\n|--------|---------|---------------|-----------------------------------------------|\n| **X** | The component of the geomagnetic field that points toward geographic North (i.e., the \u201cnorthward\u201d direction in the Earth\u2011fixed frame). | nanotesla (nT) | The magnetic field is becoming *stronger* in the northward direction at that location. In other words, the field lines are shifting slightly toward the geographic North, or the field\u2019s intensity in the northward direction is increasing. |\n\n- **Magnitude**: A \u0394X of +5\u202fnT\u202fyr\u207b\u00b9 means the northward component is increasing by 5\u202fnT each year.\n- **Interpretation**: This is a secular\u2011variation (SV) signal. It can be caused by changes in the fluid motions in the outer core that generate the geomagnetic field, or by the motion of the magnetic \u201csecular\u2011variation pole\u201d (the point on the Earth\u2019s surface where the field is purely vertical). A positive \u0394X is often seen in the high\u2011latitude regions where the magnetic pole is moving southward (i.e., the field lines are \u201cpulling\u201d northward).\n\n---\n\n### How it appears on a **North Polar Stereographic Projection** map\n\nA North Polar Stereographic Projection is a map that projects the northern hemisphere onto a plane with the North Pole at the center. It is commonly used for visualizing high\u2011latitude geomagnetic data.\n\n| Feature | What it looks like | How to read it |\n|---------|-------------------|----------------|\n| **Vector arrows** | Each arrow points in the direction of the secular\u2011variation vector (\u0394X, \u0394Y). | The arrow\u2019s *direction* shows the direction of the change; the *length* is proportional to the magnitude of the change. |\n| **Color\u2011coded \u0394X values** | A color scale (often red for positive, blue for negative) is overlaid on the map. | Positive \u0394X values are shown in the \u201cpositive\u201d color (e.g., red). The farther from the pole, the more the color changes. |\n| **Contours of \u0394X** | Lines of constant \u0394X (e.g., every 2\u202fnT\u202fyr\u207b\u00b9). | These contours help you see how \u0394X varies spatially. |\n\n#### Example representation\n\n```\n          North Pole\n              |\n              |   \u0394X > 0 (red arrows)\n              |   \u0394X < 0 (blue arrows)\n              |\n   \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n   (Latitude 90\u00b0)          (Latitude 60\u00b0)\n```\n\n- **Arrows pointing northward**: A positive \u0394X at a given latitude means the arrow will point roughly toward the center of the map (the North Pole).  \n- **Red color**: Indicates the magnitude of the positive change.  \n- **Length of arrow**: Scaled to the magnitude (e.g., 1\u202fnT\u202fyr\u207b\u00b9 = 1\u202fmm on the plot).  \n\n---\n\n### Quick recap\n\n- **Positive \u0394X** = increasing northward magnetic field component (field lines moving northward).  \n- On a **North Polar Stereographic Projection**, this is shown as **north\u2011pointing arrows** (or red color) whose length or intensity reflects the magnitude of the change.  \n\nFeel free to let me know if you\u2019d like a visual example or a plot of actual \u0394X data for a specific region!",
+  "messages": [
+    {
+      "content": "In the context of geomagnetic field analysis, what does a positive annual change in the north component (X) indicate, and how is this represented on a North Polar Stereographic Projection map?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "6950f210-9f34-4619-85e9-bfcd26470846",
+      "example": false
+    },
+    {
+      "content": "**Positive annual change in the northward (X) component**\n\n| Symbol | Meaning | Typical units | What a *positive* \u0394X (annual change) indicates |\n|--------|---------|---------------|-----------------------------------------------|\n| **X** | The component of the geomagnetic field that points toward geographic North (i.e., the \u201cnorthward\u201d direction in the Earth\u2011fixed frame). | nanotesla (nT) | The magnetic field is becoming *stronger* in the northward direction at that location. In other words, the field lines are shifting slightly toward the geographic North, or the field\u2019s intensity in the northward direction is increasing. |\n\n- **Magnitude**: A \u0394X of +5\u202fnT\u202fyr\u207b\u00b9 means the northward component is increasing by 5\u202fnT each year.\n- **Interpretation**: This is a secular\u2011variation (SV) signal. It can be caused by changes in the fluid motions in the outer core that generate the geomagnetic field, or by the motion of the magnetic \u201csecular\u2011variation pole\u201d (the point on the Earth\u2019s surface where the field is purely vertical). A positive \u0394X is often seen in the high\u2011latitude regions where the magnetic pole is moving southward (i.e., the field lines are \u201cpulling\u201d northward).\n\n---\n\n### How it appears on a **North Polar Stereographic Projection** map\n\nA North Polar Stereographic Projection is a map that projects the northern hemisphere onto a plane with the North Pole at the center. It is commonly used for visualizing high\u2011latitude geomagnetic data.\n\n| Feature | What it looks like | How to read it |\n|---------|-------------------|----------------|\n| **Vector arrows** | Each arrow points in the direction of the secular\u2011variation vector (\u0394X, \u0394Y). | The arrow\u2019s *direction* shows the direction of the change; the *length* is proportional to the magnitude of the change. |\n| **Color\u2011coded \u0394X values** | A color scale (often red for positive, blue for negative) is overlaid on the map. | Positive \u0394X values are shown in the \u201cpositive\u201d color (e.g., red). The farther from the pole, the more the color changes. |\n| **Contours of \u0394X** | Lines of constant \u0394X (e.g., every 2\u202fnT\u202fyr\u207b\u00b9). | These contours help you see how \u0394X varies spatially. |\n\n#### Example representation\n\n```\n          North Pole\n              |\n              |   \u0394X > 0 (red arrows)\n              |   \u0394X < 0 (blue arrows)\n              |\n   \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n   (Latitude 90\u00b0)          (Latitude 60\u00b0)\n```\n\n- **Arrows pointing northward**: A positive \u0394X at a given latitude means the arrow will point roughly toward the center of the map (the North Pole).  \n- **Red color**: Indicates the magnitude of the positive change.  \n- **Length of arrow**: Scaled to the magnitude (e.g., 1\u202fnT\u202fyr\u207b\u00b9 = 1\u202fmm on the plot).  \n\n---\n\n### Quick recap\n\n- **Positive \u0394X** = increasing northward magnetic field component (field lines moving northward).  \n- On a **North Polar Stereographic Projection**, this is shown as **north\u2011pointing arrows** (or red color) whose length or intensity reflects the magnitude of the change.  \n\nFeel free to let me know if you\u2019d like a visual example or a plot of actual \u0394X data for a specific region!",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:21:43.733228012Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 15762480261,
+        "load_duration": 288848411,
+        "prompt_eval_count": 1386,
+        "prompt_eval_duration": 318931060,
+        "eval_count": 2020,
+        "eval_duration": 13778831786,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--43770525-fa5b-43a1-9634-cffb06c000ff-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1386,
+        "output_tokens": 2020,
+        "total_tokens": 3406
+      }
+    }
+  ],
+  "id": "Q09",
+  "condition": "rag",
+  "question": "In the context of geomagnetic field analysis, what does a positive annual change in the north component (X) indicate, and how is this represented on a North Polar Stereographic Projection map?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

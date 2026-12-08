@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "",
+  "messages": [
+    {
+      "content": "Who first distinguished between geomagnetic quiet (calm) and magnetic disturbance (activity), and what term did Humboldt later coin for intense magnetic disturbances?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "0085a8a1-9ae5-49c3-976f-4ee321a3aebb",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:29:11.331885914Z",
+        "done": true,
+        "done_reason": "length",
+        "total_duration": 15986561172,
+        "load_duration": 286919311,
+        "prompt_eval_count": 1376,
+        "prompt_eval_duration": 320191136,
+        "eval_count": 2048,
+        "eval_duration": 13976191073,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--5102de3d-fe9f-4b1c-836c-21188034cf7a-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1376,
+        "output_tokens": 2048,
+        "total_tokens": 3424
+      }
+    }
+  ],
+  "id": "Q31",
+  "condition": "rag",
+  "question": "Who first distinguished between geomagnetic quiet (calm) and magnetic disturbance (activity), and what term did Humboldt later coin for intense magnetic disturbances?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

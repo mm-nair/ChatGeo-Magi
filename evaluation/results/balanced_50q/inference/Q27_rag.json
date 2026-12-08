@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "dc4961a0-24a4-4c8f-9340-a017e23b2123",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "Magsat Attitude Transfer System ATS optical technique laser interferometer"
+      },
+      "output": "s ystem, the Attitude Transfer System (ATS), used \nan optical technique involving mirrors attached to \nthe vector sensor to make the necessary measure\u00ad\nment ( s ee the article by Fountain el al. in this \nissue). \nThe elements of the ATS and the two star \ncameras had to be tied together mechanically in \ns ome permanent and extremely stable fashion. The \ns tructure to achieve this was the optical bench, a \nbuilt-up a s sembly of graphite fiber and epoxy resin \nthat provided a near-zero coefficient of thermal ex\u00ad\npansion. The bench was attached to the satellite at \nfive points, two of which were released by pyro\u00ad\ntechnic devices after the satellite was in orbit. The \nFig. 5- The precession of the \nMagsat orbit plane with time. \nThe Magsat orbit plane makes \nan angle of gr with the \nearth's equatorial plane. At \nthis inclination (and at the \naltitude of Magsat), the equa\u00ad\ntorial bulge of the earth \ncauses the orbit plane to ro\u00ad\ntate above the polar axis at \n1\u00b0/day, just the right amount\n\nwould allow six months of fully sunlit orbits. \nLaunch actually occurred at the end of October \n1979, so 5 Y 2 months of fully sunlit orbits were ob\u00ad\ntained. \nTHE SPACECRAFT \nMagsat was intended to measure the vector com\u00ad\nponents of the earth's field to an accuracy of \n0.01 %; thi s meant that the orientation of the vec\u00ad\ntor sensors must be known to 15 arc-s accuracy. \nThe star camera s were good to an accuracy of 10 \narc-s, but they had 2 kg of essential magnetic \nshielding that would distort the magnetic field. An \nextendable boom was needed to put the vector sen\u00ad\ns ors 6 meters away from the magnetic disturbance \ncaused by the star cameras. But it was not possible \nfor the boom to be mechanically stable to 5 arc-so \nA system was needed to measure the orientation of \nt he vector s ensors relative to the star cameras. This \ns ystem, the Attitude Transfer System (ATS), used \nan optical technique involving mirrors attached to \nthe vector sensor to make the necessary measure\u00ad\n\nmeters long. The air drag on the boom \nwas used to balance the aerodynamic \ntorques in yaw. \nAttitude Control System - The \nsystem that controlled the s atellite at\u00ad\ntitude; in Magsat it held the satellite \nproperly oriented wi t h respect to the \nearth and the orbit plane . It consisted \nprimarily of a momentum wheel with an \nintegral infrared earth horizon scanner, \nmagnetic torque coils, gyro system, and \nassociated electronics. \nAttitude Transfer System (A TS) - An \nelectronic and optical system for mea\u00ad\nsuring the orientation of the vector \nmagnetometer s ensor relative to the star \ncameras. Two optical heads of the A TS \nwere mounted on the optical bench near \nthe star cameras . One of the heads \ntransmitted a beam of light to a plane \nmirror on the back of the vector magne\u00ad\ntometer. The beam was reflected back \ninto the same head where it s angular \ndeviation wa s mea s ured and two angles \nof the plane mirror were determined . \nThe second head s en t a beam of light to\n\nFig. B- The configuration of Magsat. \nTape recorder \nATS electronics \nTemperature control electronics \nSolar aspect sensor electronics \nB-axis (Z) magnetic coil \nAerotrim boom \nI R horizon scanner \nand momentum wheel \nBase module \ncontaining: \nAttitude control system \nCommand system \nData formatter \nNutation damper \nOscillator \nPower supply \nTelemetry \nTransponder \nSolar cell array \nATS roll \ndihedral \n~D~ip~o~l~e~a~n~te~n_n_a __ ~. ____________ m __ irror ~=====;==~~~ \nstruments of Magsat consisted of a \nthree-axis vector magnetometer and a \nscalar magnetometer for measuring the \nmagnetic field of the earth_ The vector \nmagnetometer sensor had three small \nmagnetic elements, each sensitive to one \ncomponent of the earth's field_ The \nscalar magnetometer measured only the \nmagnitude of the field by optical pump\u00ad\ning of atomic excitation states in cesium-\n133 gas. \nMomentum Wheel - Magsat had an \ninternal tungsten wheel that spun at \nabout 1500 rpm_ This rotation provided",
+      "success": true
+    }
+  ],
+  "final": "**Purpose of the ATS**\n\nThe Attitude Transfer System (ATS) was built to **transfer the attitude (orientation) measured by the satellite\u2019s star cameras to the vector magnetometer**.  \nThe star cameras could determine the spacecraft\u2019s attitude to about 10\u202farc\u2011seconds, but they were heavily magnetically shielded (\u2248\u202f2\u202fkg of shielding) and therefore could not be placed close to the magnetometer.  \nA 6\u2011m boom was used to keep the magnetometer away from the cameras, but the boom itself could not be made mechanically stable to the required 15\u202farc\u2011second accuracy.  \nThus the ATS was required to **measure the relative orientation of the vector magnetometer with respect to the star\u2011camera reference frame** so that the magnetic field vector could be referenced to true Earth coordinates with the desired 0.01\u202f% accuracy.\n\n**Optical technique employed**\n\nThe ATS used a simple **optical angle\u2011measurement system**:\n\n* Two optical heads were mounted on an optical bench near the star cameras.  \n* One head transmitted a beam of light to a **plane mirror attached to the back of the vector magnetometer**.  \n* The beam was reflected back into the same head, and the **angular deviation of the returned beam** was measured.  \n* From this deviation the two angles of the plane mirror (and therefore the orientation of the magnetometer) were determined.\n\nIn short, the ATS used a **laser\u2011beam (or light\u2011beam) reflected off a plane mirror on the magnetometer** to transfer the attitude from the star cameras to the magnetometer.  \n\n*Source: \u201cMagsat\u201d technical documentation \u2013 Attitude Transfer System description (see the excerpt above).*",
+  "messages": [
+    {
+      "content": "What was the purpose of the Attitude Transfer System (ATS) on the Magsat satellite, and what optical technique did it employ to achieve this purpose?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "552a6088-70e6-4e55-a0da-27376936e2cc",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:27:54.506149498Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3615193143,
+        "load_duration": 278554985,
+        "prompt_eval_count": 1379,
+        "prompt_eval_duration": 317681225,
+        "eval_count": 403,
+        "eval_duration": 2735519071,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--49bf4c5e-1121-4138-8487-0772ec5f45ee-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "Magsat Attitude Transfer System ATS optical technique laser interferometer"
+          },
+          "id": "dc4961a0-24a4-4c8f-9340-a017e23b2123",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1379,
+        "output_tokens": 403,
+        "total_tokens": 1782
+      }
+    },
+    {
+      "content": "s ystem, the Attitude Transfer System (ATS), used \nan optical technique involving mirrors attached to \nthe vector sensor to make the necessary measure\u00ad\nment ( s ee the article by Fountain el al. in this \nissue). \nThe elements of the ATS and the two star \ncameras had to be tied together mechanically in \ns ome permanent and extremely stable fashion. The \ns tructure to achieve this was the optical bench, a \nbuilt-up a s sembly of graphite fiber and epoxy resin \nthat provided a near-zero coefficient of thermal ex\u00ad\npansion. The bench was attached to the satellite at \nfive points, two of which were released by pyro\u00ad\ntechnic devices after the satellite was in orbit. The \nFig. 5- The precession of the \nMagsat orbit plane with time. \nThe Magsat orbit plane makes \nan angle of gr with the \nearth's equatorial plane. At \nthis inclination (and at the \naltitude of Magsat), the equa\u00ad\ntorial bulge of the earth \ncauses the orbit plane to ro\u00ad\ntate above the polar axis at \n1\u00b0/day, just the right amount\n\nwould allow six months of fully sunlit orbits. \nLaunch actually occurred at the end of October \n1979, so 5 Y 2 months of fully sunlit orbits were ob\u00ad\ntained. \nTHE SPACECRAFT \nMagsat was intended to measure the vector com\u00ad\nponents of the earth's field to an accuracy of \n0.01 %; thi s meant that the orientation of the vec\u00ad\ntor sensors must be known to 15 arc-s accuracy. \nThe star camera s were good to an accuracy of 10 \narc-s, but they had 2 kg of essential magnetic \nshielding that would distort the magnetic field. An \nextendable boom was needed to put the vector sen\u00ad\ns ors 6 meters away from the magnetic disturbance \ncaused by the star cameras. But it was not possible \nfor the boom to be mechanically stable to 5 arc-so \nA system was needed to measure the orientation of \nt he vector s ensors relative to the star cameras. This \ns ystem, the Attitude Transfer System (ATS), used \nan optical technique involving mirrors attached to \nthe vector sensor to make the necessary measure\u00ad\n\nmeters long. The air drag on the boom \nwas used to balance the aerodynamic \ntorques in yaw. \nAttitude Control System - The \nsystem that controlled the s atellite at\u00ad\ntitude; in Magsat it held the satellite \nproperly oriented wi t h respect to the \nearth and the orbit plane . It consisted \nprimarily of a momentum wheel with an \nintegral infrared earth horizon scanner, \nmagnetic torque coils, gyro system, and \nassociated electronics. \nAttitude Transfer System (A TS) - An \nelectronic and optical system for mea\u00ad\nsuring the orientation of the vector \nmagnetometer s ensor relative to the star \ncameras. Two optical heads of the A TS \nwere mounted on the optical bench near \nthe star cameras . One of the heads \ntransmitted a beam of light to a plane \nmirror on the back of the vector magne\u00ad\ntometer. The beam was reflected back \ninto the same head where it s angular \ndeviation wa s mea s ured and two angles \nof the plane mirror were determined . \nThe second head s en t a beam of light to\n\nFig. B- The configuration of Magsat. \nTape recorder \nATS electronics \nTemperature control electronics \nSolar aspect sensor electronics \nB-axis (Z) magnetic coil \nAerotrim boom \nI R horizon scanner \nand momentum wheel \nBase module \ncontaining: \nAttitude control system \nCommand system \nData formatter \nNutation damper \nOscillator \nPower supply \nTelemetry \nTransponder \nSolar cell array \nATS roll \ndihedral \n~D~ip~o~l~e~a~n~te~n_n_a __ ~. ____________ m __ irror ~=====;==~~~ \nstruments of Magsat consisted of a \nthree-axis vector magnetometer and a \nscalar magnetometer for measuring the \nmagnetic field of the earth_ The vector \nmagnetometer sensor had three small \nmagnetic elements, each sensitive to one \ncomponent of the earth's field_ The \nscalar magnetometer measured only the \nmagnitude of the field by optical pump\u00ad\ning of atomic excitation states in cesium-\n133 gas. \nMomentum Wheel - Magsat had an \ninternal tungsten wheel that spun at \nabout 1500 rpm_ This rotation provided",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "b1b028eb-1e2d-45c6-84f3-a8370d55f923",
+      "tool_call_id": "dc4961a0-24a4-4c8f-9340-a017e23b2123",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Purpose of the ATS**\n\nThe Attitude Transfer System (ATS) was built to **transfer the attitude (orientation) measured by the satellite\u2019s star cameras to the vector magnetometer**.  \nThe star cameras could determine the spacecraft\u2019s attitude to about 10\u202farc\u2011seconds, but they were heavily magnetically shielded (\u2248\u202f2\u202fkg of shielding) and therefore could not be placed close to the magnetometer.  \nA 6\u2011m boom was used to keep the magnetometer away from the cameras, but the boom itself could not be made mechanically stable to the required 15\u202farc\u2011second accuracy.  \nThus the ATS was required to **measure the relative orientation of the vector magnetometer with respect to the star\u2011camera reference frame** so that the magnetic field vector could be referenced to true Earth coordinates with the desired 0.01\u202f% accuracy.\n\n**Optical technique employed**\n\nThe ATS used a simple **optical angle\u2011measurement system**:\n\n* Two optical heads were mounted on an optical bench near the star cameras.  \n* One head transmitted a beam of light to a **plane mirror attached to the back of the vector magnetometer**.  \n* The beam was reflected back into the same head, and the **angular deviation of the returned beam** was measured.  \n* From this deviation the two angles of the plane mirror (and therefore the orientation of the magnetometer) were determined.\n\nIn short, the ATS used a **laser\u2011beam (or light\u2011beam) reflected off a plane mirror on the magnetometer** to transfer the attitude from the star cameras to the magnetometer.  \n\n*Source: \u201cMagsat\u201d technical documentation \u2013 Attitude Transfer System description (see the excerpt above).*",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:27:59.527665299Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4974105520,
+        "load_duration": 280876596,
+        "prompt_eval_count": 2382,
+        "prompt_eval_duration": 256987176,
+        "eval_count": 582,
+        "eval_duration": 3998072892,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--f167de83-1032-4f38-a702-04a8f7c303fa-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2382,
+        "output_tokens": 582,
+        "total_tokens": 2964
+      }
+    }
+  ],
+  "id": "Q27",
+  "condition": "rag",
+  "question": "What was the purpose of the Attitude Transfer System (ATS) on the Magsat satellite, and what optical technique did it employ to achieve this purpose?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

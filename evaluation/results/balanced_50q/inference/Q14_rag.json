@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "50a91517-2bbe-45d4-aa25-344534420427",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "Backus effect geomagnetic field modeling total field intensity measurements"
+      },
+      "output": "not one would surely be better off using scalar measurements (with typical accuracy of < 1nT) than vector components\nwhich are usually several nT, because of the need to orient a low earth orbiting measurement platform within an Earth\ncentered reference frame. However the effect is real. Independent \ufb01eld models using exclusively vector or scalar Magsat\ndata predict similar intensity at Earth\u2019s surface, but show differences of up to 2000 nT in the vector components. This\nre\ufb02ects the fact that optimization in the |B|model is insensitive to errors perpendicular to the \ufb01eld, while the full vector is\nsensitive mis\ufb01t in all directions. This perpendicular error effect is also referred to as the Backus effect.\nSubsequently, Khokhlov, Hulot and Le Mou\u00a8el (Geophys. J. Internat. 130, pp 701-3, 1997) showed that if knowledge of\n23\n\nBibliography\nBackus, G.E., 1968. Application of a nonlinear boundary value pro-\nblem for Laplace\u2019s equation to gravity and geomagnetic intensity\nsurveys. Quarterly Journal of Mechanics and Applied Mathe-\nmatics, 21: 195\u2013221.\nBackus, G.E., 1970. Nonuniqueness of the external geomagnetic field\ndetermined by surface intensity measurements.Journal of Geophy-\nsical Research, 75: 6339\u20136341.\nBloxham, J., 1985. Geomagnetic secular variation. PhD thesis, Cam-\nbridge University, Cambridge.\nHulot, G., Khokhlov, A., and Mou\u00ebl, J.L.L., 1997. Uniqueness of\nmainly dipolar magnetic fields recovered from directional data.\nGeophysical Journal International, 129: 347\u2013354.\nHutcheson, K., and Gubbins, D., 1990. A model of the geomagnetic\nfield for the 17th century.Journal of Geophysical Research, 95:\n10,769\u201310,781.\nKellogg, O.D., 1953.Foundations of Potential Theory.New York: Dover.\nKhokhlov, A., Hulot, G., and Mou\u00ebl, J.L.L., 1997. On the Backus\neffect\u2014 I. Geophysical Journal International, 130: 701\u2013703.\n\nfields would give exactly the same values of total intensity, but two\ndifferent models. The details of nonuniqueness of fields based on\ntotal field observations are given by Backus (1970). Empirically it\nhas been observed that fitting MAGSAT intensity data produces\nmodels whose~B can differ from the vector field components\nmeasured by the satellite by somethousands of nanoteslas near the\nequator.\nSpherical harmonic analysis is an appropriate way of modeling the\ngeomagnetic field. Considering only the part of the geomagnetic field\nwhose sources lie beneath the Earth\u2019s surface, Eq. (7) is used. How-\never, this equation describes both the main field (with sources in the\ncore) and the crustal field (with sources in the Earth\u2019s crust).\nThe Gauss coefficients can be interpreted in terms of \u201csources\u201d\nat the Earth \u2019s center. The first term, g0\n1, is associated with the\ngeocentric dipole oriented along the vertical axis, with dipole\nmomentg0\n\nof complete and perfect data is of purely academic interest. However, experience in making magnetic \ufb01eld models based\nexclusively on one kind of observation has shown that this is not the case.\n3:4.1 Limitations on Uniqueness\nNon-Uniqueness and |B|\nThe fact that Br on a surface S(a) uniquely determines the \ufb01eld (because it is the solution of a Neumann boundary value\nproblem for Laplace\u2019s equation) might lead one to hope that complete measurements of |B|(the magnitude of the \ufb01eld)\nwould uniquely specify the internal magnetic \ufb01eld to within a sign. Most marine observations are of |B|and so are many\nsatellite measurements, and scalar observations are generally more accurate than their vector counterparts so there might be\nadvantages to just using those data in modeling. For the case of intensity data alone, George Backus showed in 1968 (Q. J.\nMech and Appl. Math 21, pp 195-221, 1968; and J. Geophys. Res. 75, pp 6339-41, 1970; see also Jacobs,Geomagnetism,",
+      "success": true
+    }
+  ],
+  "final": "**Backus effect \u2013 a quick definition**\n\nThe *Backus effect* (named after G.\u202fE.\u202fBackus, 1968\u202f&\u202f1970) is the non\u2011uniqueness that arises when you try to recover the full vector magnetic field from **only the scalar total\u2011field intensity** (|B|) measured on a surface.  \nBecause |B| is a scalar, the inversion problem is insensitive to any component of the magnetic field that is **perpendicular to the field direction**. As a result, many different vector fields can produce exactly the same |B| distribution on the measurement surface.\n\n---\n\n### How the effect shows up in practice\n\n| **Aspect** | **What happens** | **Typical consequence** |\n|------------|------------------|------------------------|\n| **Modeling with |B| only** | The inversion is formulated as a minimisation of the difference between observed and modelled |B|. The cost function contains no information about the direction of the field. | The recovered vector field can differ by thousands of nanoteslas (nT) from the true field, especially in regions where the field is weak or nearly horizontal (e.g., near the magnetic equator). |\n| **Sensitivity to errors** | Errors in the data that are perpendicular to the true field direction do not change |B|, so the optimisation will not penalise them. | The model can \u201cfit\u201d the scalar data perfectly while still having large errors in the vector components. |\n| **Uniqueness** | Backus (1970) proved that the external field is *not* uniquely determined by |B| alone; two different vector fields can give the same |B|. | Any model that relies only on |B| is inherently ambiguous. |\n\n---\n\n### Impact on model accuracy\n\n1. **Good total\u2011field fit, poor vector fit**  \n   - A model that reproduces the observed |B| to within a few nT can still have vector errors of 1\u20132\u202f\u00b5T (\u2248\u202f1000\u20132000\u202fnT) in the horizontal components.  \n   - This is especially pronounced near the magnetic equator where the field is almost horizontal.\n\n2. **Misleading confidence**  \n   - Because scalar measurements are often more accurate (typical error <\u202f1\u202fnT) than vector measurements (several nT), one might think a |B|\u2011only model is superior.  \n   - In reality, the model\u2019s vector predictions can be unreliable, which matters for navigation, satellite attitude control, and geophysical interpretation.\n\n3. **Practical consequences**  \n   - **Navigation & surveying**: Errors in declination or inclination derived from a |B|\u2011only model can lead to compass corrections that are off by several degrees.  \n   - **Geophysical studies**: Crustal\u2011field mapping, core\u2011field extrapolation, and secular\u2011variation analyses that rely on vector components will be compromised if the underlying model was built from |B| alone.\n\n---\n\n### Bottom line\n\nThe Backus effect tells us that **total\u2011field intensity data alone cannot uniquely determine the full magnetic vector field**. Models that use only |B| can fit the scalar data very well but may still be wrong by thousands of nanoteslas in the vector components. For accurate geomagnetic field modelling\u2014especially when vector information (declination, inclination, horizontal/vertical components) is needed\u2014one must incorporate directional data (e.g., vector satellite measurements, ground\u2011based magnetometers) in addition to the scalar intensity.  \n\n*Reference:* The effect is described in Backus, G.\u202fE. (1968, 1970) and illustrated by Khokhlov, Hulot & Le\u202fMou\u00ebl (1997) in the context of MAGSAT data. The retrieved text confirms that \u201coptimization in the |B| model is insensitive to errors perpendicular to the field, while the full vector is sensitive to misfit in all directions\u201d and that \u201cmodels whose |B| match the data can differ by up to 2000\u202fnT in the vector components.\u201d",
+  "messages": [
+    {
+      "content": "What is the Backus effect in geomagnetic field modeling, and how does it impact the accuracy of models based solely on total field intensity measurements?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "df1dde77-59ac-49b3-a796-33482f690797",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:23:21.533730876Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1011415915,
+        "load_duration": 286907711,
+        "prompt_eval_count": 1376,
+        "prompt_eval_duration": 318103443,
+        "eval_count": 53,
+        "eval_duration": 356797682,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--792dde7e-c05a-4404-9127-04c211cfebf5-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "Backus effect geomagnetic field modeling total field intensity measurements"
+          },
+          "id": "50a91517-2bbe-45d4-aa25-344534420427",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1376,
+        "output_tokens": 53,
+        "total_tokens": 1429
+      }
+    },
+    {
+      "content": "not one would surely be better off using scalar measurements (with typical accuracy of < 1nT) than vector components\nwhich are usually several nT, because of the need to orient a low earth orbiting measurement platform within an Earth\ncentered reference frame. However the effect is real. Independent \ufb01eld models using exclusively vector or scalar Magsat\ndata predict similar intensity at Earth\u2019s surface, but show differences of up to 2000 nT in the vector components. This\nre\ufb02ects the fact that optimization in the |B|model is insensitive to errors perpendicular to the \ufb01eld, while the full vector is\nsensitive mis\ufb01t in all directions. This perpendicular error effect is also referred to as the Backus effect.\nSubsequently, Khokhlov, Hulot and Le Mou\u00a8el (Geophys. J. Internat. 130, pp 701-3, 1997) showed that if knowledge of\n23\n\nBibliography\nBackus, G.E., 1968. Application of a nonlinear boundary value pro-\nblem for Laplace\u2019s equation to gravity and geomagnetic intensity\nsurveys. Quarterly Journal of Mechanics and Applied Mathe-\nmatics, 21: 195\u2013221.\nBackus, G.E., 1970. Nonuniqueness of the external geomagnetic field\ndetermined by surface intensity measurements.Journal of Geophy-\nsical Research, 75: 6339\u20136341.\nBloxham, J., 1985. Geomagnetic secular variation. PhD thesis, Cam-\nbridge University, Cambridge.\nHulot, G., Khokhlov, A., and Mou\u00ebl, J.L.L., 1997. Uniqueness of\nmainly dipolar magnetic fields recovered from directional data.\nGeophysical Journal International, 129: 347\u2013354.\nHutcheson, K., and Gubbins, D., 1990. A model of the geomagnetic\nfield for the 17th century.Journal of Geophysical Research, 95:\n10,769\u201310,781.\nKellogg, O.D., 1953.Foundations of Potential Theory.New York: Dover.\nKhokhlov, A., Hulot, G., and Mou\u00ebl, J.L.L., 1997. On the Backus\neffect\u2014 I. Geophysical Journal International, 130: 701\u2013703.\n\nfields would give exactly the same values of total intensity, but two\ndifferent models. The details of nonuniqueness of fields based on\ntotal field observations are given by Backus (1970). Empirically it\nhas been observed that fitting MAGSAT intensity data produces\nmodels whose~B can differ from the vector field components\nmeasured by the satellite by somethousands of nanoteslas near the\nequator.\nSpherical harmonic analysis is an appropriate way of modeling the\ngeomagnetic field. Considering only the part of the geomagnetic field\nwhose sources lie beneath the Earth\u2019s surface, Eq. (7) is used. How-\never, this equation describes both the main field (with sources in the\ncore) and the crustal field (with sources in the Earth\u2019s crust).\nThe Gauss coefficients can be interpreted in terms of \u201csources\u201d\nat the Earth \u2019s center. The first term, g0\n1, is associated with the\ngeocentric dipole oriented along the vertical axis, with dipole\nmomentg0\n\nof complete and perfect data is of purely academic interest. However, experience in making magnetic \ufb01eld models based\nexclusively on one kind of observation has shown that this is not the case.\n3:4.1 Limitations on Uniqueness\nNon-Uniqueness and |B|\nThe fact that Br on a surface S(a) uniquely determines the \ufb01eld (because it is the solution of a Neumann boundary value\nproblem for Laplace\u2019s equation) might lead one to hope that complete measurements of |B|(the magnitude of the \ufb01eld)\nwould uniquely specify the internal magnetic \ufb01eld to within a sign. Most marine observations are of |B|and so are many\nsatellite measurements, and scalar observations are generally more accurate than their vector counterparts so there might be\nadvantages to just using those data in modeling. For the case of intensity data alone, George Backus showed in 1968 (Q. J.\nMech and Appl. Math 21, pp 195-221, 1968; and J. Geophys. Res. 75, pp 6339-41, 1970; see also Jacobs,Geomagnetism,",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "7651286b-933e-40bf-9a67-7c8cce3cbffd",
+      "tool_call_id": "50a91517-2bbe-45d4-aa25-344534420427",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Backus effect \u2013 a quick definition**\n\nThe *Backus effect* (named after G.\u202fE.\u202fBackus, 1968\u202f&\u202f1970) is the non\u2011uniqueness that arises when you try to recover the full vector magnetic field from **only the scalar total\u2011field intensity** (|B|) measured on a surface.  \nBecause |B| is a scalar, the inversion problem is insensitive to any component of the magnetic field that is **perpendicular to the field direction**. As a result, many different vector fields can produce exactly the same |B| distribution on the measurement surface.\n\n---\n\n### How the effect shows up in practice\n\n| **Aspect** | **What happens** | **Typical consequence** |\n|------------|------------------|------------------------|\n| **Modeling with |B| only** | The inversion is formulated as a minimisation of the difference between observed and modelled |B|. The cost function contains no information about the direction of the field. | The recovered vector field can differ by thousands of nanoteslas (nT) from the true field, especially in regions where the field is weak or nearly horizontal (e.g., near the magnetic equator). |\n| **Sensitivity to errors** | Errors in the data that are perpendicular to the true field direction do not change |B|, so the optimisation will not penalise them. | The model can \u201cfit\u201d the scalar data perfectly while still having large errors in the vector components. |\n| **Uniqueness** | Backus (1970) proved that the external field is *not* uniquely determined by |B| alone; two different vector fields can give the same |B|. | Any model that relies only on |B| is inherently ambiguous. |\n\n---\n\n### Impact on model accuracy\n\n1. **Good total\u2011field fit, poor vector fit**  \n   - A model that reproduces the observed |B| to within a few nT can still have vector errors of 1\u20132\u202f\u00b5T (\u2248\u202f1000\u20132000\u202fnT) in the horizontal components.  \n   - This is especially pronounced near the magnetic equator where the field is almost horizontal.\n\n2. **Misleading confidence**  \n   - Because scalar measurements are often more accurate (typical error <\u202f1\u202fnT) than vector measurements (several nT), one might think a |B|\u2011only model is superior.  \n   - In reality, the model\u2019s vector predictions can be unreliable, which matters for navigation, satellite attitude control, and geophysical interpretation.\n\n3. **Practical consequences**  \n   - **Navigation & surveying**: Errors in declination or inclination derived from a |B|\u2011only model can lead to compass corrections that are off by several degrees.  \n   - **Geophysical studies**: Crustal\u2011field mapping, core\u2011field extrapolation, and secular\u2011variation analyses that rely on vector components will be compromised if the underlying model was built from |B| alone.\n\n---\n\n### Bottom line\n\nThe Backus effect tells us that **total\u2011field intensity data alone cannot uniquely determine the full magnetic vector field**. Models that use only |B| can fit the scalar data very well but may still be wrong by thousands of nanoteslas in the vector components. For accurate geomagnetic field modelling\u2014especially when vector information (declination, inclination, horizontal/vertical components) is needed\u2014one must incorporate directional data (e.g., vector satellite measurements, ground\u2011based magnetometers) in addition to the scalar intensity.  \n\n*Reference:* The effect is described in Backus, G.\u202fE. (1968, 1970) and illustrated by Khokhlov, Hulot & Le\u202fMou\u00ebl (1997) in the context of MAGSAT data. The retrieved text confirms that \u201coptimization in the |B| model is insensitive to errors perpendicular to the field, while the full vector is sensitive to misfit in all directions\u201d and that \u201cmodels whose |B| match the data can differ by up to 2000\u202fnT in the vector components.\u201d",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:23:29.574680518Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7993928591,
+        "load_duration": 286362891,
+        "prompt_eval_count": 2373,
+        "prompt_eval_duration": 254826599,
+        "eval_count": 990,
+        "eval_duration": 6761218234,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--e5cdbc32-c928-4d67-b4f6-254ea9a36e95-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2373,
+        "output_tokens": 990,
+        "total_tokens": 3363
+      }
+    }
+  ],
+  "id": "Q14",
+  "condition": "rag",
+  "question": "What is the Backus effect in geomagnetic field modeling, and how does it impact the accuracy of models based solely on total field intensity measurements?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

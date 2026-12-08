@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the difference between chemical convection and thermal convection in the context of fluid dynamics within the Earth?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "33616d8bf405d535f415dc0d2039fe9d4efd63642b749fd99d27b4390826861a",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 97,
+        "start_index": 3227,
+        "excerpt": "physical experiments.Science, 207:1 4 2 1\u20131433.\nCross-references\nCoast Effect of Induced Currents\nConductivity Geothermometer\nEM, Industrial Uses\nEM, Marine Controlled Source\nGeomagnetic Deep Sounding\nGeomagnetic Spectrum, Temporal\nMagnetot"
+      },
+      {
+        "chunk_id": "d8affcefe9dc500141148d371d0325e910217829fb07407b764082e9883cdf1c",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 98,
+        "start_index": 4148,
+        "excerpt": "the mush at the top of the inner core and the liquid phase is prone to\nconvective instability. Within the mush, thermal and chemical effects\nare no longer independent and it is not proper to consider thermal\nand chemical convections separat"
+      },
+      {
+        "chunk_id": "f43be70c9f381b22111d6fb59cd01617b8d3e73f802664d1d0b265f99190bbe4",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 97,
+        "start_index": 4081,
+        "excerpt": "name is\u201ccompositional convection.\u201dSimilarly, motions which arise due\nto spatial variations in temperature are called\u201cthermal convection.\u201d\nThe study of convection is facilitated by assuming that the density,\nr, is independent of pressure and"
+      },
+      {
+        "chunk_id": "2e560bd2853d1a8f99dfe5cefd0aab041fd00782e3218be77a33f99aa03a135a",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 98,
+        "start_index": 2447,
+        "excerpt": "sources and Core convection). That is, convection is likely due to both\nthermal and chemical (or compositional) differences; both the thermal\nand compositional Rayleigh numbers are likely to be positive, particu-\nlarly near the inner-core b"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q02",
+    "question": "What are two major ways in which the geomagnetic field is utilized to study processes in the Earth and its environment, as highlighted by IAGA science?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "50c05f24f0854d29f817bd81664fd64eda72129ae78ab95f5cac1bb0d817805a",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 435,
+        "start_index": 1622,
+        "excerpt": "support to INTERMAGNET (q.v.), the international program promoting\nthe modernization of magnetic observatory practice and the distribution\nof data in near real time. IAGA advises bodies such as the International\nOrganization for Standardiza"
+      },
+      {
+        "chunk_id": "07c6ed846f81199d6a0ce3de5664a59b84b695839628b354fbd9e3f49210e5c4",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 6,
+        "start_index": 0,
+        "excerpt": "GEOMAGNETISM APPLICATIONS \nBy Wallace H. Campbell1 \nABSTRACT \nThe societal uses of knowledge acquired from geomag\u00ad\nnetism studies include research on space environment and \nsatellite damage, pipeline management, electric power grid \nfailure"
+      },
+      {
+        "chunk_id": "3c1f224577a19b4b8231d0120dce22f0020cc706dd90177a45a17925a65c39da",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 6,
+        "start_index": 2358,
+        "excerpt": "reversals and dipole field disappearances, paleomagneto\u00ad\nspheres, and continental drift. \nThe topic of geomagnetism applications is so broad that \nit is difficult to organize a description. I introduce the subject \nwith a discussion of the "
+      },
+      {
+        "chunk_id": "d0809fab999a4ac653581c260bd1fad971faddf49e411a9031d0ffcca2a5e739",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 435,
+        "start_index": 3945,
+        "excerpt": "the effects of earthquakes and volcanoes.\nIAGA is responsible for the production of the International Geo-\nmagnetic Reference Field, used in a variety of scientific and \u201creal\nworld\u201d applications, including navigation, and hydrocarbons explo"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q03",
+    "question": "What are two key research directions proposed to improve the understanding and interpretation of chemical remanent magnetization (CRM) in paleomagnetic studies?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "5fcae59ad695c0690a0e7d05137af9a8c7940e34e7b0bbacac83525588709e8e",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 615,
+        "start_index": 1686,
+        "excerpt": "gress in understanding several aspects of CRM, including (a) the recog-\nnition that even for some very young subaerial lavas the NRM may\ncomprise a low-temperature CRM component, and (b) that in some\nactive sedimentary environments, diagene"
+      },
+      {
+        "chunk_id": "2848c46d273c10bf0fe09c0e0f619721e87f07a191a7c33a3d491ccc89dfda55",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 615,
+        "start_index": 840,
+        "excerpt": "and limitations of the author. It is an update of a similar article written\nover fifteen years ago (Levi, 1989). In the future, as paleomagnetists\naddress more difficult tectonic and geomagnetic questions, requiring\ndata from structurally m"
+      },
+      {
+        "chunk_id": "fed0e918c96126981a1955dce8b9b144eaf453182a56f554622f57c4ea84d154",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 796,
+        "start_index": 2431,
+        "excerpt": "Magnetization, Chemical Remanent (CRM)\nMagnetization, Depositional Remanent (DRM)\nMagnetization, Isothermal Remanent (IRM)\nMagnetization, Natural Remanent (NRM)\nMagnetization, Thermoremanent (TRM)\nMagnetostratigraphy\nPaleomagnetism\nRock-Mag"
+      },
+      {
+        "chunk_id": "ba98ba1923105988119a1a4b81b8d2e801fa8376b7a3ddb333a8c39be207ca07",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 610,
+        "start_index": 0,
+        "excerpt": "With the rapid growth of paleomagnetism after World War II, it\nbecame apparent to many rock magnetists that the remanence of\nmany sediments, especially red beds, was at least partly controlled\nby magnetic minerals chemically precipitated su"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q04",
+    "question": "What is the characteristic relationship between geomagnetic excursions and field intensity as observed in sedimentary records over the past 800,000 years, and how are these excursions reflected in cosmogenic radionuclide production rates?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "377727dea260fe62e9c9bd4473bfc8c00479a9c01ac317d0641e219e81b7ce32",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 792,
+        "start_index": 1641,
+        "excerpt": "involve large but short-lived directional changes (>45/C14 deviation of\nthe virtual geomagnetic pole from its time-averaged position) followed\nby a return of the vector to its previous state (seeGeomagnetic excursion).\nSeveral of the sedime"
+      },
+      {
+        "chunk_id": "55f5d39adad6f3cc756d667332c36729b3f70d60ebf82af80f1aec46f3a3f0e2",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 186,
+        "start_index": 0,
+        "excerpt": "behavior in field direction (most recently the Laschamp excursion at\nabout 40 ka), are concurrent with low values of V ADM, although the\nconverse is not necessarily true, and the lowest value corresponds to\nthe Matuyama-Brunhes geomagnetic "
+      },
+      {
+        "chunk_id": "2eafe87ec6f0767e7b77d08666c94aafbcb0a84ab9ef88ea0375d9a6d4a46916",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 792,
+        "start_index": 2407,
+        "excerpt": "Yiou et al., 1985, 1997; Raisbeck et al., 1987; Baumgartner et al.,\n1997, 1998; Wagner et al., 2000b). Excursions, whether detected\nthrough paleomagnetism or cosmogenic isotopes, are marker horizons\nthat can be used to correlate records fro"
+      },
+      {
+        "chunk_id": "8576c7e66f773e39bf7b5b9732297dda544a99d73439c6cb8c23821b35c1f174",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 370,
+        "start_index": 3278,
+        "excerpt": "liest studies. It is well established, based on all sedimentary as well as\nvolcanic records that field intensity drops significantly and in most\ncases these changes last longer than directional changes (see e.g.,\nLin et al., 1994; Merrill a"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q05",
+    "question": "What is the primary value of low field anisotropy of magnetic susceptibility (AMS) measurements in geological studies, and what is a key aspect of interpreting these measurements?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "8db7bcaf625bbb1422a64734c37b4b2e9f7283ba805206e95203c7733b5a54b5",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 590,
+        "start_index": 0,
+        "excerpt": "AMS is generally measured at low magnetic fields, and several instru-\nmental systems have been developed and commercially produced\nin the last decades (e.g., Kappabridge, Saphire, Bartington, Digico,\nMolspin, and PAR-SM2). AMS is also deter"
+      },
+      {
+        "chunk_id": "5236147d071706a946454c5e968f9646a27846bc16a0af25a7ef1e3932698963",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 564,
+        "start_index": 0,
+        "excerpt": "MAGNETIC REMANENCE, ANISOTROPY\nIt has been known since the early 1950s that rocks and sediments dis-\nplay a magnetic anisotropy when constituent mineral grains have a\npreferred orientation (Graham, 1954; Hargraves, 1959). Magnetic fab-\nric "
+      },
+      {
+        "chunk_id": "28a54cefe168440baf65eeefd5425901eabb128cbc5b3c00ac98dfc541706169",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 576,
+        "start_index": 1598,
+        "excerpt": "the principal susceptibilities and principal directions to be evaluated.\nFor each principal direction, two error angles are determined that delimit\na region within which the true principal direction lies with a probability\nof 95% (Figure M7"
+      },
+      {
+        "chunk_id": "0a6066f3a57239ea0aea76a167b18d56db9dabf0237a40e5dffb4c13d0a32435",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 504,
+        "start_index": 0,
+        "excerpt": "M\nMAGNETIC ANISOTROPY, SEDIMENTARY\nROCKS AND STRAIN ALTERATION\nThe relationship between anisotropy of magnetic susceptibility (AMS)\nfabrics (the shape and orientation of the AMS ellipsoid) and rock fab-\nrics has been studied for over 40 yea"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q06",
+    "question": "What physical property of the Sun enables the magnetic fields to be carried along with the convective motions, and how does this relate to the presence of electric fields in the moving gas?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "fabb51e89ae0b3b0270ef4002a53529ad412ef3075638b35082dd2a04109fbb8",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 203,
+        "start_index": 4921,
+        "excerpt": "quently mapped and monitored, by Babcock and Babcock (1955)\nabout 50 years ago. The cyclic behavior of the magnetic fields of the\nSun, to which the 11-year sunspot cycle is closely tied, indicates a crea-\ntion and annihilation of magnetic f"
+      },
+      {
+        "chunk_id": "71512a5476eeb69fb1b108b474242a925845b3b9e7209994b4056ac387582f72",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 203,
+        "start_index": 5713,
+        "excerpt": "bodily with them. The result is, somehow, the complicated cyclic mag-\nnetic behavior that we see (seeMagnetic field of Sun).\nThe bodily transport of magnetic field B is described by the magne-\ntohydrodynamic (MHD) induction equation\n]B\n]t \u00bc"
+      },
+      {
+        "chunk_id": "8f68d2562c231101da59c955bf46ce382c248b5a4851d86563f9d7902318ebac",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 206,
+        "start_index": 5707,
+        "excerpt": "rather strong field. It is comparable to the equipartition field, for which\nthe tensionB2/4p in the magnetic field is equal to the Reynolds stress\nrv2 in the convection, and it must be appreciated that the magnetic\nstresses rise rapidly as "
+      },
+      {
+        "chunk_id": "f2045c6503d842a8b25a7544cd78c9694e0c4d5b6c6d8072c41c34a9a7f648e4",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 204,
+        "start_index": 5642,
+        "excerpt": "surface (see Spruit, 1974). The characteristic scale, or mixing length,\nof this turbulent convection is believed to be comparable to the local pres-\nsure scale height of 5/C2 104 km at the bottom (whereT \ufb03 2 /C2 106 K)\nand 200 km at the top"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q07",
+    "question": "According to the WMM2020 report, what are the two sets of Gauss coefficients provided by the World Magnetic Model, what do they represent, and in what units are they expressed?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "184c4b239f0f66d6c7fe122040ed50d37e5bdf95d841930bee49bc744e3262b2",
+        "source": "WMM2020_Report.pdf",
+        "page": 19,
+        "start_index": 0,
+        "excerpt": "12 \n \n1.3 THE WMM20 20 COEFFICIENTS  \nThe model coefficients, also referred to as Gauss coefficients, are listed in Table 2. These \ncoefficients can be used to compute values for the field elements and their annual rates of change \nat any l"
+      },
+      {
+        "chunk_id": "e08c3e74c882bc5afe575e36768ced9ed4afd2b41747ec910ec941b932d9fc42",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 4614,
+        "excerpt": "Background\n\nThe WMM consists of a degree and order 12 spherical-harmonic main (i.e., core-generated) field model of 168 spherical-harmonic Gauss coefficients and degree and order 12 spherical-harmonic Secular Variation (SV) (core-generated,"
+      },
+      {
+        "chunk_id": "e6bb6a47da8e1965910b9e2bd50001e6451691ff5b66a8047747940837a5b15e",
+        "source": "WMM2020_Report.pdf",
+        "page": 13,
+        "start_index": 0,
+        "excerpt": "6 \n \n1.2 RELEVANT MODEL E QUATIONS  \n \nThis section describes the representation of the magnetic field in the WMM and lists the equations \nneeded to obtain the magnetic field elements for the desired location and time from the WMM \ncoeffici"
+      },
+      {
+        "chunk_id": "e373dec909f48d086247c6429167a7aa9a971dce2bc93772eb1fea62ab40c71d",
+        "source": "WMM2020_Report.pdf",
+        "page": 14,
+        "start_index": 0,
+        "excerpt": "7 \n \nHere, the definition of \ud835\udc43\ud835\udc43\ud835\udc5b\ud835\udc5b,\ud835\udc5a\ud835\udc5a(\ud835\udf07\ud835\udf07) is commonly used in geodesy and geomagnetism (e.g., Heiskanen \nand Moritz, 1967, equation 1-60; Langel, 1987, equation 8). Sample functions, for geocentric \nlatitude \ud835\udf11\ud835\udf11\u2032, are: \n \n) 3 'sin5 )( '(sin2\n"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q08",
+    "question": "What is the purpose of the matrix R in the linear instrument model used for Swarm satellite magnetometer calibration, and how are its calibration parameters determined?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "cf960b2a27abddfde269544b42dffcfaaf1fcf598fc396d7065f95fcadc0eb69",
+        "source": "WMM2020_Report.pdf",
+        "page": 37,
+        "start_index": 1551,
+        "excerpt": "model with constant (over one day) calibration parameters. While these parameters may change \nslowly over the mission lifetime, they must be independent of strength or direction of the ambient \nmagnetic field. In particular, past satellite "
+      },
+      {
+        "chunk_id": "380cf050772b581ce97d6bc31082b4ef0fab09964a5e5e6876d7bac4ecb7e75f",
+        "source": "WMM2020_Report.pdf",
+        "page": 38,
+        "start_index": 0,
+        "excerpt": "31 \n \n E = S  P  R  B  +  b (22) \nwhere S is a diagonal matrix of scale factors, P corrects for non-orthogonalities of the sensor \nelements, R rotates from the star tracker reference frame into the vector magnetometer frame, \nand b is the o"
+      },
+      {
+        "chunk_id": "450baa414662e8183a17864cbcde5cf8e82ccb9ad5d7e5a140b30f607ba0ec54",
+        "source": "WMM2020_Report.pdf",
+        "page": 37,
+        "start_index": 803,
+        "excerpt": "Level-1 data. The data used for the WMM comes from the most recent Level-1(b) Swarm dataset \n(version 0505 and later), which is freely provided by ESA at \nhttps://earth.esa.int/web/guest/swarm/data-access.  \n2.2.1. 2 IN-ORBIT CALIBRATION OF"
+      },
+      {
+        "chunk_id": "41d2780fbff6497dc148a0bf823c4278bcf5f2e35be92df75daca99ceade9368",
+        "source": "WMM2020_Report.pdf",
+        "page": 48,
+        "start_index": 751,
+        "excerpt": "extended parent model. The parent model was built entirely from Swarm satellite data, and \nincluded a parameterization of the time-dependent part of the internal field to spherical harmonic \ndegree and order 15, a parameterization of the st"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q09",
+    "question": "In the context of geomagnetic field analysis, what does a positive annual change in the north component (X) indicate, and how is this represented on a North Polar Stereographic Projection map?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "0e7e378de996a6c07ad0e97ef189b6607c98fc9711f2c540975dcba43b83a504",
+        "source": "WMM2020_Report.pdf",
+        "page": 99,
+        "start_index": 0,
+        "excerpt": "92 \n \n \nSECULAR VARIATION MAPS: NORTH POLAR STER EOGRAPHIC \nPROJECTION  \n \n \n \n \nAnnual change north component (X). Contour interval is 5 nT / year, red contours positive (north) change; blue \nnegative (south) change; green zero change. Nor"
+      },
+      {
+        "chunk_id": "01b40d8d5c7724a4666f6c44842d19eb3b6ac78359c849c25c60cab98eded0b8",
+        "source": "WMM2020_Report.pdf",
+        "page": 100,
+        "start_index": 0,
+        "excerpt": "93 \n \n \n \n \n \n \nAnnual change east component (Y). Contour i nterval is 5 nT / year, red contours positive (east) change; blue \nnegative (west) change; green zero change. North Polar Region. Polar Stereographic Projection."
+      },
+      {
+        "chunk_id": "423403453872cee03f0695b20533e7cd72eba4898ea2b0aa72624f0ea786171c",
+        "source": "WMM2020_Report.pdf",
+        "page": 106,
+        "start_index": 0,
+        "excerpt": "99 \n \nSECULAR VARIATION MAPS: SOUTH POLAR STER EOGRAPHIC \nPROJECTION  \n \n \n \n \nAnnual change north component (X). Contour interval is 5 nT / year, red contours positive (north) change; blue \nne\ngative (south) change; green zero change. Sout"
+      },
+      {
+        "chunk_id": "b40fca87c401347054747bc40adc6ba2d44433b6458056177a7290fc8a03468d",
+        "source": "WMM2020_Report.pdf",
+        "page": 107,
+        "start_index": 0,
+        "excerpt": "100 \n \n \n \n \n \n \nAnnual change east component (Y). Contour interval is 5 nT / year,  red co ntours positive (east) change; blue \nnegative (west) change; green zero change. South Polar Region. Polar Stereographic Projection."
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q10",
+    "question": "How does the BGS parent model parameterize the core field and what regularization is applied to its time dependence?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "1ed4ff99e7c284d3b20f7b20d71f4f16a62aeba56dd694818ff60601a40b10c9",
+        "source": "WMM2020_Report.pdf",
+        "page": 53,
+        "start_index": 784,
+        "excerpt": "GMDL \n\u2022 Data density per unit area relative to the mean data density \nA final scaling was applied to these weights such that the sum of the total weights of observatory \ndata was approximately 10% of the sum of the total weights assigned to"
+      },
+      {
+        "chunk_id": "afe9d9ed9507cfc6d29ab350b9321998fa56faaf0fc6e8b60ac84e099155bb8f",
+        "source": "WMM2020_Report.pdf",
+        "page": 54,
+        "start_index": 857,
+        "excerpt": "smoothing applied to the core field by the regularisation. \n \nDERIVATION OF BGS MAI N FIELD AND SECULAR VARIATION \nCOEFFICIENTS FOR WMM 2020  \n \nThe BGS secular variation coefficients for 2020 to 2025 were taken to be the mean of the \ninsta"
+      },
+      {
+        "chunk_id": "90a672733de1f951057a2aa7c0fa7acc3245f7b8a7dbecc7688586a185d5cad6",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 982,
+        "start_index": 0,
+        "excerpt": "The idea of attempting to construct a smooth representation in time is\nan application of\u201cOccam\u2019s Razor,\u201dthat there should be no extra detail\nin the representation than that truly demanded by the data. This idea of\n\u201cregularization\u201d has been "
+      },
+      {
+        "chunk_id": "c97cd01ae9d2c0275dd3da994660cc287d1f1a49e4feccab53c05ecdde74ff7b",
+        "source": "WMM2020_Report.pdf",
+        "page": 51,
+        "start_index": 0,
+        "excerpt": "44 \n \n2.3. 2 BGS EXTENDED PARENT MODE L \n \nThe BGS estimates of the main field and secular variation coefficients for WMM2020 were \nderived from an extended parent model. This parent model includes smaller wavelength spatial \nfeatures, high"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q11",
+    "question": "In the context of geomagnetic field modeling, what is the physical interpretation of the penalty functional E = \u222b_{r>a} |B|^2 d^3r, and how does it relate to the energy stored in the magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "fdff7b6574ce6763ec38dbc7bedfdec6680001550f3ac68e94e03487a33c0696",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 27,
+        "start_index": 827,
+        "excerpt": "uncertainty in the observations, \u03c3j, is known one reasonable choice for T is the expected value of \u03c72\nN, namely N.\nThe same ideas are used in geomagnetic \ufb01eld modeling. However, the vector nature of the \ufb01eld makes the choice of\npenalty func"
+      },
+      {
+        "chunk_id": "0886b54a6fab50b778e04db00955ccad3bba3e4d2e22a4dc495b55a3cb835a14",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 28,
+        "start_index": 0,
+        "excerpt": "Now we simply substitute the spherical harmonic expansion (60) for the potential \u03a8.\nE =\n\u222b\nS(a)\n[a\n\u2211\nl,m\nbm\nl Ym\nl (\u02c6r)][\n\u2211\nl\u2032,m\u2032\n(l\u2032 + 1) bm\u2032\nl\u2032 Ym\u2032\nl\u2032 (\u02c6r)]\u2217a2d2 \u02c6r\n= a3\n\u2211\nl,m\n\u2211\nl\u2032,m\u2032\n(l\u2032 + 1) bm\nl (bm\u2032\nl\u2032 )\u2217\n\u222b\nS(a)\nYm\nl (\u02c6r)Ym\u2032\nl\u2032 (\u02c6r)\u2217d2"
+      },
+      {
+        "chunk_id": "54306070d5aab57698087daf4c215145df7943fddd3b20e4e653a4a6d0bfecf4",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 378,
+        "start_index": 4142,
+        "excerpt": "\u00bc\nX\nn Rn (Eq. 12)\nWhere\nRn \u00bc\u00f0 n \u00fe 1\u00de\nX\nm gm\nn\n/C0/C1 2\n\u00fe hm\nn\n/C0/C1 2hi\n: (Eq. 13)\nIf we plot Rn as a function of n, we have the geomagnetic spatial\nspectrum.\nAn alternative interpretation ofEq. (13)is that if it is multiplied by\n1/2m0 (an"
+      },
+      {
+        "chunk_id": "53120390137fd51ee5a33b4328da93ba7ca7350fc6183f5b861631675f4d0436",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 59,
+        "start_index": 0,
+        "excerpt": "Now let\u2019s evaluate (162). By using the summation convention and keeping calm, it\u2019s quite easy. First some abbreviations:\nlet R = r \u2212s; \u2202j = \u2202/\u2202sj and also recall from Part I that \u2202jsk = \u03b4jk = \u2212\u2202jRk. Then\nGij = \u2202i\u2202j(RkRk)\u22121\n2 = \u2202i[\u22121\n2(RkRk)"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q12",
+    "question": "What does Alfv\u00e9n's Theorem state about the behavior of magnetic field lines in a perfectly conducting fluid, and what is the implication for the relationship between the motion of the fluid and the magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "82248749b03b0ea82b945284ed7dad7b2266c18e68075c0b6aea931e69cc8c23",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 31,
+        "start_index": 3237,
+        "excerpt": "a field line. This establishes that magnetic field lines move with a\nperfectly conducting fluid, the weak form of Alfv\u00e9n \u2019s theorem. The\nconclusion would still follow if a source term parallel to B were added\nto the right-hand side of (Eq. "
+      },
+      {
+        "chunk_id": "47c42e2b31c092d55174bbef3aa5a10901c3fc7a21ea58974bfbf36061d3f79e",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 30,
+        "start_index": 5799,
+        "excerpt": "ductor initially acquired the magnetic flux threading it, one must\nrecognize the imperfect conductivity of the fluid and reopen the dynamo\nquestion. Similarly, the theorem shows that it is impossible to change\nthe topology of the field line"
+      },
+      {
+        "chunk_id": "bd196eacd628e0eb354d4971ade47d0ee78dd8c920666f9e563f7a51db0f8f97",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 31,
+        "start_index": 2424,
+        "excerpt": "later, the ends are therefore situated at s \u00fe V dt and s \u00fe d s \u00fe\n\u00bdV \u00fe d s /C1rV /C138d t . It follows that\ndt \u00f0 ds\u00de\u00bc ds /C1rV; (Eq. 5a)\nwhere\ndt \u00bc ]t \u00fe V /C1r (Eq. 5b)\nis the \u201c motional \u201d or \u201cLagrangian \u201d derivative, i.e., the time derivati"
+      },
+      {
+        "chunk_id": "5a5a79e8c887907525526d9c44e50bfa032e62cfb957adb884d4e6b074f9fb38",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 45,
+        "start_index": 1663,
+        "excerpt": "Alfv\u00b4en\u2019s Theoremafter Hannes Alfv\u00b4en a Swedish plasma physicist who in his later years was a faculty member at UCSD.\nThe theorem tells us that in perfectly conducting material the magnetic lines of force are permanently attached to the\nmat"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q13",
+    "question": "What are the conventional field elements used to describe the Earth's magnetic field at a point on its surface, and how are declination and inclination defined in this context?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "fd2cdf110287a849f51fcadb06730e46dc0f1012b2f974147dbe22071859b4c8",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 1,
+        "start_index": 855,
+        "excerpt": "today.\nFigure 1.1\nThe magnetic \ufb01eld is a vector quantity, possessing both magnitude and direction; at any point on Earth\na free compass needle will point along the local direction of the \ufb01eld. Although we conventionally think\nof compass nee"
+      },
+      {
+        "chunk_id": "4e7f877a3414efa5030e1b304fc4d65c9afa80584f8e2e546d2c353819563998",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 1,
+        "start_index": 1714,
+        "excerpt": "sub\ufb01elds of geomagnetism and paleomagnetism . Traditionally, the vectorB at Earth\u2019s surface is referred to\na right-handed coordinate system: north-east-down for x-y-z. But often instead of using the components in\nthis system, three numbers "
+      },
+      {
+        "chunk_id": "0dee089ada194e2ed9a7748a4fb8581927b83505d632487490d144d35e0e61a1",
+        "source": "Intro_Geomag_Campbell.pdf",
+        "page": 11,
+        "start_index": 801,
+        "excerpt": "H =\n\u221a\n(X 2 + Y 2) and D = tan\u2212 1(Y/ X ). (1.4)\nOn occasion, the declination angle D in degrees ( D\u25e6) is expressed in\nmagnetic eastward directed \ufb01eld strength D (nT) and obtained from the\nrelationship\nD (nT) = H tan ( D\u25e6 ). (1.5)\nSometimes t"
+      },
+      {
+        "chunk_id": "bd7259a603961f7489bc1f768bafe4b971cd28aa6e4daff01d49fba55a705126",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 841,
+        "start_index": 1624,
+        "excerpt": "the surface of the Earth have an external component that is greater than\nthe corresponding induced internal component, and the results are used\nfor the modeling of the distribution of electrical conductivity within\nthe Earth\u2019s interior land"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.5,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q14",
+    "question": "What is the Backus effect in geomagnetic field modeling, and how does it impact the accuracy of models based solely on total field intensity measurements?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "810353680095318f513a4b9b568ac734ef3059f07adb501e136266ccce9be6fe",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 22,
+        "start_index": 2467,
+        "excerpt": "not one would surely be better off using scalar measurements (with typical accuracy of < 1nT) than vector components\nwhich are usually several nT, because of the need to orient a low earth orbiting measurement platform within an Earth\ncente"
+      },
+      {
+        "chunk_id": "dd7f5185f3be7bca0d17f4f6c764ebfc7a4519026096515b563349598f083457",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 497,
+        "start_index": 0,
+        "excerpt": "Bibliography\nBackus, G.E., 1968. Application of a nonlinear boundary value pro-\nblem for Laplace\u2019s equation to gravity and geomagnetic intensity\nsurveys. Quarterly Journal of Mechanics and Applied Mathe-\nmatics, 21: 195\u2013221.\nBackus, G.E., 1"
+      },
+      {
+        "chunk_id": "546e3ec2fa0b4a41e59eda620b4731514df984701e2ab3a063778f2f3b1a52bc",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 22,
+        "start_index": 785,
+        "excerpt": "of complete and perfect data is of purely academic interest. However, experience in making magnetic \ufb01eld models based\nexclusively on one kind of observation has shown that this is not the case.\n3:4.1 Limitations on Uniqueness\nNon-Uniqueness"
+      },
+      {
+        "chunk_id": "a621881233c7f7b7f21506c8af390e961ff3b07c94b6921978537e45092219a8",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 495,
+        "start_index": 5663,
+        "excerpt": "changed over the years, dictating changes in the type of measurement\navailable. Ta b l e L 1 gives a summary of the bias in available datasets.\nBackus (1970) addressed the problem of uniqueness when only F\nis known on the surface. He showed"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q15",
+    "question": "What is the primary reason that the IGRF and DGRF geomagnetic reference field models are typically tabulated only up to spherical harmonic degree and order 12, and what is the significance of higher-degree terms?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "ecf765e532886cdfde4505115b89bb047cf06314c149caaf08ee814a9be1d417",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 438,
+        "start_index": 4065,
+        "excerpt": "different methods for dealing with the fields which are not modeled\nby the IGRF, for example the ionospheric and magnetospheric fields\nand crustal fields. The constituent main field models of the most recent\ngeneration of the IGRF (IAGA, 20"
+      },
+      {
+        "chunk_id": "490c7ebf4b64a6e14f6d2ca8862bd1ffbd660ee78ffb799b338a6a8b94f6b734",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 19,
+        "start_index": 770,
+        "excerpt": "always exactly \u03b7on S(a).\nA somewhat less dry example is given pictorially on the next page, in Figure 3.3. The top two maps are the radial \ufb01eld\nBr at the surface of the earth over the northern hemisphere, the right map from the IGRF model f"
+      },
+      {
+        "chunk_id": "dc205fde2c001df6f1d94fb60fd1e617ecf21e343545783524e1c3deedde4e97",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 711,
+        "start_index": 863,
+        "excerpt": "included in Eq. (7) by adding a secular-variation potential,Vsv, trun-\ncated to Nmax\nsv :\nVsv \u00bc a\nXNmax\nsv\nn\u00bc1\na\nr\n/C16/C17n\u00fe1Xn\nm\u00bc0\n\u00f0t /C0T0\u00de _gm\nn cos\u00f0mf\u00de\u00fe _hm\nn sin\u00f0mf\u00de\n/C0/C1\nPm\nn \u00f0cos\u00f0y\u00de\u00de\n(Eq. 10)\nwhere _gm\nn and _hm\nn are the time der"
+      },
+      {
+        "chunk_id": "9e83694d459e0eccb6f6681dcc41ec38e533785ab6a853fbd7c173660d4f9373",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 929,
+        "start_index": 800,
+        "excerpt": "replaced by a different function when measurements are taken over a\nspherical surface. In this case it has been shown by Mauersberger\n(1956) and Lowes (1966) that the mean square value of the field over\nthe sphere as a function of degree of"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q16",
+    "question": "What is the role of the ratio of internal to external spherical harmonic coefficients in determining the Earth's upper mantle conductivity, and how is this ratio used in the analysis?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "9524c42dd66f757e64b9d48b1e82eb4573082447ea8ec622898163993ef05e12",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 20,
+        "start_index": 2312,
+        "excerpt": "disruption. MT techniques have also been used to determine, \nfrom the Earth's surface, the bum-front location of fire\u00ad\ndamaged coal mines. \nCONDUCTIVITY OF THE \nEARTH'S UPPER MANTLE \nFor application to conductivity modeling, the size of \nge"
+      },
+      {
+        "chunk_id": "aeaf3e72dd5393190ccc761401e5fc2123f28b29de30a950fafb1ceb2a787ab1",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 727,
+        "start_index": 1651,
+        "excerpt": "These two sources are still the most important ones for inferring mantle\nconductivity in the depth range of a few hundred kilometers.\nTime-space structure of external sources\nAt the Earth\u2019s surface, temporal variations of the magnetic field"
+      },
+      {
+        "chunk_id": "803b799ecdbfbca455bc6285ee8d57fedf33c2bd19171dc76380400cb41cbb59",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 713,
+        "start_index": 3312,
+        "excerpt": "tions to the determination of geomagnetic potential. Journal of\nGeomagnetism and Geoelectricity, 19:4 9\u201361.\nCross-references\nHarmonics, Spherical\nIGRF, International Geomagnetic Reference Field\nInternal External Field Separation\nMain Field "
+      },
+      {
+        "chunk_id": "66641bcb6b2a204b3073769436f7cbf539ebabbbb2b8efcf765ec8cd275acc6f",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 20,
+        "start_index": 3126,
+        "excerpt": "ties established for the SHA allow each harmonic to be \nanalyzed independently for the induction response. The \nmethod (Campbell, 1987) involves computation of the \nratio of the internal to the external components expressed \nin terms of pha"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.6666666666666666,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q17",
+    "question": "What is the primary objective of present-day magnetic observatories regarding the measurement of the Earth's magnetic field, and what are the typical resolution and sampling rates achieved?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "d939aea966b335ddd4e6c453c5d4bd1546863d331d7a84d8524bca06665abc1f",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 29,
+        "start_index": 2385,
+        "excerpt": "relationships but rather as interesting possible subjects for \nfurther independent investigation. \nMAGNETIC OBSERVATORIES \nMagnetic observatories throughout the world (fig. 26) \noperate primarily on national funding to provide services \ncon"
+      },
+      {
+        "chunk_id": "433f0c1ec6cdea69c6173390a1c86deb649d258af689508baa7df7addca9d193",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 25,
+        "start_index": 1585,
+        "excerpt": "at one sample per second are current norms.\nMagnetometers\nCompared to the first magnetometers used in the 1940s, the resolution\nand accuracy of magnetic field measurements have increased signifi-\ncantly. The early fluxgate magnetometers had"
+      },
+      {
+        "chunk_id": "53a0fdf1bac3e04b30c5859dfcd2d8d49edef2f3266d8b71793a95c919f65553",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 752,
+        "start_index": 0,
+        "excerpt": "full absolute control, providing 1-min magnetic field values measured\nby a vector magnetometer, and an optional scalar magnetometer, all\nwith a resolution of 0.1 nT (seeObservatories, instrumentation). More\ndetails about the instruments use"
+      },
+      {
+        "chunk_id": "66c526089745b855e0e5b7879cd2f7a4da96ddd43fdafd82fb38af3bd6c0ecce",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 738,
+        "start_index": 0,
+        "excerpt": "O\nOBSERVATORIES, OVERVIEW\nGeomagnetic observatories carry out continuous and accurate monitor-\ning of the strength and direction of the Earth\u2019s magnetic field over many\nyears, making measurements at least every minute. Observatory data\nreve"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q18",
+    "question": "What is the primary objective of national geomagnetic programs conducting ship-towed magnetic surveys, and how do these surveys contribute to understanding the structure and evolution of the sea floor?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "2eebd87d720ef8f404b307f236dcbe1aa2f0d76a5f9fc4057f1fdad2618decd4",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 17,
+        "start_index": 0,
+        "excerpt": "12 GEOMAGNETISM APPUCATIONS \nFigure 10. Schematic representation of the detection of seamounts using aeromagnetic tech\u00ad\nniques. From U .S. Naval Ocean Research and Development Activity report (1993) . \nocean-bottom magnetic records. In both"
+      },
+      {
+        "chunk_id": "4780d966441075061150768708381bc2086ef1e6151dbc0e6075b329a0525fc6",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 571,
+        "start_index": 5655,
+        "excerpt": "magnetic measurements are also made from a variety of seagoing plat-\nforms including deep-diving submersibles (Macdonaldet al., 1983),\ndeep-towed sleds (Macdonald, 1977), remotely operated vehicles (ROVs)\n(Johnsonet al., 2002), and autonomo"
+      },
+      {
+        "chunk_id": "2f5e54dc193639a0f8a4563120d2f8ddf37f8457a4813d056e43fa6c3bf964c1",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 571,
+        "start_index": 4803,
+        "excerpt": "up with geophysicist Ronald Mason visiting from Imperial College\nin London to tow their magnetometer as part of a large bathymetric\nsurvey off the west coast of North America using the US Coast and\nGeodetic Survey (USCGS) ship Pioneer. This"
+      },
+      {
+        "chunk_id": "b9d269f2652e093466eff5789abd4ac0268070e1a63987efffdb0c9e4531ff92",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 571,
+        "start_index": 803,
+        "excerpt": "tion and Magnetoreception in Organisms. New York: Plenum\nPress, pp. 197\u2013220.\nWills, A.P., 1899. On the magnetic shielding effect of trilamellar sphe-\nrical and cylindrical shells.Physical Review, 9: 193\u2013213.\nMAGNETIC SURVEYS, MARINE\nDefinit"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q19",
+    "question": "What is the physical mechanism by which moving seawater during events such as tsunamis generates secondary magnetic fields, and what factors determine the strength of this motional induction effect?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "eabdfdc523d485a30b8e3e31e6837f258f41b4c5448a8de089e27684b0b483d9",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 12,
+        "start_index": 810,
+        "excerpt": "Fig. 10\nAnomalous field on the south coast of Unalaska Island in Alaska\u2019s Aleutian Island Chain (see mariner warning at\nlower-right). Image source: US Geological Survey\nA subtle component of the anomalous induced field is due to tsunamis, a"
+      },
+      {
+        "chunk_id": "c26b31d0d92b8661f7a786137b47457c89699cd414bd3b03a247ac5e9c4207ef",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 771,
+        "start_index": 4933,
+        "excerpt": "sun. These time-varying magnetic fields induce electric fields and cur-\nrents in the oceans, generating secondary, induced magnetic fields.\nGoverning equations\nA time-varying magnetic field induces an electric field E in the\noceans, given b"
+      },
+      {
+        "chunk_id": "2a4fa68add3cc216d5544213e8770358aa4cfee484314eb9854e730a533fb77e",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 772,
+        "start_index": 805,
+        "excerpt": "d \u00bc\n\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\ufb03\n1\npm0 sn\ns\n/C25 270m\ufb03\ufb03\ufb03np (Eq. 10)\nwhere the frequency n is given in hertz and a seawater conductivity of\n3.5 S m/C0 1 is assumed. Thus, to effectively penetrate through a sea-\nwater column of 5 km, magnetic disturbances h"
+      },
+      {
+        "chunk_id": "4f3169e7276be081adf968a38ec3819f8bb1831a9e3331ccd4ad7e046c856a80",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 772,
+        "start_index": 2464,
+        "excerpt": "ural electromagnetic induction at sea. Physics of the Earth and\nPlanetary Interiors, 7: 323\u2013338.\nKuvshinov, A., and Olsen, N., 2005a. Modelling the ocean effect of\ngeomagnetic storms at ground and satellite altitude. In Earth\nObservation wi"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.3333333333333333,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q20",
+    "question": "How is the planetary A-index (Ap-index) derived from the K-index, and why is it not a simple average of K-indices?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "f3b2bd13b0e5ae92b81f9d0de1c89edb2685901659a9eb3bdba79f1e62c5493b",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 23,
+        "start_index": 800,
+        "excerpt": "K = 0 1 2 3 4 5 6 7 8 9\na = 0 3 7 15 27 48 80 140 240 400\nAn example will illustrate the derivation of the A-index from the K-indices for one day. There\nare eight K-index values for each 24 hour period. The K-index for each period is conver"
+      },
+      {
+        "chunk_id": "d1702c22c031d5a2baab575b94686fd8612a103709064c0573ce41dad16374f6",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 23,
+        "start_index": 0,
+        "excerpt": "Geomagnetism Tutorial\nSee last page for copyright and revision info; File: GeomagnetismTutorial.doc, Page 22\nAnother index that currently is used is the planetary A-index (Ap-index). It is based on the K-\nindex and frequently is mentioned i"
+      },
+      {
+        "chunk_id": "41353ebd6d6a15abafaf2157c21695352d20ac142ef71b713603218dbc389653",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 23,
+        "start_index": 1567,
+        "excerpt": "them by a conversion factor that is specific to that observatory. The conversion factor is found\ndividing the observatory\u2019s lower limit for K9 by 250. For example, say the lower limit of K9 at a\nnorthern latitude observatory is K = 1000 nT."
+      },
+      {
+        "chunk_id": "86387238dd0e2553197be778a1830d335c8c706a532d2ac359bff992fdd520af",
+        "source": "WMM2020_Report.pdf",
+        "page": 45,
+        "start_index": 0,
+        "excerpt": "38 \n \n(http://www.srl.caltech.edu/ACE). These are used to either select the data for input to the model \nor to form part of the input to the model. \n \nINDEX K P \n \nThe planetary Kp (\"Planetarische Kennziffer\") index (https://www.gfz-potsdam"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q21",
+    "question": "What are two major deleterious effects of geomagnetic storms on technological systems, and what is the underlying physical mechanism responsible for these effects?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "2dd2ccd43f20ce3e21e8b7c3c54b557aee7ca0212f2e0d5c6c178aaf5668e0c3",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 29,
+        "start_index": 2265,
+        "excerpt": "The effects of solar activity and geomagnetic storms go beyond amateur radio and aurora\nviewing and are largely deleterious (Fig. 28). For example, rapid variations in the magnetic field\ncan affect ionospheric radio propagation, and changes"
+      },
+      {
+        "chunk_id": "db6ce1a521ac84f4385325b976e66c64df770115d775551ed68f75c48884f9e5",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 30,
+        "start_index": 0,
+        "excerpt": "Geomagnetism Tutorial\nSee last page for copyright and revision info; File: GeomagnetismTutorial.doc, Page 29\nvariations can cause ionospheric expansion, which increases the drag on satellites, making their\ncontrol more difficult, and can ex"
+      },
+      {
+        "chunk_id": "1f17173e5b003c5bb2de40d38ef5c75fa8d5bfcd6830184274600561d1cf79c4",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 12,
+        "start_index": 820,
+        "excerpt": "ysis of past records. \nCOMMUNICATION SYSTEMS \nModern communication systems rely primarily on sat\u00ad\nellite transponders, radiowave links, oceanic and land-based \ncables, telephone line connections, microwave transponders, \nand fiber-optic cab"
+      },
+      {
+        "chunk_id": "eba86bf2a617b877872893713aea514c59669addd256f42b72cc3e76a494cf72",
+        "source": "Geomagnetism_applications_Campbell.pdf",
+        "page": 12,
+        "start_index": 1631,
+        "excerpt": "same time Bell System's transatlantic cable experience sig\u00ad\nnificant difficulties when an estimated 2,650 volts appeared \nacross the line. The major (Kp=9 0 ) geomagnetic storm of \nFebruary 10, 1958, induced 2,700 volts on the Bell System \n"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q22",
+    "question": "What are the two fundamental magnetic quantities from which all other magnetic quantities are derived, and how are they physically interpreted in terms of their measurement or effect?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "ac76cb1566a19e9669a388d83de11d751a35f85ef439e6ea25ab1dcee797a0e8",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 3,
+        "start_index": 0,
+        "excerpt": "Geomagnetism Tutorial\nSee last page for copyright and revision info; File: GeomagnetismTutorial.doc, Page 2\nII. MAGNETIC QUANTITIES AND UNITS OF MEASURE\nThere are two basic magnetic quantities and one constant from which all other magnetic\n"
+      },
+      {
+        "chunk_id": "d7fa840eb04b4983ec886224d2249394661d5003967df9836cdef4fa9c55ecd1",
+        "source": "geomag_chap01.pdf",
+        "page": 11,
+        "start_index": 3136,
+        "excerpt": "These quantities in cgs are related by\nB  =  \u00b5 0  H  + 4 \u03c0  J (A1.1)\nwhere  J = \u03c7  H (A1.2)\n  \u03c7 = magnetic susceptibility\nand: \u00b5 0 = magnetic permeability of free space = 1.0\nB , H , and J  all have the same fundamental units.  However, com"
+      },
+      {
+        "chunk_id": "5d3edbb5dab158133490e690c8903059d471960ef9c6b33734f001f89158faea",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 3,
+        "start_index": 808,
+        "excerpt": "magnetic constant also is called permeability, and \u03bc0 is the permeability of free space.\nThe units of measure for these magnetic quantities are given in Table 1.\nOne of the unfortunate results of early studies of magnetism was the naming of"
+      },
+      {
+        "chunk_id": "28936e5e3f1fc78213cdb3aacf47b14c4a5cbe2eac93b7fb26c59cae7719ac40",
+        "source": "geomag_chap01.pdf",
+        "page": 0,
+        "start_index": 853,
+        "excerpt": "SOME BASIC DEFINITIONS\nNew subjects always require basic definitions.  Initially, we need to define magnetic moment, M ; magnetiza-\ntion, J ; magnetic field, H ; and magnetic susceptibility, \u03c7 .  Generally, students find developing an intui"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q23",
+    "question": "How does the difference in internal demagnetizing factors between the long and short axes of an elongated single-domain (SD) ferromagnetic grain influence its magnetostatic energy and preferred direction of magnetization?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "909b2be635b1da7f1fc8fe01db27762ab10d89e85d628aebc3aaa501ce847d8d",
+        "source": "geomag_chap03.pdf",
+        "page": 4,
+        "start_index": 817,
+        "excerpt": "has much lower magnetostatic energy if magnetized along its length (Figure 3.3c) rather than perpendicular\nto its length (Figure 3.3d).  This is because the percentage of surface covered by magnetic charges is small\nwhen js  points along th"
+      },
+      {
+        "chunk_id": "ac3a04c3a1c868572257a059d3e2c964e822eea05b31e31959f484f4abfcd962",
+        "source": "geomag_chap03.pdf",
+        "page": 2,
+        "start_index": 1575,
+        "excerpt": "from the external field against internal energies that resist rotation of j.  But a simplified approach will serve\nour purpose.)  The interaction energy, e H , is given by\ne H = \u2212 j \u22c5 H\n2\n(3.1)\nThis is an energy density (energy per unit vol"
+      },
+      {
+        "chunk_id": "8d8800a60b4f6a75acd4caba0cb8c0fea18b43a77a91ed5f47195be2165f3d23",
+        "source": "geomag_chap03.pdf",
+        "page": 4,
+        "start_index": 0,
+        "excerpt": "Paleomagnetism:  Chapter 3 35\nN Dx = N Dy = N Dz = 4 \u03c0\n3\n(3.4)\nSo the internal demagnetizing field for a spherical SD grain is\nH D  =  \u2212 4 \u03c0\n3 j  =  \u2212 4 \u03c0\n3 j s (3.5)\nWith this result, we can show how to determine the magnetostatic energy. "
+      },
+      {
+        "chunk_id": "14aebda5ddfe378fc83948e139107d2a0a9cd1341e55c59e2cc979ca4215ce23",
+        "source": "geomag_chap03.pdf",
+        "page": 4,
+        "start_index": 1566,
+        "excerpt": "energy is\n\u0394 e m = ( N Dp \u2212 N Dl ) js 2\n2 = \u0394 N D   js 2\n2\n(3.7)\nwhere  \u0394 ND  is the difference in demagnetizing factors between short and long axes.  This difference in\nmagnetostatic energy represents an energy barrier to rotation of js  th"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q24",
+    "question": "What is the physical significance of the blocking temperature (T_B) in the context of thermoremanent magnetization (TRM) acquisition by single-domain ferromagnetic grains?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "6f29313a3439be00290e847ec0aa0b4133725a7039a7e428c3cbe4a9d9495be7",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 646,
+        "start_index": 813,
+        "excerpt": "main TRM (Stacey, 1958) that because the demagnetizing energy falls\noff more slowly with temperature than any other, the condition under\nwhich TRM is first acquired is simply the minimization of the internal\nfield. This guarantees that at l"
+      },
+      {
+        "chunk_id": "bdf96da46f6e7d7840ec8ab7343ace76c55c6bfd07a007dd6c6f7ba30992e59b",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 643,
+        "start_index": 2335,
+        "excerpt": "blocking temperatureTB is itself dependent onH. TRM as given by\nEq. (12)actually varies approximately asH1/2, a dependence observed\nexperimentally only whenH > 1 mT.\nFabian phenomenological TRM model\nFabian (2000) has proposed a phenomenolo"
+      },
+      {
+        "chunk_id": "b6fe56305e195a9941f4149207687e66024578919876da3a0fd8e743fe0be57d",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 639,
+        "start_index": 2469,
+        "excerpt": "changing from a few seconds to millions of years over a narrow\ntemperature interval. This rapid change leads to the concept of the\nblocking temperature at whicht \u00bc t (experimental time).\nTB \u00bc\u00bd m0VMSBHKB=2k ln\u00f0t=t0\u00de/C138\u00f01 /C0H=HKB\u00de2; (Eq. 4"
+      },
+      {
+        "chunk_id": "114f72c763467c87b2be1bca9c996162793d8caa8ce568834bb6e7caaf8b8399",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 651,
+        "start_index": 0,
+        "excerpt": "dn=dt \u00bc/C0 \u00bdn\u00f0t\u00de/C0neq/C138=t; (Eq. 1)\nwhere the equilibrium valueneq/N \u00bc tanh(VMsH/kT) and therelaxation\ntime t, due to thermal activation of moments over the energy barrierVK\ndue to anisotropy, is\n1=t \u00bc 2f0 exp\u00bd/C0VK\u00f0T\u00de=kT/C138; (Eq. 2)\nw"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q25",
+    "question": "What is the characteristic alignment time (t\u2080) for a spherical ferromagnetic grain aligning with the geomagnetic field in water, and on which physical parameters does it depend according to the classic model of depositional detrital remanent magnetism?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "102764ce3202ffc1f725413f1bd32a5e5b5648f48e12838ca3e372b3e72a8420",
+        "source": "geomag_chap03.pdf",
+        "page": 20,
+        "start_index": 872,
+        "excerpt": "solution describing this alignment process is\n\u03b8\u03b8 t t\nt() = \u2212\uf8eb\n\uf8ed\uf8ec\n\uf8f6\n\uf8f8\uf8f70\n0\nexp (3.36)\nwhere  t d\nmH0 = \uf8eb\n\uf8ed\uf8ec\n\uf8f6\n\uf8f8\uf8f7\n\u03c0\u03b7  3\n(3.37)\nSo this is an exponential alignment process in which t0  is a characteristic alignment time during which \u03b8\ndecreases"
+      },
+      {
+        "chunk_id": "56cad8c427950753778740a3933f2ab4a8de4251a7eb3e54226cd18427591ae7",
+        "source": "geomag_chap03.pdf",
+        "page": 21,
+        "start_index": 0,
+        "excerpt": "Paleomagnetism:  Chapter 3 52\nThe latter value is appropriate for a large PSD grain of magnetite but is much lower than expected for a small\nPSD grain or an SD grain.  However, even using this modest value for j, we find that Equation (3.39"
+      },
+      {
+        "chunk_id": "5b5977044a8bf1a62d36df5fbd859014df894f3eee32f410a120e76cd94964e5",
+        "source": "geomag_chap03.pdf",
+        "page": 19,
+        "start_index": 2521,
+        "excerpt": "are outlined.  We start with physical alignment occurring at the time of deposition and refer to the resulting\nremanence as depositional detrital remanent magnetism .  We then discuss physical alignment processes,\ntermed postdepositional de"
+      },
+      {
+        "chunk_id": "6c096c613ae756f5779d4b07a52a21bb7717369a50cae4b2745ec7866399b3da",
+        "source": "geomag_chap03.pdf",
+        "page": 24,
+        "start_index": 2332,
+        "excerpt": "thus of major concern.\nThe ratio of depositional to postdepositional alignment depends upon a number of factors that are\nimperfectly understood.  Some of the most important are the following:\n1. Grain size.   Small grain size enhances Brown"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q26",
+    "question": "What is the physical reason that the formation of magnetic domains in a ferromagnetic grain reduces its magnetostatic energy, and how does this affect the net magnetization of the grain?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "0ed5592f9c4ec3c4a7c2aa77df1728235b8b720441a9be999c3923926890aeeb",
+        "source": "geomag_chap03.pdf",
+        "page": 1,
+        "start_index": 751,
+        "excerpt": "Formation of magnetic domains  as shown in Figure 3.1b decreases magnetostatic energy because the\npercent of surface covered by magnetic charges is reduced and charges of opposite sign are adjacent\nrather than separated.  Internal to any in"
+      },
+      {
+        "chunk_id": "c481e43fd06be583988806d640f86915af199bcf1d95caddc128f56833bf785b",
+        "source": "geomag_chap03.pdf",
+        "page": 0,
+        "start_index": 2361,
+        "excerpt": "tion of magnetization which minimizes its total energy.\nMagnetic domains\nThe first step is to introduce concepts and observations of magnetic domains.  Consider the spherical\nparticle of ferromagnetic material with uniform magnetization sho"
+      },
+      {
+        "chunk_id": "f4993de9765d486bbaabd99155ce443a5ff3e67c1e6ed7ff49f6c03039820bdd",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 520,
+        "start_index": 0,
+        "excerpt": "classical theories, the first two energies produce the surface energy of\nthe domain wall. Magnetostatic energy, the third energy, is the poten-\ntial energy required to assemble an array of \u201cmagnetic free poles\u201d\nwhere magnetic spins terminat"
+      },
+      {
+        "chunk_id": "2933e6eac430a208b577fafd353fc37aed06f8ead2ac9e812c710138954a2e42",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 628,
+        "start_index": 5740,
+        "excerpt": "a critical size, about 0.05mm for needle-shaped magnetite grains, the\nspontaneous magnetic moment becomes fixed within the crystal, thus\nresembling a dipolar magnet with a positive and a negative pole. Such\ngrains are called single domain. "
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q27",
+    "question": "What was the purpose of the Attitude Transfer System (ATS) on the Magsat satellite, and what optical technique did it employ to achieve this purpose?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "3871753c830ded8e364bcff63750ade4419baf5a6a30f58c3190a628bc3706c4",
+        "source": "01-03-Potemra_Geomag.pdf",
+        "page": 4,
+        "start_index": 3203,
+        "excerpt": "s ystem, the Attitude Transfer System (ATS), used \nan optical technique involving mirrors attached to \nthe vector sensor to make the necessary measure\u00ad\nment ( s ee the article by Fountain el al. in this \nissue). \nThe elements of the ATS and"
+      },
+      {
+        "chunk_id": "6df2927b43a0a784aab1a1a37582f9882ef1ea53a309e061091d18240eeea512",
+        "source": "01-03-Potemra_Geomag.pdf",
+        "page": 6,
+        "start_index": 2424,
+        "excerpt": "meters long. The air drag on the boom \nwas used to balance the aerodynamic \ntorques in yaw. \nAttitude Control System - The \nsystem that controlled the s atellite at\u00ad\ntitude; in Magsat it held the satellite \nproperly oriented wi t h respect "
+      },
+      {
+        "chunk_id": "0fd601fefe34e928758fa152524b3a02f69f6f0fd24d1284b05597ac7b3fb4f1",
+        "source": "01-03-Potemra_Geomag.pdf",
+        "page": 4,
+        "start_index": 2366,
+        "excerpt": "would allow six months of fully sunlit orbits. \nLaunch actually occurred at the end of October \n1979, so 5 Y 2 months of fully sunlit orbits were ob\u00ad\ntained. \nTHE SPACECRAFT \nMagsat was intended to measure the vector com\u00ad\nponents of the ear"
+      },
+      {
+        "chunk_id": "a683857e8ad5c0caed89c54dc1bf3715dcde303c68e7c647b905e8c4e272d4b4",
+        "source": "01-03-Potemra_Geomag.pdf",
+        "page": 7,
+        "start_index": 0,
+        "excerpt": "Fig. B- The configuration of Magsat. \nTape recorder \nATS electronics \nTemperature control electronics \nSolar aspect sensor electronics \nB-axis (Z) magnetic coil \nAerotrim boom \nI R horizon scanner \nand momentum wheel \nBase module \ncontainin"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.75,
+      "precision_at_4": 0.75,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q28",
+    "question": "What was the function of the scalar magnetometer on the Magsat satellite, and by what physical principle did it measure the Earth's magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "a683857e8ad5c0caed89c54dc1bf3715dcde303c68e7c647b905e8c4e272d4b4",
+        "source": "01-03-Potemra_Geomag.pdf",
+        "page": 7,
+        "start_index": 0,
+        "excerpt": "Fig. B- The configuration of Magsat. \nTape recorder \nATS electronics \nTemperature control electronics \nSolar aspect sensor electronics \nB-axis (Z) magnetic coil \nAerotrim boom \nI R horizon scanner \nand momentum wheel \nBase module \ncontainin"
+      },
+      {
+        "chunk_id": "d81fe29974f69979b3469286a6dba6386e202f9735284af0c8a3a12807605653",
+        "source": "01-03-Potemra_Geomag.pdf",
+        "page": 5,
+        "start_index": 0,
+        "excerpt": "three remaining support points did not apply stress \nto the bench. Heaters and temperature sensors at \neight places stabilized the bench temperature at \n25\u00b0C. \nAt the end of the 6 meter extendable boom were \nthe vector magnetometer sensor a"
+      },
+      {
+        "chunk_id": "45f366088e957a063fb6c225580d3cb82fd65aa0ccaf6a8e18a5205bd5b5419e",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 702,
+        "start_index": 4797,
+        "excerpt": "developed for Magsat that put the scalar and vector magnetometers six\nmeters away from the star trackers, and the body of the spacecraft\n(Figure M172). The deployable boom was designed, developed, and\ntested by APL, and the ATS was based on"
+      },
+      {
+        "chunk_id": "1e14cc5366a2ef73e844b69dea63a45c08f8df778c8c5a504e75c83513d680e5",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 702,
+        "start_index": 6378,
+        "excerpt": "yaw error.\nMagsat carried both scalar and vector magnetometers. The scalar\nmagnetometer, a two-sensor, cesium 133 vapor optically pumped mag-\nnetometer, was used to calibrate the vector magnetometer. The two-\nsensor arrangement was chosen t"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q29",
+    "question": "What was the significance of the discovery made from the Orbiting Geophysical Observatory satellites in 1972 regarding the use of satellite data for studying the Earth's crust, and how did this influence subsequent satellite missions?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "ea1da1ec4e4c8d12cc4c6db0aabf947098a4312e9e91d83b71f8ee619edc86b9",
+        "source": "01-03-Potemra_Geomag.pdf",
+        "page": 3,
+        "start_index": 2444,
+        "excerpt": "event (the last super storm occurred on August 2, \n1972, when an aurora was observed in Kentucky). \nBesides the evaluation of models for the internal \ngeomagnetic field, Magsat, launched in October \n1979, provided the most sensitive measure"
+      },
+      {
+        "chunk_id": "976380473f5f3585ca2c6798faf04a1b3e1ad518defc8765ecda13f1d34b8b42",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 773,
+        "start_index": 5811,
+        "excerpt": "mapping of the Earth\u2019s magnetic field. It was launched with a Delta-\nII rocket from Vandenberg Air Force Base (California) on February\n23, 1999 into a near polar orbit. Being the first satellite of theInter-\nnational Decade of Geopotential "
+      },
+      {
+        "chunk_id": "eebbf081fa5106fa949a49e981288bc97c4882f6c24aeb74a441cd0ab52ff244",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 775,
+        "start_index": 806,
+        "excerpt": "observed mean secular variation, down to length scales previously\ninaccessible.\n\u00d8rsted\u2019s altitude makes an investigation of the crustal magnetic\nfield (q.v.) difficult, but combination with other satellite ( POGO\n(q.v.), Magsat (q.v.), CHAM"
+      },
+      {
+        "chunk_id": "69512b78a56d5581662b0089ccc8c10f763aefabecf01e0fe856c440a75d7401",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 860,
+        "start_index": 806,
+        "excerpt": "the data and orbital positions were too great to bring them out clearly.\nUntil the POGO magnetic data were analyzed, the first accurate global\nmagnetic anomaly map (Regan et al., 1975) could not be constructed.\nThe POGO data also allowed st"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q30",
+    "question": "What is the physical mechanism by which geomagnetic storms cause a decrease in the Earth's magnetic field as observed by geomagnetic observatories, and what are two major technological systems affected by this process?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "3434cd4de7a3b591df4b0d67dd0c1b048d70f8c22dc5db623c8176b0a0451781",
+        "source": "GEOMAGNETISM - A BRIEF HISTORICAL REVIEW.pdf",
+        "page": 2,
+        "start_index": 0,
+        "excerpt": "is observed a month by geomagnetic observatories in the form of decrease of the earth\u2019s magnetic field by a\nsignificant value. This decrease is caused by the highly energetic charged particle flux which enters the\nearth\u2019s magnetosphere and "
+      },
+      {
+        "chunk_id": "910e6f84233e936f4bf82fdc2621f4f9aaec105263bbe940befa4e898d0e2d0f",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 24,
+        "start_index": 0,
+        "excerpt": "Geomagnetism Tutorial\nSee last page for copyright and revision info; File: GeomagnetismTutorial.doc, Page 23\nIX. GEOMAGNETIC STORMS AND DISTURBANCES\nA geomagnetic storm occurs when there is a period of rapid magnetic field variation. Genera"
+      },
+      {
+        "chunk_id": "d78957bd4456a00b7e13793244bc525619e7004c81fd998da3c55da8eedd5363",
+        "source": "GEOMAGNETISM - A BRIEF HISTORICAL REVIEW.pdf",
+        "page": 1,
+        "start_index": 1736,
+        "excerpt": "technological challenges. The Real-Time Disturbance Storm time index measured for the month of january\n2018 is shown below. The decrease in the earth\u2019s magnetic field is clearly shown. \nFigure 1 : Disturbance storm time index and the variat"
+      },
+      {
+        "chunk_id": "2dd2ccd43f20ce3e21e8b7c3c54b557aee7ca0212f2e0d5c6c178aaf5668e0c3",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 29,
+        "start_index": 2265,
+        "excerpt": "The effects of solar activity and geomagnetic storms go beyond amateur radio and aurora\nviewing and are largely deleterious (Fig. 28). For example, rapid variations in the magnetic field\ncan affect ionospheric radio propagation, and changes"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q31",
+    "question": "Who first distinguished between geomagnetic quiet (calm) and magnetic disturbance (activity), and what term did Humboldt later coin for intense magnetic disturbances?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "a4f8457828424942fb3582494b060055d9399b164e1e2a0407b23b15f215ef1b",
+        "source": "GEOMAGNETISM - A BRIEF HISTORICAL REVIEW.pdf",
+        "page": 3,
+        "start_index": 1742,
+        "excerpt": "earth\u2019s magnetic field was made by an eminent London clock maker Graham. This was announced in the\nyear 1722, after a long and continued observations of the small movements of a compass needle. Regular\nvariations  on  a  daily  basis  were "
+      },
+      {
+        "chunk_id": "e4cd0a378cc3e5dd63886fa31bfaf2c3fd4835d6c4c4816d5f82170407790590",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 430,
+        "start_index": 826,
+        "excerpt": "throughout the years of his voyage he collected magnetic data in addi-\ntion to geodetic, meteorological, and other ones. One of his findings\nwas the decrease of magnetic intensity with latitude which, apparently,\nhad not been clearly recogn"
+      },
+      {
+        "chunk_id": "c88ba321745a8cd964e1672258c2eb6090a72896d8f53ed2200a473552ef6f0e",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 431,
+        "start_index": 3126,
+        "excerpt": "phenomenon (Schr\u00f6der, 1997). He gave this phenomenon involving\nlarge-scale magnetic disturbances (possibly already observed by\nGeorge Graham) the name \u201cMagnetische Ungewitter,\u201d or magnetic\nstorms (von Humboldt, 1808). The worldwide net of m"
+      },
+      {
+        "chunk_id": "0ff10706797e3706de4cd9608df26b5d6e3a34372939824b882c51f724954477",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 431,
+        "start_index": 2327,
+        "excerpt": "the method to measure the horizontal intensity by observing the time\nof oscillation of a compass needle in the horizontal plane. They took\nthe first measurements of the relative horizontal intensity of the Earth\u2019s\nmagnetic field on a journe"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q32",
+    "question": "What was the significance of the magnetic observatory established by Gauss in G\u00f6ttingen for the measurement of the Earth's magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "55a409ac41292bd371101eba7be2b148b658e8682102f1befc776dfb9ec55ad8",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 759,
+        "start_index": 3196,
+        "excerpt": "initiated the construction of a nonmagnetic house for geomagnetic\nmeasurements in G\u00f6ttingen. This magnetic observatory soon became\nthe center of the\u201cG\u00f6ttinger Magnetischer Verein (G\u00f6ttingen Magnetic\nUnion).\u201d This union, initiated by Humbold"
+      },
+      {
+        "chunk_id": "c816a82356e754cb9a3f6d69937e9847c253493fe8d13bf113214e62e886a252",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 307,
+        "start_index": 0,
+        "excerpt": "field of geomagnetism started. In 1832, Gauss and Weber introduced\nthe well-known Gauss system according to which the magnetic field\nunit was based on the centimeter, the gram, and the second. The Mag-\nnetic Observatory of G\u00f6ttingen was fin"
+      },
+      {
+        "chunk_id": "270fdf9223c7568a5bee900a5b5a5d94a0726b84da0698d159ababf40acb00f1",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 759,
+        "start_index": 2370,
+        "excerpt": "together with those of Prague, B\u00f6ckstein (Austria), Copenhagen, Paris,\nand London. Of course, these series are affected with large uncertainties,\nbut they are the earliest certificates of magnetic observations in Germany.\nThe German univers"
+      },
+      {
+        "chunk_id": "d21fdd5696223e75d042219380f0c8cb887653fd2e8bcdf0901e6046c309de5b",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 759,
+        "start_index": 3996,
+        "excerpt": "observatories, while Table O5contains the used main instruments.\nSummary and outlook\nThe German scientists Alexander von Humboldt, Carl Friedrich Gauss,\nand Wilhelm Weber initiated the establishment of the first magnetic\nobservatories in Ge"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q33",
+    "question": "What are the omega and alpha effects in the context of the alpha-omega dynamo model for the Earth's core, and how do they contribute to the generation of a self-sustaining dynamo?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "380f3928bf1339fcbd62d7b3551ec7cce684e0d270fded954b47bc25dbcd0b22",
+        "source": "geomag_2020_ipgp.pdf",
+        "page": 55,
+        "start_index": 0,
+        "excerpt": "With the \u03b1effect it is trivial to maintain a dynamo. Even if the average \ufb02uid \ufb02ow is zero, we can get growing \ufb01elds. This\nis shown in Foundations, Chapter 6.\nArmed with the \u03b1effect many dynamo theorists look only at large-scale u and B and "
+      },
+      {
+        "chunk_id": "39e68b93dbe596ad2c6f8d5f78cb7c977ed07c2e0d6221a307daabac6e7a3e7c",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 187,
+        "start_index": 824,
+        "excerpt": "characteristic behavior is obtained if the inductive action of differential\nfluid rotation\u2014the so-called \u201comega\u201d-effect\u2014is responsible for part\nof the field generation (in\u201calpha-omega\u201d dynamos), or if the alpha\neffect is the source of dynam"
+      },
+      {
+        "chunk_id": "bdfc5ddbbfe80c6ca70547419f229d6e6e205c6a67cda3d885ed62b5924b7353",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 189,
+        "start_index": 4845,
+        "excerpt": "generation term as\u201cGamma\u201d\u2014as did the earlier, influential, but more\nschematic analysis of Parker (1955)\u2014but the \u201calpha\u201d nomenclature\nhas now become the norm.) Together with the so-called \u201comega\u201d\neffect, describing the generation of azimutha"
+      },
+      {
+        "chunk_id": "6dd6d24f190b0fb2c39391ebf074c34ff0899a3e8111c0a2ff9c80240c0deddf",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 189,
+        "start_index": 4076,
+        "excerpt": "netic field. Because of the high electrical conductivity of the Earth\u2019s\ncore\u2014which is built into the analysis\u2014these asymmetries, although\nweak, can combine to influence the axisymmetric field significantly.\nThe net effect is to augment the "
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q34",
+    "question": "What was the significance of Arthur Schuster's application of Gauss's harmonic analysis technique to the study of diurnal variation in the geomagnetic field?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "eee5ba0c1b18c669997235b8892f98cfa0a67f3672223010c24787bf889b2730",
+        "source": "Geomagnetism_history.pdf",
+        "page": 9,
+        "start_index": 832,
+        "excerpt": "Stewart put forward his dynamo theory of diurnal variation. Work \nsince then has been devoted to justifying and filling in details of \nthis theory. \nSoon after Stewart's suggestion Arthur Schuster showed, using \nGauss's harmonic analysis te"
+      },
+      {
+        "chunk_id": "c8f8a9edf73c088a4785698307d50e6199a5479cbb5f7186e1af9813449c79ef",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 380,
+        "start_index": 4097,
+        "excerpt": "method introduced by Schuster in 1898 to search for hidden periodici-\nties in meteorological data; (2) the autocovariance method which\nexploits the Fourier transform relationship between the time-domain\nautocovariance and frequency-dependen"
+      },
+      {
+        "chunk_id": "0fcc975c5fe593c069d92da3dc83e0c25d8c398fd39ed55f4a27e9b46fc4a1c8",
+        "source": "Geomagnetism_history.pdf",
+        "page": 13,
+        "start_index": 0,
+        "excerpt": "to be the main source of the diurnal variation, with the possible \nexception of some high latitude phenomena, discussed elsewhere \nin this volume. Reference to the early work on diurnal variation \nwill be found in Chapman and Bartels, (pp. "
+      },
+      {
+        "chunk_id": "fb1e3a2037405c07ac8b926718bcb3a6a9d6b52d6a5c3ffaed7c3b9ee55121f8",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 980,
+        "start_index": 4042,
+        "excerpt": "variation) at a particular point in time. Useful descriptions of these\ntypes of model can be found in Barraclough (1978) or Langel (1987).\nOur description centers then on models of the magnetic field B\nwhich are simultaneously models of its"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q35",
+    "question": "What is the significance of the ratio of vertical to horizontal magnetic field components in magnetotelluric studies, and what does it reveal about subsurface conductivity structure?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "6fff7d82bce6fcba3239afc2b3fba4e5ceab340b1ba919befc4c8b77c504207b",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 899,
+        "start_index": 0,
+        "excerpt": "Vertical field TFs (Figure R6c ), which are commonly estimated along\nwith the impedance in most MT surveys, are referred to variously as\nthe Tipper vector, Parkinson vector, or Wiese vector (see Induction\nArrows ). Vertical field TFs have f"
+      },
+      {
+        "chunk_id": "b3f6b55ef951535640bf3d8e8aae45654db4be0a6475fc7a73ab7cf39a720da0",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 250,
+        "start_index": 2501,
+        "excerpt": "effect, which produces a secondary magnetic field that has an anoma-\nlous vertical componentBz. It is this component that is measured in a\nVLF survey. It is also possible to measure the ratio of the amplitudes\nof the horizontal electric and"
+      },
+      {
+        "chunk_id": "95fccc898a5854aa600cfd91ff71c5596011a656cd1cda2b2fd016456beb90f2",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 985,
+        "start_index": 4862,
+        "excerpt": "statistical methods are used to reliably estimate the transfer functions\n(Jones et al., 1989; Larsen et al., 1996; Egbert, 1997) and remote-\nreference processing should always be used (Gambleet al., 1979).\nMagneto-variational studies\nThe ve"
+      },
+      {
+        "chunk_id": "b79fc231e77c7a461e371165bf1f90efc304510bfff30f00295f259c2b415ddf",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 439,
+        "start_index": 4717,
+        "excerpt": "greater than the penetration depth of the induced horizontal magnetic\nfields, a vertical magnetic field component is generated.\nThe frequency-domain, geomagnetic transfer functionsTx\u00f0o\u00de; Ty\u00f0o\u00de\nare defined as (dependence on frequency assumed"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q36",
+    "question": "Who introduced the spherical harmonic method for geomagnetic field analysis, and in which century did this advancement occur?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "58cfd7643df76d4c3b85685544887f97f7b9e6951158505168395f31ace01985",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 713,
+        "start_index": 2469,
+        "excerpt": "Cain, J.C., Daniels, W.E., Hendricks, S.J., and Jensen, D.C., 1965. An\nevaluation of the main geomagnetic field, 1940\u20131962. Journal of\nGeophysical Research, 70: 3647\u20133674.\nJones, H.S., and Melotte, P.J., 1953. The harmonic analysis of the\nE"
+      },
+      {
+        "chunk_id": "5d7ae348a1a0942c91aad5bf65c0dbff1108ceb6d8c590efb33fc5f9e57c291b",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 383,
+        "start_index": 0,
+        "excerpt": "(1777\u20131855) (q.v.), who not only invented the first absolute magnet-\nometer (1832) but, moreover, developed for geomagnetic application\nthe mathematical techniques of spherical harmonic expansion (1839)\nand least-squares analysis (independe"
+      },
+      {
+        "chunk_id": "7d39a122943175d688e0bb93ed7beb6994bd59af2a963ab58e6c839b71b13489",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 709,
+        "start_index": 0,
+        "excerpt": "Mathematical models: spherical harmonic analysis\nThe Earth\u2019s magnetic field is continuously changing, in such a way\nthat it is impossible to predict accurately what the field will be at\nany point in the very distant future (for example, dec"
+      },
+      {
+        "chunk_id": "dc3893595af59c59415bba0b31f4f14e9c40c2f9850f26b71dd7962e104dcf38",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 476,
+        "start_index": 832,
+        "excerpt": "current system is easily obtained by rotating the horizontal magnetic\nfield variation components clockwise through 90/C14 .\nSpheri cal ha rmonic analys is\nThe first spherical harmonic analysis on a global scale was that of\nthe Earth \u2019 s mai"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q37",
+    "question": "What is the physical origin of the magnetic properties of atoms, and under what condition do atoms tend to form domains with unique field direction?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "c481e43fd06be583988806d640f86915af199bcf1d95caddc128f56833bf785b",
+        "source": "geomag_chap03.pdf",
+        "page": 0,
+        "start_index": 2361,
+        "excerpt": "tion of magnetization which minimizes its total energy.\nMagnetic domains\nThe first step is to introduce concepts and observations of magnetic domains.  Consider the spherical\nparticle of ferromagnetic material with uniform magnetization sho"
+      },
+      {
+        "chunk_id": "d984de43e2f682aac4f10bba439fc079d93ba3162063e77bb3a2fd02d798451d",
+        "source": "Intro_Geomag_Campbell.pdf",
+        "page": 13,
+        "start_index": 829,
+        "excerpt": "sunlike nucleus) suf \ufb01ces in our requirements for visualizing the atomic\nstructure. In this model the spinning charges of orbital electrons in the\natomic structure provide the major magnetic properties. Most atoms in\nnature contain even num"
+      },
+      {
+        "chunk_id": "053bc862dab9e5df2670b3e99087f43d1fee2f1a1ea2891c3582c1f105a4a593",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 965,
+        "start_index": 1621,
+        "excerpt": "electrically charged particles. A moving electrical charge (i.e., electric\ncurrent) gives rise to a magnetic field in a material. The contribution of\nnucleons to the magnetic field in substances is small and requires spe-\ncial instrumentati"
+      },
+      {
+        "chunk_id": "5e60e68d24aa4b816fa748d7daf6f95a2df03db3e1ad12d52fd338f01b9ba35a",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 520,
+        "start_index": 1682,
+        "excerpt": "the configuration of lowest energy. Such materials are incapable\nof permanent magnetism. In those few materials whose exchange inte-\ngral is positive, the configuration of lowest energy is achieved when\nneighboring spins are aligned. This g"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q38",
+    "question": "How can the inclination (I) of the Earth's magnetic field be used to determine geomagnetic latitude, and what is the mathematical relationship between inclination and colatitude for a dipole field?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "ab2d0893426586407ead48057950c172efbf3d61a2f55423659ab4d9af56f382",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 308,
+        "start_index": 2429,
+        "excerpt": "equal to the geographic latitude. Ifm is the magnetic moment of this\ntime-averaged geocentric axial dipole anda is the radius of the Earth,\nthe horizontal (H) and vertical (Z) components of the magnetic field at\nlatitude l are given by\nH \u00bc "
+      },
+      {
+        "chunk_id": "3310375a36fd96f33102b9103cde8ba76512d1e370547b19a3bc68c41c5adaa2",
+        "source": "geomag_chap01.pdf",
+        "page": 3,
+        "start_index": 0,
+        "excerpt": "Paleomagnetism:  Chapter 1 4\nH M\nrv\ne\n= 2\n3\nsin \u03bb\n(1.13)\nH M\nre\n=+ 3\n21 3sin \u03bb (1.14)\nwhere M  is the dipole moment of the geocentric axial dipole; \u03bb  is the geographic latitude, ranging from \u201390 \u00b0\nat the south geographic pole to +90 \u00b0  at "
+      },
+      {
+        "chunk_id": "7181ee742491db82c5a748bb4d7b0431a4a014616bcbcbb85d0e18c8098a62a3",
+        "source": "Intro_Geomag_Campbell.pdf",
+        "page": 19,
+        "start_index": 0,
+        "excerpt": "14 The Earth \u2019s main \ufb01eld\nand\nB\u03b8 =\u2212 H = \u00b5 0M sin(\u03b8)\n4\u03c0 a3 = H0 sin(\u03b8), (1.27)\nwhere constant H0 = Z0/2. The total \ufb01eld magnitude, F, is just\nF =\n\u221a\nH2 + Z2. (1.28)\nOn average, about ninety percent of the Earth \u2019s \ufb01eld is dipolar so we can\nus"
+      },
+      {
+        "chunk_id": "56441a198788a64a1856574b3366ff303c23b8b4a593f4ede38aba66878ea4b1",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 308,
+        "start_index": 3201,
+        "excerpt": "results from different geologic periods, it enables the paleomagnetic\nlatitude to be derived from the mean inclination. This relationship\nbetween latitude and inclination is shown inFigure G5.\nFigure G4 The field of a geocentric axial dipol"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.5,
+      "precision_at_4": 0.5,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q39",
+    "question": "What is the nondipole field in geomagnetism, how is it determined, and what does its presence indicate about the structure of the Earth's magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "6731edaea1a89d4c20c28ebe94ba9e2dc5d53393f7982aec86132bf2c1367851",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 731,
+        "start_index": 5778,
+        "excerpt": "Pr\u00e9vot, M., and Dunlop, D., 2001. Louis N\u00e9el: 40 years of magnetism.\nPhysics of the Earth and Planetary Interiors, 126:3 \u20136.\nWasilewski, P., 1988. Magnetic characterization of the new mineral\ntetrataenite and its contrast with isochemical t"
+      },
+      {
+        "chunk_id": "a9a40077f5faef3b17d1f6494d55ad55de3aba3e422448bacbda63512ddd2406",
+        "source": "geomag_chap01.pdf",
+        "page": 5,
+        "start_index": 876,
+        "excerpt": "geomagnetic field, the best-fitting eccentric dipole is positioned about 500 km (~8% of Earth radius) from the\ngeocenter, toward the northwestern portion of the Pacific Basin.\n The ability of the best-fitting eccentric dipole to describe th"
+      },
+      {
+        "chunk_id": "29d09a7d5e467eab2e0bfb068c36151f25629acefd9df8f09e6160071a0839a5",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 340,
+        "start_index": 1518,
+        "excerpt": "Nondipole Field\nGEOMAGNETIC FIELD, ASYMMETRIES\nThe geomagnetic field is produced by dynamo action within the mol-\nten iron in the outer core. This is a dynamic process intimately linked\nto cooling of the core and the rapid spin of the Earth"
+      },
+      {
+        "chunk_id": "33affa32434feb9bceeebb25ea96347ee8ef30476e069dc3cc93d49c63376cba",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 338,
+        "start_index": 2392,
+        "excerpt": "system which is based on this geomagnetic axis, rather than on the\ngeographic axis.\nWhile this dipole field dominates, the remaining nondipole field\n(q.v.) is still significant. This nondipole field corresponds to all the\nn > 1 terms in a s"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q40",
+    "question": "How are the fundamental units of the magnetic quantities B, H, J, and M_v defined in the SI system, and what is the relationship between these quantities and magnetic susceptibility?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "d7fa840eb04b4983ec886224d2249394661d5003967df9836cdef4fa9c55ecd1",
+        "source": "geomag_chap01.pdf",
+        "page": 11,
+        "start_index": 3136,
+        "excerpt": "These quantities in cgs are related by\nB  =  \u00b5 0  H  + 4 \u03c0  J (A1.1)\nwhere  J = \u03c7  H (A1.2)\n  \u03c7 = magnetic susceptibility\nand: \u00b5 0 = magnetic permeability of free space = 1.0\nB , H , and J  all have the same fundamental units.  However, com"
+      },
+      {
+        "chunk_id": "ae766b1d799faedaf5d705fed9c99625ac2b64c39d1c94a3fb1f5564657c70cf",
+        "source": "geomag_chap01.pdf",
+        "page": 11,
+        "start_index": 2397,
+        "excerpt": "confront the potentially confusing issue of units.  In doing so, I adhere to our objective of making the paleo-\nmagnetic literature accessible and so provide a basic guide to units as they are actually used by paleomag-\nnetists.  First the "
+      },
+      {
+        "chunk_id": "b6cbeb7613e2a6c324d83d1444070c0f7dfdb4430280307f22beb5cb9a35962b",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 3,
+        "start_index": 1530,
+        "excerpt": "(International System of Units), B and H are in the ratio of\n7\n4 10\uf070\n\uf02d\n\uf0d7 H/m. One of the additional\nproblems associated with the use of magnetic units is that the simple ratio relationships\nmentioned here are true only in air and vacuum and"
+      },
+      {
+        "chunk_id": "d3dc12482b931568b84c358c91bab7ee1bbb70d5fff16d32e70508866cc761fd",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 906,
+        "start_index": 5683,
+        "excerpt": "recommended SI units.Table R4shows the basic magnetic quantities,\ntheir units in the cgs and SI system, and the conversion factors. In the\nSI system the following applies for the relation between magnetic\ninductionB and magnetic fieldH\nFigu"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q41",
+    "question": "How is the magnetic moment of a current loop defined, and what rule determines its direction?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "981adcfbf9d0abb1a66f582dd153377196bdb624760f3227b0824ea6f8a924ca",
+        "source": "geomag_chap01.pdf",
+        "page": 0,
+        "start_index": 1740,
+        "excerpt": "of magnetic charges, the magnitude of charge is m , and an infinitesimal distance vector, l, separates the\nplus charge from the minus charge.  The magnetic moment, M , is\nM  = m l (1.1)\nFor a loop with area A  carrying electrical current I,"
+      },
+      {
+        "chunk_id": "7eab17cb4438a11d192e570fece6ed4c175ebacbbd96073d93c47f0f513f23ed",
+        "source": "Intro_Geomag_Campbell.pdf",
+        "page": 18,
+        "start_index": 0,
+        "excerpt": "1.3 Simple Dipole Field 13\na right-handed screw would move when turning from ds (in the current\ndirection) toward R (directed toward P). The magnetic properties of the\nmedium are indicated by the constant, \u00b5 0, called the \u201cpermeability of\nf"
+      },
+      {
+        "chunk_id": "991f6c2077299e48d660d3657e1c949159797dbbc0b0c78df120ce593c51a91b",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 4,
+        "start_index": 807,
+        "excerpt": "by a magnetic dipole moment, or just magnetic moment. Earth\u2019s magnetic field, as measured at\nthe surface, is very similar to the field from a magnetic dipole (Fig. 2).\nFig. 2\nThe geomagnetic field at Earth's surface appears as if the field "
+      },
+      {
+        "chunk_id": "28936e5e3f1fc78213cdb3aacf47b14c4a5cbe2eac93b7fb26c59cae7719ac40",
+        "source": "geomag_chap01.pdf",
+        "page": 0,
+        "start_index": 853,
+        "excerpt": "SOME BASIC DEFINITIONS\nNew subjects always require basic definitions.  Initially, we need to define magnetic moment, M ; magnetiza-\ntion, J ; magnetic field, H ; and magnetic susceptibility, \u03c7 .  Generally, students find developing an intui"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q42",
+    "question": "What is a virtual geomagnetic pole (VGP), and how is it determined from paleomagnetic data?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "57bcbdc698b993f25ad22bd9e1d594627f68fb2981e4a3225fa92fd36e7bb58f",
+        "source": "geomag_chap07.pdf",
+        "page": 3,
+        "start_index": 0,
+        "excerpt": "Paleomagnetism:  Chapter 7 124\nVirtual geomagnetic pole\nAny pole position that is calculated from a single observation of the direction of the geomagnetic field is\ncalled a virtual geomagnetic pole  (abbreviated VGP).  This is the position "
+      },
+      {
+        "chunk_id": "5b8f73748212b8bdf5d6cfda3a3425d4fd99f12db86eecec283f27f0ab08620b",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 309,
+        "start_index": 778,
+        "excerpt": "(Eq. 6)\nfp \u00bc f s \u00fe b ; when cos p /C20 sin l s sin l p\nor\nfp \u00bc f s \u00fe 180 /C0 b; when cos p /C20 sin ls sin l p (Eq. 7)\nwhere\nsin b \u00bc sin p sin Dm = cos l p : (Eq. 8)\nThe paleocolatitude p is determined from Eq. (5). The paleomagnetic\npole ("
+      },
+      {
+        "chunk_id": "67aade4c76a5ddca390c5c5a23adddf61834af985eacd672fd815b45aabf6bd0",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 352,
+        "start_index": 5666,
+        "excerpt": "intensity or virtual geomagnetic pole (VGP) latitude as a function of\nstratigraphic position (either as positions in a sequence of sediments\nor lava flows). In order to compare records from different geographic\nlocations it is necessary to "
+      },
+      {
+        "chunk_id": "b21e0c5e27d581184d6e8bb24f899f15143f0a418321bd33fbb36ccafa7e57ac",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 348,
+        "start_index": 2479,
+        "excerpt": "investigating the morphology of the transitional field is the virtual geo-\nmagnetic pole (VGP), defined as the pole of the dipolar field that gives\nthe observed direction of magnetization at studied site. If VGPs\nobtained at several sites f"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.6666666666666666,
+      "precision_at_4": 1.0,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q43",
+    "question": "What does it indicate if the observed virtual geomagnetic pole (VGP) dispersion in a paleomagnetic data set is substantially larger than predicted from global secular variation, and what are possible causes for this increased dispersion?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "0c0d7576dac848a1208ef507e6f8d49783db9efcb0749e669d7e0891de6b63b6",
+        "source": "geomag_chap07.pdf",
+        "page": 6,
+        "start_index": 1620,
+        "excerpt": "vals of unusually low paleosecular variation, VGP dispersion was ~75% of that for the past 5 m.y.  So Figure\n7.4 can be used as a rough guide in judging the sampling of geomagnetic secular variation afforded by\npaleomagnetic investigations "
+      },
+      {
+        "chunk_id": "bf8dc24e5c58f7456431feaa57ecaf89117f56378baa87d3f9ac97145a885552",
+        "source": "geomag_chap07.pdf",
+        "page": 7,
+        "start_index": 0,
+        "excerpt": "Paleomagnetism:  Chapter 7 128\ncomplete sampling of geomagnetic secular variation.  Accordingly, the VGP dispersion will be much less than\nwould be predicted from Figure 7.4.  The implication is that such a paleomagnetic data set has not pr"
+      },
+      {
+        "chunk_id": "937926aafaded992e39a59d58db7f9c16a157553b8493875acdb392979a6dc3a",
+        "source": "geomag_chap07.pdf",
+        "page": 6,
+        "start_index": 0,
+        "excerpt": "Paleomagnetism:  Chapter 7 127\n2. The amount of dispersion of VGPs depends on the site latitude, increasing by almost a factor of two\nfrom equator to pole.  At least for rocks with ages of 0 to 5 Ma, this analysis provides a powerful and\nfa"
+      },
+      {
+        "chunk_id": "12ac8b3480c572529d32df680b442437f9d3ba3ff4ab6f059f3d86f780899aab",
+        "source": "geomag_chap07.pdf",
+        "page": 7,
+        "start_index": 1491,
+        "excerpt": "predicted by Figure 7.4 for the average site latitude of 43 \u00b0 N.  So the total dispersion of site-mean VGPs is\nslightly less than typical for the global geomagnetic field during the past 5 m.y.\nThis collection of accurate data from a partic"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.5,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q44",
+    "question": "How does the dispersion of virtual geomagnetic poles (VGPs) vary with site latitude for rocks aged 0 to 5 million years, and what implication does this have for assessing the adequacy of paleomagnetic sampling of geomagnetic secular variation?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "0c0d7576dac848a1208ef507e6f8d49783db9efcb0749e669d7e0891de6b63b6",
+        "source": "geomag_chap07.pdf",
+        "page": 6,
+        "start_index": 1620,
+        "excerpt": "vals of unusually low paleosecular variation, VGP dispersion was ~75% of that for the past 5 m.y.  So Figure\n7.4 can be used as a rough guide in judging the sampling of geomagnetic secular variation afforded by\npaleomagnetic investigations "
+      },
+      {
+        "chunk_id": "937926aafaded992e39a59d58db7f9c16a157553b8493875acdb392979a6dc3a",
+        "source": "geomag_chap07.pdf",
+        "page": 6,
+        "start_index": 0,
+        "excerpt": "Paleomagnetism:  Chapter 7 127\n2. The amount of dispersion of VGPs depends on the site latitude, increasing by almost a factor of two\nfrom equator to pole.  At least for rocks with ages of 0 to 5 Ma, this analysis provides a powerful and\nfa"
+      },
+      {
+        "chunk_id": "12ac8b3480c572529d32df680b442437f9d3ba3ff4ab6f059f3d86f780899aab",
+        "source": "geomag_chap07.pdf",
+        "page": 7,
+        "start_index": 1491,
+        "excerpt": "predicted by Figure 7.4 for the average site latitude of 43 \u00b0 N.  So the total dispersion of site-mean VGPs is\nslightly less than typical for the global geomagnetic field during the past 5 m.y.\nThis collection of accurate data from a partic"
+      },
+      {
+        "chunk_id": "53c02c11ca10859363cbb6b2a611583c94e5427cf50349b284cc522266c8a0fd",
+        "source": "geomag_chap07.pdf",
+        "page": 5,
+        "start_index": 810,
+        "excerpt": "tions from multiple samples within a site are desired.  Small within-site dispersion and \u03b1 95  imply that the site-\nmean direction and site-mean VGP are precisely known.  However, the situation for dispersion of site-mean\nVGPs used for dete"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q45",
+    "question": "What are the two main sources of error considered in the calculation of the global root-mean-square error (RMSE) for each component of the World Magnetic Model (WMM), and how are they combined?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "b3b9d6478f20f8b30ebe2b4e0dd49574e464280808d1c46b36f10993cf870b3c",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 12832,
+        "excerpt": "The WMM2025 software and online calculator include an error model that providesing uncertainty estimates for every geomagnetic element (X, Y, Z, H, F, I and D) and every location at Earth's surface. This model is built on the results of the"
+      },
+      {
+        "chunk_id": "7a0def4d73084644ae754659229db0b2aab795a114b496fffa52597e53330af5",
+        "source": "state_report.pdf",
+        "page": 3,
+        "start_index": 783,
+        "excerpt": "RMSE estimation methodology can be found in the WMM2020 technical report (Chulliat et al., 2020; \nWMM2020-TR hereafter). Areas where the horizontal component is smaller than 2000 nT (Blackout \nZones) were excluded from the declination and g"
+      },
+      {
+        "chunk_id": "3d7b954f92c1ade5de1727d5736d42d58d72d87437afc38df8d97485b9413afc",
+        "source": "WMM2020_Report.pdf",
+        "page": 74,
+        "start_index": 790,
+        "excerpt": "4 Crustal field \nomission error 122 83 143 120 126 0.20 0.30 0.51 0.51 0.51 \n5 Disturbance field \nomission error 37 23 27 37 29 0.04 0.22 0.44 0.44 0.44 \n6 Combined error at \n2020.0 127 86 146 126 129 0.20 0.37 0.67 0.67 0.67 \n7 Combined er"
+      },
+      {
+        "chunk_id": "47bd2a924b2bef15e1f58c76e8630c219402f1c036b3f21cf814fbfad910e2e9",
+        "source": "WMM2020_Report.pdf",
+        "page": 59,
+        "start_index": 0,
+        "excerpt": "52 \n \n(root mean square) of the differences between measurements and model predictions. This total \nerror was assigned to each measurement in the weighting matrix. \n \nThe errors on the Gauss coefficients were then propagated to errors in ma"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 0,
+      "recall_at_4": 0.0,
+      "precision_at_4": 0.0,
+      "support_coverage": 0.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q46",
+    "question": "According to the State of the Geomagnetic Field report for December 2023, how do the drift speeds of the northern and southern magnetic dip poles compare between 2020 and 2024, and how did the actual drift speed of the northern pole relate to the WMM2020 forecast during this period?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "5d1f734a9092e69681d2a51b39e4454273904d579cfe9248d1e71b77da6d4888",
+        "source": "state_report.pdf",
+        "page": 9,
+        "start_index": 756,
+        "excerpt": "found that the distances between WMM2020 and actual pole locations remained small compared to \nthe distances covered every year by each pole (Table 3). This shows that the WMM2020 has remained \nvery accurate in both polar regions since its "
+      },
+      {
+        "chunk_id": "cad7e185b3d2fd35952fb0dd65021580365eda48b778a456cc1a91ed763e700d",
+        "source": "state_report.pdf",
+        "page": 11,
+        "start_index": 0,
+        "excerpt": "12\nDecember 2023      State of the Geomagnetic Field\nEpoch WMM2020 vs. actual north \nmagnetic pole locations (km)\nWMM2020 vs. actual south \nmagnetic pole locations (km)\n2020.0 0.4 1.0\n2021.0 3.6 1.3\n2022.0 6.4 1.7\n2023.0 8.9 2.1\n2024.0 8.6 "
+      },
+      {
+        "chunk_id": "d519aac25a9dfecb67c2ccb886bdfd91e16ab9f84c2d8c8ef3f888e0220d33ac",
+        "source": "state_report.pdf",
+        "page": 9,
+        "start_index": 0,
+        "excerpt": "10\nDecember 2023      State of the Geomagnetic Field\nMAGNETIC DIP POLES AND BLACKOUT ZONES\nMagnetic dip poles, defined as the points where the geomagnetic field is exactly vertical (i.e., \nperpendicular to the ellipsoid), drift in time as t"
+      },
+      {
+        "chunk_id": "567944bd3d54604c505d1322f5217340352d84825a289e429ed21e181be638de",
+        "source": "state_report.pdf",
+        "page": 2,
+        "start_index": 723,
+        "excerpt": "observatories and Swarm-based geomagnetic virtual observatories up to 2023. This suggests that \nnonlinear changes in the Earth\u2019s magnetic field have remained small over the past three years. Since \n2020, the north magnetic dip pole has move"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q47",
+    "question": "What data selection criteria were applied to Swarm satellite measurements in the development of the October 2023 reference geomagnetic core field model, and what was the purpose of these criteria?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "ea41b5ab58f04d4cf416e74dca1909c533ac4309d099110da44491197b638825",
+        "source": "state_report.pdf",
+        "page": 19,
+        "start_index": 0,
+        "excerpt": "20\nDecember 2023      State of the Geomagnetic Field\nAPPENDIX\nSwarm Reference Model\nIn October 2023, we developed a reference geomagnetic core field model from recent Swarm satellite \ndata to serve as a reference for evaluating the performa"
+      },
+      {
+        "chunk_id": "9e1936dff1f8b94e9ba806a7b702b42a0f127750b38017925452336343aa79f0",
+        "source": "WMM2020_Report.pdf",
+        "page": 49,
+        "start_index": 0,
+        "excerpt": "42 \n \nmaneuvers, star camera blinding, or other instrument errors. This is accomplished by comparing \nmeasurements from every Swarm orbit against an a priori core field model. Orbital tracks which \nshow large deviations from the model predi"
+      },
+      {
+        "chunk_id": "300da6c16197460a40df120f6b156587eeebc427f1b8c23bcc01ace9161746fb",
+        "source": "WMM2020_Report.pdf",
+        "page": 52,
+        "start_index": 0,
+        "excerpt": "45 \n \nduring local night times to avoid the influence of solar-driven fields in the ionosphere, while high \nGMDL data were used at all local times to avoid seasonal gaps in the data. The data selection \nprocedure is summarized in Table 9. \n"
+      },
+      {
+        "chunk_id": "150a68f6c9e392f229909de243f5ebc94af5ffcd31608e9d916484b28efa61d8",
+        "source": "WMM2020_Report.pdf",
+        "page": 51,
+        "start_index": 1575,
+        "excerpt": "coordinate system, and subject to selection for geomagnetically quiet, local night times, as \nsummarised in Table 9. Observatory records that contained any unquantified jumps were split \nabout these times and treated as independent data ser"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q48",
+    "question": "How do directional drillers use the Earth's magnetic field for underground orientation, and what is a major source of error in this process that the High Definition Geomagnetic Model (HDGM) is designed to address?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "1c48a4994aa9146272814675fc54536aeef7d2c39df01eab55e3763f3f634ea1",
+        "source": "geomagnetism_ncei.pdf",
+        "page": 1,
+        "start_index": 1585,
+        "excerpt": "RESOURCE EXPLORATION & \nDIRECTIONAL DRILLING\nDirectional drillers use the Earth\u2019s magnetic field \nas a natural reference frame to orient the drill \nbit kilometers underground. The azimuth of the \nbottom-hole assembly is inferred by comparin"
+      },
+      {
+        "chunk_id": "1297c9953c0c85409e387d8438cc5f9838a14023a78eeb0be221adc517e8d245",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 345,
+        "start_index": 3261,
+        "excerpt": "involves the directional drilling of well paths many kilometers from\na single wellhead in both the horizontal and vertical directions. Target\nreservoirs may only be a few tens to hundreds of meters across and\naccurate surveying by gyroscopi"
+      },
+      {
+        "chunk_id": "b3b9d6478f20f8b30ebe2b4e0dd49574e464280808d1c46b36f10993cf870b3c",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 12832,
+        "excerpt": "The WMM2025 software and online calculator include an error model that providesing uncertainty estimates for every geomagnetic element (X, Y, Z, H, F, I and D) and every location at Earth's surface. This model is built on the results of the"
+      },
+      {
+        "chunk_id": "9391557804d86c4be8d81b82817215a4c76ba574d4508e4e7da5180a6a627e43",
+        "source": "WMM2020_Report.pdf",
+        "page": 8,
+        "start_index": 0,
+        "excerpt": "1 \n \n1. THE MODEL  \n \n1.1 INTRODUCTION  \n \nThe Earth is like a giant magnet. At every location on or above the Earth, its magnetic field has a \nmore \nor less well-known direction, which can be used to orient ships, aircraft, satellites, ant"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q49",
+    "question": "What are the three main sources contributing to the Earth's magnetic field as measured by a sensor on or above the surface, and how do these sources interact?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "35f5007e06a63d106dda7d43c86c16b0bbaedb7bbdb294c67afb77bdb05b213d",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 5346,
+        "excerpt": "Earth's magnetic field, as measured by a magnetic sensor on or above Earth's surface, is actually the sum of magnetic fields generated by a variety of sources. These fields are superimposed on each other and through inductive processes inte"
+      },
+      {
+        "chunk_id": "a2dfc3b2e7ab63cb39d1e0c5bc4fc58c72c06ea322f4b081fa67c97a8de6aebb",
+        "source": "WMM2020_Report.pdf",
+        "page": 32,
+        "start_index": 0,
+        "excerpt": "25\n \n2. CONSTRUCTION OF T H E MODEL\n2.1 BACKGROUND ON THE GEOMAGNETIC FIELD  \nT\nhe Earth\u2019s magnetic field (B) is a vector quantity varying in space (r) and time (t). The field, as \nmeasured by a magnetic sensor on or above the Earth\u2019s surfa"
+      },
+      {
+        "chunk_id": "112ec69a63515198bcf416e21a30de67e1cad6e235f6fc3a5bc11bd0af164a9f",
+        "source": "GeomagnetismTutorial_Reeve.pdf",
+        "page": 7,
+        "start_index": 2380,
+        "excerpt": "field or dipole field generated within Earth itself. This ranges from around 20,000 to 65,000 nT\ndepending on the location. Other components, which can make up as much as 10% of the total\nmeasured field at the surface, are described later. "
+      },
+      {
+        "chunk_id": "73f60c55dc7758a98417a9de4c1612e8d1320cba69672c30b3ac6c7477c34ec1",
+        "source": "Encyclopedia_of_Geomagnetism.pdf",
+        "page": 475,
+        "start_index": 5593,
+        "excerpt": "show that the Earth\u2019s main magnetic field is dominantly of internal ori-\ngin, while the daily variation and disturbance fields have external\nfields that are greater than the internal fields and therefore originate\nabove the Earth.\nThe resul"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 0.6666666666666666,
+      "precision_at_4": 0.5,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  },
+  {
+    "id": "Q50",
+    "question": "What is the main reason that the WMMHR coefficient file format requires more digits of precision and longer lines compared to the standard WMM coefficient file, and how is this reflected in the structure of the WMMHR.COF file?",
+    "preset": "stella_s2p_cosine",
+    "retrieved": [
+      {
+        "chunk_id": "93a9cdb4647f7dd6631c14ec45a559201ecf76b1ea494ddd05002f57149604cc",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 16339,
+        "excerpt": "The current WMM.COF file uses coefficients with only one decimal place. However, the WMMHR needs more precision to achieve sufficient accuracy due to the increase in degree from 12 to 133. To accommodate this increased precision, the WMMHR "
+      },
+      {
+        "chunk_id": "33ca2a41d8b0a9079adf647f0926b4a01f77539dd0d7b4945160fe6d05b740ba",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 17139,
+        "excerpt": "Line 1: \"Header\"\n    2025.0           WMMHR-2025       11/13/2024\n    ^\t                ^\t           ^\n    Epoch\t          Model-name\t      Date of release\n\nExample code to read the header data \nfscanf(fp, \"%lf %s %s\", &epoch, &model_name, "
+      },
+      {
+        "chunk_id": "8ced3d37aa893b8a9e27a74c4eabec51e90d7eac616193829390641e97ac6dc2",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 17912,
+        "excerpt": "While the WMM uses 336 non-zero coefficients, the WMMHR needs 18,210 non-zero coefficients to operate. The data increases the file size;  WMM files are 5 KB, while WMMHR files are 534 KB.\n\nThe existing official WMM software implementations "
+      },
+      {
+        "chunk_id": "22ca1034bfa3bdc04b19797902a1f71a367c7c7970fd1fa1a386a22d52c386ba",
+        "source": "wmm_25.txt",
+        "page": null,
+        "start_index": 14382,
+        "excerpt": "The World Magnetic Model High Resolution (WMMHR) is an advanced geomagnetic field model that provides a more detailed, accurate depiction of the geomagnetic field than the World Magnetic Model (WMM). WMMHR2025 includes core field and secula"
+      }
+    ],
+    "metrics": {
+      "hit_at_4": 1,
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.25,
+      "support_coverage": 1.0,
+      "status": "source_verified"
+    }
+  }
+]

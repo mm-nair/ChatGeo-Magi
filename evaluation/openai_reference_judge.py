@@ -313,13 +313,14 @@ def main():
     parser.add_argument(
         "--inputs",
         nargs="+",
-        required=True,
         help="Specifications of the form label=path/to/judge_inputs.json[:condition_filter]",
     )
+    parser.add_argument("--output", type=Path)
     parser.add_argument(
-        "--output",
+        "--from-scores",
         type=Path,
-        required=True,
+        default=None,
+        help="Saved all_scores.json; recompute the results files offline without calling the judge.",
     )
     parser.add_argument("--results-dir", type=Path, default=None)
     parser.add_argument("--benchmark", type=Path, default=None)
@@ -327,6 +328,15 @@ def main():
     args = parser.parse_args()
     if args.results_dir and not (args.benchmark and args.traces):
         parser.error("--results-dir requires --benchmark and --traces")
+    if args.from_scores:
+        if not args.results_dir:
+            parser.error("--from-scores requires --results-dir, --benchmark and --traces")
+        all_results = json.loads(args.from_scores.read_text())
+        metadata = json.loads((args.from_scores.parent / "metadata.json").read_text())
+        write_rag_results(args.results_dir, all_results, metadata, args.benchmark, args.traces)
+        return
+    if not (args.inputs and args.output):
+        parser.error("--inputs and --output are required unless --from-scores is given")
     args.output.mkdir(parents=True, exist_ok=True)
 
     try:

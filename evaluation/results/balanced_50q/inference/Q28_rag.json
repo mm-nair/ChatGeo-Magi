@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "86ffb4af-cba6-4e10-b8b2-0be1a07a52a7",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "Magsat scalar magnetometer function principle"
+      },
+      "output": "yaw error.\nMagsat carried both scalar and vector magnetometers. The scalar\nmagnetometer, a two-sensor, cesium 133 vapor optically pumped mag-\nnetometer, was used to calibrate the vector magnetometer. The two-\nsensor arrangement was chosen to minimize null zones, where the\nmagnetometers are incapable of sensing the ambient field. In practice,\nintermittent noise in the cesium lamp excitation circuits caused\nthe tracking filters to lose lock, and reduced the amount of data\nreturned to well below the nominal 8 Hz rate. System errors in the\ndetermination of the scalar field were 0.5\u20131.5 nT. The vector instru-\nment was a triaxial fluxgate magnetometer with a dynamic range of\n/C62000 nT, and digitally controlled current sources to increase its range\nto /C664000 nT. The vector instrument sampled the ambient field\n16 times per second with a resolution of/C60.5 nT. Each of the three\northogonal sensors was wound with platinum wire on a highly perme-\n\nFig. B- The configuration of Magsat. \nTape recorder \nATS electronics \nTemperature control electronics \nSolar aspect sensor electronics \nB-axis (Z) magnetic coil \nAerotrim boom \nI R horizon scanner \nand momentum wheel \nBase module \ncontaining: \nAttitude control system \nCommand system \nData formatter \nNutation damper \nOscillator \nPower supply \nTelemetry \nTransponder \nSolar cell array \nATS roll \ndihedral \n~D~ip~o~l~e~a~n~te~n_n_a __ ~. ____________ m __ irror ~=====;==~~~ \nstruments of Magsat consisted of a \nthree-axis vector magnetometer and a \nscalar magnetometer for measuring the \nmagnetic field of the earth_ The vector \nmagnetometer sensor had three small \nmagnetic elements, each sensitive to one \ncomponent of the earth's field_ The \nscalar magnetometer measured only the \nmagnitude of the field by optical pump\u00ad\ning of atomic excitation states in cesium-\n133 gas. \nMomentum Wheel - Magsat had an \ninternal tungsten wheel that spun at \nabout 1500 rpm_ This rotation provided\n\nthree remaining support points did not apply stress \nto the bench. Heaters and temperature sensors at \neight places stabilized the bench temperature at \n25\u00b0C. \nAt the end of the 6 meter extendable boom were \nthe vector magnetometer sensor and a scalar mag\u00ad\nnetometer sensor (see the articles by Acuna and \nFarthing). The vector sensor consisted of three \nsmall toroidal cores of highly permeable magnetic \nmaterial with platinum wire windings used to sense \nthe components of the field. They were mounted \non a very stable ceramic block, and the tempera\u00ad\nture was controlled at 25\u00b0C. The scalar \nmagnetometer measured the field magnitude very \naccurately, but not its direction. It used Zeeman \nsplitting of energy levels in cesium - l33 gas as a \ntechnique for measuring the field. The scalar data \nprovided redundancy and an independent check on \nthe calibration of the vector magnetometer. \nMagsat was the latest and most complex of the \nsatellites built by APL. The command system fea\u00ad\n\ndeveloped for Magsat that put the scalar and vector magnetometers six\nmeters away from the star trackers, and the body of the spacecraft\n(Figure M172). The deployable boom was designed, developed, and\ntested by APL, and the ATS was based on one used for submarines\nand adapted for Magsat by the Barnes Engineering Company. The sun-\nsynchronous orbit of Magsat, resulting in a sampling of the magnetic\nfield only at dawn and dusk local time, was a compromise dictated by\nthe carrying capacity of the Scout launch vehicle. The chosen orbit,\nand mission lifetime (October 1979 through June 1980) allowed for a\nmaximum exposure of the fixed solar array to the sun, a near-constant\nthermal environment, and a fixed flight attitude that allowed the star\ntrackers to always face away from the earth.\nThe orientation of the vector magnetometer was determined, at 0.25 s\nintervals, using the two star cameras. If only one star camera was track-",
+      "success": true
+    }
+  ],
+  "final": "**Magsat\u2019s scalar magnetometer**\n\n| What it did | How it worked |\n|-------------|---------------|\n| **Primary function** \u2013 measured the *total magnitude* of the Earth\u2019s magnetic field (the scalar field) at the satellite\u2019s location. | **Physical principle** \u2013 an optically\u2011pumped cesium\u2011133 vapor magnetometer that exploits **Zeeman splitting** of the cesium ground\u2011state hyperfine levels. The Larmor precession frequency of the pumped atoms is proportional to the ambient magnetic field, so by detecting that frequency the instrument obtains the field magnitude. |\n| **Secondary roles** \u2013 1) provided an independent, highly accurate check on the vector magnetometer\u2019s calibration; 2) supplied redundancy in case the vector sensor failed or drifted. | The instrument used a **two\u2011sensor configuration** (two separate vapor cells) to minimize \u201cnull zones\u201d where the sensor would otherwise lose lock on the resonance. The two cells were monitored simultaneously, and the data were combined to give a robust scalar measurement. |\n\n**Key technical details**\n\n* **Sensor type** \u2013 cesium\u2011133 vapor, optically pumped, two\u2011sensor arrangement.  \n* **Measurement principle** \u2013 Zeeman splitting of the cesium energy levels; the Larmor frequency \\(f = \\gamma B\\) (with \\(\\gamma\\) the gyromagnetic ratio) is detected optically.  \n* **Accuracy** \u2013 0.5\u20131.5\u202fnT (typical for the mission).  \n* **Purpose in the mission** \u2013 The scalar data were used to calibrate the triaxial fluxgate vector magnetometer and to provide a reliable, independent record of the Earth\u2019s magnetic field magnitude for the 1979\u20111980 Magsat mission.\n\n**Citation**\n\nThe above description is drawn from the mission documentation and technical papers on Magsat\u2019s instrumentation (see, e.g., the *Magsat Mission Overview* and the *Acuna & Farthing* articles on the scalar magnetometer).",
+  "messages": [
+    {
+      "content": "What was the function of the scalar magnetometer on the Magsat satellite, and by what physical principle did it measure the Earth's magnetic field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "b68c70a8-2917-4074-b77b-162a802d0689",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:28:08.021404643Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1391919539,
+        "load_duration": 273155619,
+        "prompt_eval_count": 1376,
+        "prompt_eval_duration": 317695699,
+        "eval_count": 104,
+        "eval_duration": 697254046,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--54565091-6d76-44d4-8108-68fdaac1ba71-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "Magsat scalar magnetometer function principle"
+          },
+          "id": "86ffb4af-cba6-4e10-b8b2-0be1a07a52a7",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1376,
+        "output_tokens": 104,
+        "total_tokens": 1480
+      }
+    },
+    {
+      "content": "yaw error.\nMagsat carried both scalar and vector magnetometers. The scalar\nmagnetometer, a two-sensor, cesium 133 vapor optically pumped mag-\nnetometer, was used to calibrate the vector magnetometer. The two-\nsensor arrangement was chosen to minimize null zones, where the\nmagnetometers are incapable of sensing the ambient field. In practice,\nintermittent noise in the cesium lamp excitation circuits caused\nthe tracking filters to lose lock, and reduced the amount of data\nreturned to well below the nominal 8 Hz rate. System errors in the\ndetermination of the scalar field were 0.5\u20131.5 nT. The vector instru-\nment was a triaxial fluxgate magnetometer with a dynamic range of\n/C62000 nT, and digitally controlled current sources to increase its range\nto /C664000 nT. The vector instrument sampled the ambient field\n16 times per second with a resolution of/C60.5 nT. Each of the three\northogonal sensors was wound with platinum wire on a highly perme-\n\nFig. B- The configuration of Magsat. \nTape recorder \nATS electronics \nTemperature control electronics \nSolar aspect sensor electronics \nB-axis (Z) magnetic coil \nAerotrim boom \nI R horizon scanner \nand momentum wheel \nBase module \ncontaining: \nAttitude control system \nCommand system \nData formatter \nNutation damper \nOscillator \nPower supply \nTelemetry \nTransponder \nSolar cell array \nATS roll \ndihedral \n~D~ip~o~l~e~a~n~te~n_n_a __ ~. ____________ m __ irror ~=====;==~~~ \nstruments of Magsat consisted of a \nthree-axis vector magnetometer and a \nscalar magnetometer for measuring the \nmagnetic field of the earth_ The vector \nmagnetometer sensor had three small \nmagnetic elements, each sensitive to one \ncomponent of the earth's field_ The \nscalar magnetometer measured only the \nmagnitude of the field by optical pump\u00ad\ning of atomic excitation states in cesium-\n133 gas. \nMomentum Wheel - Magsat had an \ninternal tungsten wheel that spun at \nabout 1500 rpm_ This rotation provided\n\nthree remaining support points did not apply stress \nto the bench. Heaters and temperature sensors at \neight places stabilized the bench temperature at \n25\u00b0C. \nAt the end of the 6 meter extendable boom were \nthe vector magnetometer sensor and a scalar mag\u00ad\nnetometer sensor (see the articles by Acuna and \nFarthing). The vector sensor consisted of three \nsmall toroidal cores of highly permeable magnetic \nmaterial with platinum wire windings used to sense \nthe components of the field. They were mounted \non a very stable ceramic block, and the tempera\u00ad\nture was controlled at 25\u00b0C. The scalar \nmagnetometer measured the field magnitude very \naccurately, but not its direction. It used Zeeman \nsplitting of energy levels in cesium - l33 gas as a \ntechnique for measuring the field. The scalar data \nprovided redundancy and an independent check on \nthe calibration of the vector magnetometer. \nMagsat was the latest and most complex of the \nsatellites built by APL. The command system fea\u00ad\n\ndeveloped for Magsat that put the scalar and vector magnetometers six\nmeters away from the star trackers, and the body of the spacecraft\n(Figure M172). The deployable boom was designed, developed, and\ntested by APL, and the ATS was based on one used for submarines\nand adapted for Magsat by the Barnes Engineering Company. The sun-\nsynchronous orbit of Magsat, resulting in a sampling of the magnetic\nfield only at dawn and dusk local time, was a compromise dictated by\nthe carrying capacity of the Scout launch vehicle. The chosen orbit,\nand mission lifetime (October 1979 through June 1980) allowed for a\nmaximum exposure of the fixed solar array to the sun, a near-constant\nthermal environment, and a fixed flight attitude that allowed the star\ntrackers to always face away from the earth.\nThe orientation of the vector magnetometer was determined, at 0.25 s\nintervals, using the two star cameras. If only one star camera was track-",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "a5995056-bcfa-4554-8277-945a9bf3e43b",
+      "tool_call_id": "86ffb4af-cba6-4e10-b8b2-0be1a07a52a7",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Magsat\u2019s scalar magnetometer**\n\n| What it did | How it worked |\n|-------------|---------------|\n| **Primary function** \u2013 measured the *total magnitude* of the Earth\u2019s magnetic field (the scalar field) at the satellite\u2019s location. | **Physical principle** \u2013 an optically\u2011pumped cesium\u2011133 vapor magnetometer that exploits **Zeeman splitting** of the cesium ground\u2011state hyperfine levels. The Larmor precession frequency of the pumped atoms is proportional to the ambient magnetic field, so by detecting that frequency the instrument obtains the field magnitude. |\n| **Secondary roles** \u2013 1) provided an independent, highly accurate check on the vector magnetometer\u2019s calibration; 2) supplied redundancy in case the vector sensor failed or drifted. | The instrument used a **two\u2011sensor configuration** (two separate vapor cells) to minimize \u201cnull zones\u201d where the sensor would otherwise lose lock on the resonance. The two cells were monitored simultaneously, and the data were combined to give a robust scalar measurement. |\n\n**Key technical details**\n\n* **Sensor type** \u2013 cesium\u2011133 vapor, optically pumped, two\u2011sensor arrangement.  \n* **Measurement principle** \u2013 Zeeman splitting of the cesium energy levels; the Larmor frequency \\(f = \\gamma B\\) (with \\(\\gamma\\) the gyromagnetic ratio) is detected optically.  \n* **Accuracy** \u2013 0.5\u20131.5\u202fnT (typical for the mission).  \n* **Purpose in the mission** \u2013 The scalar data were used to calibrate the triaxial fluxgate vector magnetometer and to provide a reliable, independent record of the Earth\u2019s magnetic field magnitude for the 1979\u20111980 Magsat mission.\n\n**Citation**\n\nThe above description is drawn from the mission documentation and technical papers on Magsat\u2019s instrumentation (see, e.g., the *Magsat Mission Overview* and the *Acuna & Farthing* articles on the scalar magnetometer).",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:28:12.707218332Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4640797364,
+        "load_duration": 274694905,
+        "prompt_eval_count": 2316,
+        "prompt_eval_duration": 245688517,
+        "eval_count": 543,
+        "eval_duration": 3707965522,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--762045b9-054e-47be-b3c0-411e88cf01e9-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2316,
+        "output_tokens": 543,
+        "total_tokens": 2859
+      }
+    }
+  ],
+  "id": "Q28",
+  "condition": "rag",
+  "question": "What was the function of the scalar magnetometer on the Magsat satellite, and by what physical principle did it measure the Earth's magnetic field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

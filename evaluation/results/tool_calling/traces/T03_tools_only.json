@@ -1,0 +1,110 @@
+{
+  "calls": [
+    {
+      "id": "71563c10-20c3-423c-99f3-7dc5af771098",
+      "name": "noaa_mag_api",
+      "args": {
+        "data_name": "totalintensity",
+        "location": "51.5,-0.12",
+        "start_time": "2026-01-01",
+        "end_time": "2026-01-01"
+      },
+      "output": "{\"component\": \"totalintensity\", \"units\": \"nanoTesla (nT)\", \"reported_units\": \"nanoTesla (nT)\", \"values\": [{\"date\": 2026, \"value\": 49100.5, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 51.5, \"longitude\": -0.12, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "success": true
+    }
+  ],
+  "final": "**Total magnetic field intensity at 51.5\u202f\u00b0\u202fN,\u202f0.12\u202f\u00b0\u202fW on 2026\u201101\u201101**\n\n| Quantity | Value | Units | Model | Uncertainty |\n|----------|-------|-------|-------|-------------|\n| Total intensity | **49\u202f100.5\u202fnT** | nanoTesla (nT) | WMM\u20112025 | \u00b1\u202f138\u202fnT |\n\n*The value is a model estimate from the World Magnetic Model (WMM\u20112025) for the specified epoch. The quoted uncertainty (\u00b1\u202f138\u202fnT) reflects the model\u2019s internal error estimate for total intensity at that location and time.*  \n\n**Reference**: NOAA National Centers for Environmental Information \u2013 IGRF/WMM calculator (https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm).",
+  "messages": [
+    {
+      "content": "Give total intensity at 51.5,-0.12 on 2026-01-01.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "18d41591-1a28-4b9f-95e7-3e5c4fd74db0",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:20.536287062Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1502799688,
+        "load_duration": 280959674,
+        "prompt_eval_count": 1265,
+        "prompt_eval_duration": 48766084,
+        "eval_count": 156,
+        "eval_duration": 1056057752,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--608b0a44-a615-483b-807b-e38c445e7b13-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "noaa_mag_api",
+          "args": {
+            "data_name": "totalintensity",
+            "location": "51.5,-0.12",
+            "start_time": "2026-01-01",
+            "end_time": "2026-01-01"
+          },
+          "id": "71563c10-20c3-423c-99f3-7dc5af771098",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1265,
+        "output_tokens": 156,
+        "total_tokens": 1421
+      }
+    },
+    {
+      "content": "{\"component\": \"totalintensity\", \"units\": \"nanoTesla (nT)\", \"reported_units\": \"nanoTesla (nT)\", \"values\": [{\"date\": 2026, \"value\": 49100.5, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 51.5, \"longitude\": -0.12, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "noaa_mag_api",
+      "id": "fd206e1b-d8d0-4617-83f8-1053d14095b7",
+      "tool_call_id": "71563c10-20c3-423c-99f3-7dc5af771098",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Total magnetic field intensity at 51.5\u202f\u00b0\u202fN,\u202f0.12\u202f\u00b0\u202fW on 2026\u201101\u201101**\n\n| Quantity | Value | Units | Model | Uncertainty |\n|----------|-------|-------|-------|-------------|\n| Total intensity | **49\u202f100.5\u202fnT** | nanoTesla (nT) | WMM\u20112025 | \u00b1\u202f138\u202fnT |\n\n*The value is a model estimate from the World Magnetic Model (WMM\u20112025) for the specified epoch. The quoted uncertainty (\u00b1\u202f138\u202fnT) reflects the model\u2019s internal error estimate for total intensity at that location and time.*  \n\n**Reference**: NOAA National Centers for Environmental Information \u2013 IGRF/WMM calculator (https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm).",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:22.864819626Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2275155274,
+        "load_duration": 281944140,
+        "prompt_eval_count": 1803,
+        "prompt_eval_duration": 165839693,
+        "eval_count": 241,
+        "eval_duration": 1627941412,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--61e93335-a53d-43b8-87b8-ce3af74fc508-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1803,
+        "output_tokens": 241,
+        "total_tokens": 2044
+      }
+    }
+  ],
+  "id": "T03",
+  "condition": "tools_only",
+  "question": "Give total intensity at 51.5,-0.12 on 2026-01-01."
+}

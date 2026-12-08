@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "f01f36aa-057a-4a27-ba22-9e4815e2f0a1",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "October 2023 reference geomagnetic core field model Swarm data selection criteria"
+      },
+      "output": "20\nDecember 2023      State of the Geomagnetic Field\nAPPENDIX\nSwarm Reference Model\nIn October 2023, we developed a reference geomagnetic core field model from recent Swarm satellite \ndata to serve as a reference for evaluating the performance of WMM2020. We used Swarm A and B \nsatellite data from the mission start (November 2013) until the end of September 2023. The Swarm \ndata were preprocessed to select data during geomagnetically quiet periods using the selection criteria \ndetailed in the WMM2020 Technical Report. We additionally selected data at low- and mid-latitudes \nbetween midnight and 5 a.m. local time in order to exclude regions of strong ionospheric current flow \nthat would have introduced undesired signals into core field measurements. At high latitudes, we \nselected data when the satellite was in darkness using the solar zenith angle. The MF7 (Maus et al., \n2008) lithospheric field model was removed from the Swarm data to exclude the static crustal field for\n\n42 \n \nmaneuvers, star camera blinding, or other instrument errors. This is accomplished by comparing \nmeasurements from every Swarm orbit against an a priori core field model. Orbital tracks which \nshow large deviations from the model prediction are discarded. The data selection criteria \nemployed for the NCEI parent model are shown in Table 8. \n \nAfter the data selection is performed according to Table 8, we additionally downsample the \nSwarm data to one sample every 30 seconds. Swarm nominally samples the geomagnetic field at \n1 Hz, which is a far higher resolution than is needed for the WMM. \n \nTable 8: Data selection criteria for Swarm satellite data used when producing the NCEI parent model. \nParameter Description Minimum Value Maximum Value \nLT < |55\u00b0| \nlatitude \nQD Local time of \nascending/descending node \nequatorward of 55\u00b0 quasi-\ndipole latitude \n00:00 05:00 \nKp, Kp-3h 3-hour planetary K index at \ndatum and in preceding 3-\nhour interval \n0 2\n\n2008) lithospheric field model was removed from the Swarm data to exclude the static crustal field for \nspherical harmonic degrees 16 to 133 from the data. Then, an internal core fi\neld model to spherical \nharmonic degree 15 was fitted to the nearly 10-year Swarm dataset, using order 6 splines with six-\nmonth knot spacing to represent the time variation of the Gauss coefficients. We simultaneously co-\nestimated an external spherical harmonic degree 2 field to account for the strong magnetospheric \nsources, primarily the ring current and tail currents. The external field was parameterized using the \nCHAOS methodology (Olsen et al., 2014). Finally, we co-estimated a set of time varying alignment \nparameters to rotate vector fluxgate magnetic measurements from the instrument frame onboard the \nsatellite into a geographic frame co-rotating with Earth. An iterative reweighted least squares method\n\ncoordinate system, and subject to selection for geomagnetically quiet, local night times, as \nsummarised in Table 9. Observatory records that contained any unquantified jumps were split \nabout these times and treated as independent data series. Such records are indicated with \nasterisks in Table 7. \n \nSwarm data from the Alpha, Bravo and Charlie satellites were collected for the period from \nmission start on 25th November 2013 to 15th October 2019. The latest available data baselines \nwere used, up to version 0507. Vector observations were used at all latitudes, with scalar \nobservations only used when vector data were not available. All data were subjected to a rigorous \nselection procedure for geomagnetically quiet periods. Low- and mid-GMDL data were used only",
+      "success": true
+    }
+  ],
+  "final": "**Data\u2011selection criteria used for the October\u202f2023 reference core\u2011field model (Swarm\u202fA\u202f&\u202fB)**  \n\n| Criterion | What was done | Why it matters |\n|-----------|---------------|----------------|\n| **Geomagnetically quiet periods** | Only data taken when the 3\u2011hour planetary K\u2011index (Kp) was 0\u20132 were kept.  The same \u201cquiet\u2011time\u201d rules that were used in the WMM\u202f2020 Technical Report were applied. | Quiet periods minimise contamination from magnetospheric currents (ring\u2011current, tail\u2011current, etc.) that can bias the core\u2011field estimate. |\n| **Latitude & local\u2011time window** | \u2022 Low\u2011 and mid\u2011latitude data (quasi\u2011dipole latitude\u202f<\u202f55\u00b0) were retained only for local times 00:00\u201305:00\u202fLT.  <br>\u2022 At high latitudes the satellite had to be in darkness (solar zenith angle\u202f>\u202f90\u00b0). | Ionospheric current systems (especially the equatorial electrojet and auroral electrojets) are strongest during daylight and at high latitudes.  By restricting to night\u2011time and low\u2011mid latitudes we suppress ionospheric\u2011induced signals. |\n| **Removal of the MF7 lithospheric field model** | The static crustal field (spherical\u2011harmonic degrees\u202f16\u2013133) from the MF7 model was subtracted from the Swarm vector measurements. | This eliminates the static crustal contribution so that the remaining signal is dominated by the core field. |\n| **Orbit\u2011quality filtering** | Every orbit was compared to an a\u2011priori core\u2011field model; orbits that deviated significantly (e.g., due to maneuvers, star\u2011camera blinding, or other instrument errors) were discarded. | Ensures that only reliable, well\u2011calibrated measurements are used. |\n| **Temporal down\u2011sampling** | Swarm\u2019s native 1\u202fHz sampling was reduced to one sample every 30\u202fs. | The core\u2011field model does not require the high temporal resolution of the satellite; down\u2011sampling reduces data volume and computational load without loss of core\u2011field information. |\n| **Table\u202f8 limits** | \u2022 Local time of ascending/descending node: 00:00\u201305:00\u202fLT.  <br>\u2022 Quasi\u2011dipole latitude: equatorward of 55\u00b0.  <br>\u2022 Kp, Kp\u20113h: 0\u20132. | These numeric limits formalise the above qualitative rules and provide a reproducible selection protocol. |\n\n---\n\n### Purpose of the selection criteria\n\n1. **Isolate the core\u2011field signal** \u2013 By removing crustal contributions (MF7 subtraction) and restricting to quiet, night\u2011time, low\u2011mid latitude data, the remaining measurements are dominated by the Earth\u2019s core field.\n\n2. **Suppress external (magnetospheric/ionospheric) contamination** \u2013 Quiet\u2011time Kp limits and local\u2011time windows cut out periods when external currents are strong, preventing bias in the core\u2011field coefficients.\n\n3. **Improve data quality** \u2013 Orbit\u2011quality filtering removes problematic passes, ensuring that only trustworthy measurements enter the inversion.\n\n4. **Reduce data volume and computational cost** \u2013 Down\u2011sampling to 30\u202fs keeps the dataset manageable while retaining the spatial resolution needed for a 15\u2011degree spherical\u2011harmonic model.\n\n5. **Provide a reproducible, transparent methodology** \u2013 The explicit numeric limits in Table\u202f8 allow other researchers to replicate the selection and verify the model.\n\nThese criteria collectively produce a clean, high\u2011quality Swarm dataset that can be reliably inverted to generate the October\u202f2023 reference core\u2011field model.",
+  "messages": [
+    {
+      "content": "What data selection criteria were applied to Swarm satellite measurements in the development of the October 2023 reference geomagnetic core field model, and what was the purpose of these criteria?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "30c3c790-09d0-4735-a2d7-e846cbd0daa4",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:34:19.077365639Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5553251468,
+        "load_duration": 276471047,
+        "prompt_eval_count": 1383,
+        "prompt_eval_duration": 318911186,
+        "eval_count": 664,
+        "eval_duration": 4493956420,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--ee40c5b5-d09e-4eb4-a853-909ba6cc876d-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "October 2023 reference geomagnetic core field model Swarm data selection criteria"
+          },
+          "id": "f01f36aa-057a-4a27-ba22-9e4815e2f0a1",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1383,
+        "output_tokens": 664,
+        "total_tokens": 2047
+      }
+    },
+    {
+      "content": "20\nDecember 2023      State of the Geomagnetic Field\nAPPENDIX\nSwarm Reference Model\nIn October 2023, we developed a reference geomagnetic core field model from recent Swarm satellite \ndata to serve as a reference for evaluating the performance of WMM2020. We used Swarm A and B \nsatellite data from the mission start (November 2013) until the end of September 2023. The Swarm \ndata were preprocessed to select data during geomagnetically quiet periods using the selection criteria \ndetailed in the WMM2020 Technical Report. We additionally selected data at low- and mid-latitudes \nbetween midnight and 5 a.m. local time in order to exclude regions of strong ionospheric current flow \nthat would have introduced undesired signals into core field measurements. At high latitudes, we \nselected data when the satellite was in darkness using the solar zenith angle. The MF7 (Maus et al., \n2008) lithospheric field model was removed from the Swarm data to exclude the static crustal field for\n\n42 \n \nmaneuvers, star camera blinding, or other instrument errors. This is accomplished by comparing \nmeasurements from every Swarm orbit against an a priori core field model. Orbital tracks which \nshow large deviations from the model prediction are discarded. The data selection criteria \nemployed for the NCEI parent model are shown in Table 8. \n \nAfter the data selection is performed according to Table 8, we additionally downsample the \nSwarm data to one sample every 30 seconds. Swarm nominally samples the geomagnetic field at \n1 Hz, which is a far higher resolution than is needed for the WMM. \n \nTable 8: Data selection criteria for Swarm satellite data used when producing the NCEI parent model. \nParameter Description Minimum Value Maximum Value \nLT < |55\u00b0| \nlatitude \nQD Local time of \nascending/descending node \nequatorward of 55\u00b0 quasi-\ndipole latitude \n00:00 05:00 \nKp, Kp-3h 3-hour planetary K index at \ndatum and in preceding 3-\nhour interval \n0 2\n\n2008) lithospheric field model was removed from the Swarm data to exclude the static crustal field for \nspherical harmonic degrees 16 to 133 from the data. Then, an internal core fi\neld model to spherical \nharmonic degree 15 was fitted to the nearly 10-year Swarm dataset, using order 6 splines with six-\nmonth knot spacing to represent the time variation of the Gauss coefficients. We simultaneously co-\nestimated an external spherical harmonic degree 2 field to account for the strong magnetospheric \nsources, primarily the ring current and tail currents. The external field was parameterized using the \nCHAOS methodology (Olsen et al., 2014). Finally, we co-estimated a set of time varying alignment \nparameters to rotate vector fluxgate magnetic measurements from the instrument frame onboard the \nsatellite into a geographic frame co-rotating with Earth. An iterative reweighted least squares method\n\ncoordinate system, and subject to selection for geomagnetically quiet, local night times, as \nsummarised in Table 9. Observatory records that contained any unquantified jumps were split \nabout these times and treated as independent data series. Such records are indicated with \nasterisks in Table 7. \n \nSwarm data from the Alpha, Bravo and Charlie satellites were collected for the period from \nmission start on 25th November 2013 to 15th October 2019. The latest available data baselines \nwere used, up to version 0507. Vector observations were used at all latitudes, with scalar \nobservations only used when vector data were not available. All data were subjected to a rigorous \nselection procedure for geomagnetically quiet periods. Low- and mid-GMDL data were used only",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "50810343-7f9f-4890-ba20-1b0b477a7bcc",
+      "tool_call_id": "f01f36aa-057a-4a27-ba22-9e4815e2f0a1",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Data\u2011selection criteria used for the October\u202f2023 reference core\u2011field model (Swarm\u202fA\u202f&\u202fB)**  \n\n| Criterion | What was done | Why it matters |\n|-----------|---------------|----------------|\n| **Geomagnetically quiet periods** | Only data taken when the 3\u2011hour planetary K\u2011index (Kp) was 0\u20132 were kept.  The same \u201cquiet\u2011time\u201d rules that were used in the WMM\u202f2020 Technical Report were applied. | Quiet periods minimise contamination from magnetospheric currents (ring\u2011current, tail\u2011current, etc.) that can bias the core\u2011field estimate. |\n| **Latitude & local\u2011time window** | \u2022 Low\u2011 and mid\u2011latitude data (quasi\u2011dipole latitude\u202f<\u202f55\u00b0) were retained only for local times 00:00\u201305:00\u202fLT.  <br>\u2022 At high latitudes the satellite had to be in darkness (solar zenith angle\u202f>\u202f90\u00b0). | Ionospheric current systems (especially the equatorial electrojet and auroral electrojets) are strongest during daylight and at high latitudes.  By restricting to night\u2011time and low\u2011mid latitudes we suppress ionospheric\u2011induced signals. |\n| **Removal of the MF7 lithospheric field model** | The static crustal field (spherical\u2011harmonic degrees\u202f16\u2013133) from the MF7 model was subtracted from the Swarm vector measurements. | This eliminates the static crustal contribution so that the remaining signal is dominated by the core field. |\n| **Orbit\u2011quality filtering** | Every orbit was compared to an a\u2011priori core\u2011field model; orbits that deviated significantly (e.g., due to maneuvers, star\u2011camera blinding, or other instrument errors) were discarded. | Ensures that only reliable, well\u2011calibrated measurements are used. |\n| **Temporal down\u2011sampling** | Swarm\u2019s native 1\u202fHz sampling was reduced to one sample every 30\u202fs. | The core\u2011field model does not require the high temporal resolution of the satellite; down\u2011sampling reduces data volume and computational load without loss of core\u2011field information. |\n| **Table\u202f8 limits** | \u2022 Local time of ascending/descending node: 00:00\u201305:00\u202fLT.  <br>\u2022 Quasi\u2011dipole latitude: equatorward of 55\u00b0.  <br>\u2022 Kp, Kp\u20113h: 0\u20132. | These numeric limits formalise the above qualitative rules and provide a reproducible selection protocol. |\n\n---\n\n### Purpose of the selection criteria\n\n1. **Isolate the core\u2011field signal** \u2013 By removing crustal contributions (MF7 subtraction) and restricting to quiet, night\u2011time, low\u2011mid latitude data, the remaining measurements are dominated by the Earth\u2019s core field.\n\n2. **Suppress external (magnetospheric/ionospheric) contamination** \u2013 Quiet\u2011time Kp limits and local\u2011time windows cut out periods when external currents are strong, preventing bias in the core\u2011field coefficients.\n\n3. **Improve data quality** \u2013 Orbit\u2011quality filtering removes problematic passes, ensuring that only trustworthy measurements enter the inversion.\n\n4. **Reduce data volume and computational cost** \u2013 Down\u2011sampling to 30\u202fs keeps the dataset manageable while retaining the spatial resolution needed for a 15\u2011degree spherical\u2011harmonic model.\n\n5. **Provide a reproducible, transparent methodology** \u2013 The explicit numeric limits in Table\u202f8 allow other researchers to replicate the selection and verify the model.\n\nThese criteria collectively produce a clean, high\u2011quality Swarm dataset that can be reliably inverted to generate the October\u202f2023 reference core\u2011field model.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:34:27.375890139Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8253163079,
+        "load_duration": 278789956,
+        "prompt_eval_count": 2248,
+        "prompt_eval_duration": 233748153,
+        "eval_count": 1024,
+        "eval_duration": 6993789977,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--b4a708d7-41cc-47f3-8b55-637ce093782c-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2248,
+        "output_tokens": 1024,
+        "total_tokens": 3272
+      }
+    }
+  ],
+  "id": "Q47",
+  "condition": "rag",
+  "question": "What data selection criteria were applied to Swarm satellite measurements in the development of the October 2023 reference geomagnetic core field model, and what was the purpose of these criteria?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

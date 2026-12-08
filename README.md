@@ -20,11 +20,11 @@ For the web interface, use `streamlit run cgmwebsite.py`.
 
 ## Evaluation Data
 
-- [Results](evaluation/results/): retrieval, RAG/no-RAG, tool-calling, and London case-study results, including [experimental settings](evaluation/results/experimental_configuration.json).
+- [Evaluation guide](evaluation/README.md): the benchmark, results, file layout, and reproduction steps for the revised manuscript.
+- [Results](evaluation/results/): retrieval, RAG/no-RAG, tool-calling, and London case-study results, the raw run records behind them, and [experimental settings](evaluation/results/experimental_configuration.json).
 - [Benchmarks](evaluation/benchmarks/) and [reference answers](evaluation/goldens.csv): one balanced 50-question benchmark drawn from all 15 public corpus documents (at most 6 per document), used for both retrieval Hit@4 and RAG/no-RAG correctness, plus NOAA reference values. Questions, answers, and relevant chunks were generated and checked by GPT-4.1 ([`goldens.py`](evaluation/goldens.py)) and are not expert-verified.
 - [Archive](evaluation/archive/benchmark_v1_25q/): the earlier 25-question and 14-question held-out benchmarks, their results, and figures, kept for reference.
 - [Figures](evaluation/plot_outputs/): publication figures in PDF and PNG formats.
-- [Historical email experiment](evaluation/legacy_email_experiment/): original email/no-email outputs. Publication permission for email-derived text remains subject to author/NOAA review.
 
 ## Reproducing Figures
 
@@ -34,11 +34,11 @@ If using Nix, you can simply use `nix develop` to enter a development environmen
 pip install -r evaluation/requirements.txt
 ```
 
-Then you can use `plots.py` to generate figures.
+Then you can use `plots.py` to generate all figures, or a single one with `--figure`.
 
 ```bash
-python evaluation/plots.py # Generates all of them
-python evaluation/plots.py --figure rag # Specify a certain one
+python evaluation/plots.py
+python evaluation/plots.py --figure rag
 ```
 
 Other choices are `retrieval` and `questions`. Outputs are saved to `evaluation/plot_outputs/`.
@@ -52,3 +52,10 @@ The evaluation scripts provide their arguments through `--help`:
 - [Model inference](evaluation/run_revision_inference.py): run RAG/no-RAG or tool-calling experiments.
 - [Reference judging](evaluation/openai_reference_judge.py): score public-corpus answers against references.
 - [Tool scoring](evaluation/score_live_tools.py): compare saved tool traces with independent NOAA references.
+
+The published statistics can be recomputed from the saved outputs without any model or API access:
+
+```bash
+python evaluation/openai_reference_judge.py --from-scores evaluation/results/balanced_50q/judge/all_scores.json --results-dir evaluation/results --benchmark evaluation/benchmarks/retrieval.json --traces evaluation/results/balanced_50q/inference
+python evaluation/score_live_tools.py --traces evaluation/results/tool_calling/traces --output tool_rescored
+```

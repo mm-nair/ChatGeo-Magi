@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "The International\u202fGeomagnetic Reference Field (IGRF) and the older DGRF (the \u201cde\u2011Gree\u201d model) are **global reference models** that are meant to describe the Earth\u2019s magnetic field on a planetary scale.  \nBecause of that purpose they are truncated at **spherical\u2011harmonic degree\u202f12 (and order\u202f12)** for the following primary reason:\n\n| Reason | Why it matters for a global reference model |\n|--------|---------------------------------------------|\n| **Data coverage & stability** | The magnetic field is measured by a sparse network of ground stations, satellite missions, and occasional ship\u2011borne surveys.  The data are unevenly distributed and the field changes slowly over time.  Beyond degree\u202f12 the coefficients become poorly constrained and highly time\u2011dependent. |\n| **Computational efficiency** | A global model with only 12\u202f\u00d7\u202f12\u202f=\u202f144 coefficients (plus the dipole terms) is small enough to be transmitted, stored, and used in real\u2011time navigation systems (e.g., aircraft, ships, GPS receivers) without excessive memory or CPU cost. |\n| **Spatial resolution** | Degree\u202f12 corresponds to a horizontal wavelength of roughly **1\u202f000\u202fkm** (\u2248\u202f\u03c0\u202fR\u202f/\u202f12).  That resolution is adequate for most global applications such as navigation, satellite orbit determination, and large\u2011scale geophysical studies. |\n\n---\n\n### Significance of higher\u2011degree terms\n\n| Degree | Typical spatial scale | What it captures | Typical use |\n|--------|-----------------------|------------------|-------------|\n| 13\u201320 | 500\u2013200\u202fkm | Medium\u2011scale crustal anomalies, regional magnetic features (e.g., mountain ranges, volcanic provinces) | Regional models (e.g., WMM\u2011regional, local crustal field models) |\n| 21\u201330 | 200\u2013100\u202fkm | Fine\u2011scale crustal and lithospheric structures | Archaeological surveys, mineral exploration, detailed navigation corrections |\n| >30 | <\u202f100\u202fkm | Very local features (e.g., individual rock bodies, man\u2011made structures) | Very high\u2011resolution studies, geophysical prospecting |\n\nHigher\u2011degree terms are **important** when:\n\n1. **Local accuracy is required** \u2013 e.g., a ship navigating near a magnetic anomaly or a surveyor mapping a small area.\n2. **Crustal field studies** \u2013 the crust contributes a large fraction of the field at high spatial frequencies; these are captured only by degrees\u202f>\u202f12.\n3. **Temporal variability** \u2013 the secular variation of the core field is smoother, but crustal anomalies can change more rapidly (e.g., due to tectonics or human activity), so higher\u2011degree terms are often updated more frequently in regional models.\n\nIn short, the IGRF/DGRF truncation at degree\u202f12 is a deliberate compromise: it delivers a **stable, globally consistent** field that is sufficient for most navigation and large\u2011scale geophysical applications, while **higher\u2011degree terms** are reserved for **regional or local studies** where finer spatial detail is essential.",
+  "messages": [
+    {
+      "content": "What is the primary reason that the IGRF and DGRF geomagnetic reference field models are typically tabulated only up to spherical harmonic degree and order 12, and what is the significance of higher-degree terms?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "692c2d2a-e02a-48ef-aaab-a6581e39077a",
+      "example": false
+    },
+    {
+      "content": "The International\u202fGeomagnetic Reference Field (IGRF) and the older DGRF (the \u201cde\u2011Gree\u201d model) are **global reference models** that are meant to describe the Earth\u2019s magnetic field on a planetary scale.  \nBecause of that purpose they are truncated at **spherical\u2011harmonic degree\u202f12 (and order\u202f12)** for the following primary reason:\n\n| Reason | Why it matters for a global reference model |\n|--------|---------------------------------------------|\n| **Data coverage & stability** | The magnetic field is measured by a sparse network of ground stations, satellite missions, and occasional ship\u2011borne surveys.  The data are unevenly distributed and the field changes slowly over time.  Beyond degree\u202f12 the coefficients become poorly constrained and highly time\u2011dependent. |\n| **Computational efficiency** | A global model with only 12\u202f\u00d7\u202f12\u202f=\u202f144 coefficients (plus the dipole terms) is small enough to be transmitted, stored, and used in real\u2011time navigation systems (e.g., aircraft, ships, GPS receivers) without excessive memory or CPU cost. |\n| **Spatial resolution** | Degree\u202f12 corresponds to a horizontal wavelength of roughly **1\u202f000\u202fkm** (\u2248\u202f\u03c0\u202fR\u202f/\u202f12).  That resolution is adequate for most global applications such as navigation, satellite orbit determination, and large\u2011scale geophysical studies. |\n\n---\n\n### Significance of higher\u2011degree terms\n\n| Degree | Typical spatial scale | What it captures | Typical use |\n|--------|-----------------------|------------------|-------------|\n| 13\u201320 | 500\u2013200\u202fkm | Medium\u2011scale crustal anomalies, regional magnetic features (e.g., mountain ranges, volcanic provinces) | Regional models (e.g., WMM\u2011regional, local crustal field models) |\n| 21\u201330 | 200\u2013100\u202fkm | Fine\u2011scale crustal and lithospheric structures | Archaeological surveys, mineral exploration, detailed navigation corrections |\n| >30 | <\u202f100\u202fkm | Very local features (e.g., individual rock bodies, man\u2011made structures) | Very high\u2011resolution studies, geophysical prospecting |\n\nHigher\u2011degree terms are **important** when:\n\n1. **Local accuracy is required** \u2013 e.g., a ship navigating near a magnetic anomaly or a surveyor mapping a small area.\n2. **Crustal field studies** \u2013 the crust contributes a large fraction of the field at high spatial frequencies; these are captured only by degrees\u202f>\u202f12.\n3. **Temporal variability** \u2013 the secular variation of the core field is smoother, but crustal anomalies can change more rapidly (e.g., due to tectonics or human activity), so higher\u2011degree terms are often updated more frequently in regional models.\n\nIn short, the IGRF/DGRF truncation at degree\u202f12 is a deliberate compromise: it delivers a **stable, globally consistent** field that is sufficient for most navigation and large\u2011scale geophysical applications, while **higher\u2011degree terms** are reserved for **regional or local studies** where finer spatial detail is essential.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:24:00.532471998Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6829865032,
+        "load_duration": 277422904,
+        "prompt_eval_count": 1349,
+        "prompt_eval_duration": 325914301,
+        "eval_count": 832,
+        "eval_duration": 5653079092,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--3b6cf53d-c0a8-4f0d-9d86-b0ad416cb206-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1349,
+        "output_tokens": 832,
+        "total_tokens": 2181
+      }
+    }
+  ],
+  "id": "Q15",
+  "condition": "no_rag",
+  "question": "What is the primary reason that the IGRF and DGRF geomagnetic reference field models are typically tabulated only up to spherical harmonic degree and order 12, and what is the significance of higher-degree terms?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Why domains lower the magnetostatic energy**\n\n1. **Magnetostatic (demagnetizing) energy**  \n   A uniformly magnetized grain carries magnetic \u201cpoles\u201d at its surfaces.  \n   The magnetic field produced by these poles (the *demagnetizing field*) stores energy in the surrounding space:\n   \\[\n   E_{\\text{mag}}=\\frac{1}{2}\\mu_0\\int \\mathbf{H}_d\\!\\cdot\\!\\mathbf{M}\\,dV .\n   \\]\n   The larger the net magnetization \\(\\mathbf{M}\\), the larger the demagnetizing field \\(\\mathbf{H}_d\\) and the higher the energy.\n\n2. **Domain formation**  \n   By breaking the grain into several domains whose magnetizations point in different directions, the surface pole density is reduced.  \n   - If two neighboring domains are magnetized in opposite directions, the magnetic charges at their common boundary cancel.  \n   - The external field produced by the grain is then much weaker, so the magnetostatic energy drops dramatically.\n\n3. **Trade\u2011off: domain\u2011wall energy**  \n   Creating a domain wall costs exchange and anisotropy energy (the spins must rotate gradually from one direction to the other).  \n   The system chooses the number of domains that minimizes the *sum* of:\n   \\[\n   E_{\\text{total}} = E_{\\text{mag}} + E_{\\text{wall}} .\n   \\]\n   For a small grain, the wall energy dominates and a single domain is favored.  \n   For a larger grain, the reduction in magnetostatic energy outweighs the wall cost, so multiple domains form.\n\n**Effect on the net magnetization**\n\n- **Zero external field**  \n  In the absence of an applied field, the domains orient themselves so that their magnetizations cancel as much as possible.  \n  The net magnetization of the grain is therefore close to zero (or very small), even though each domain is strongly magnetized internally.\n\n- **Applied field**  \n  When a magnetic field is applied, domains whose magnetization aligns with the field grow at the expense of others (domain wall motion).  \n  As more domains become aligned, the net magnetization increases toward the saturation value of the material.\n\n- **Remanence**  \n  After the field is removed, some domains remain aligned, giving a remanent magnetization.  \n  The magnitude of this remanence depends on how many domains were able to stay aligned and on the pinning of domain walls.\n\n**Bottom line**\n\nThe formation of magnetic domains is a self\u2011energy\u2011minimizing strategy: it reduces the long\u2011range magnetostatic energy by cancelling surface poles, at the cost of a modest increase in domain\u2011wall energy. The result is a grain that is internally strongly magnetized but has a much smaller net magnetization unless an external field forces the domains to align.",
+  "messages": [
+    {
+      "content": "What is the physical reason that the formation of magnetic domains in a ferromagnetic grain reduces its magnetostatic energy, and how does this affect the net magnetization of the grain?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "50ec38fc-9c30-4b18-a1e9-2b1a963ddbeb",
+      "example": false
+    },
+    {
+      "content": "**Why domains lower the magnetostatic energy**\n\n1. **Magnetostatic (demagnetizing) energy**  \n   A uniformly magnetized grain carries magnetic \u201cpoles\u201d at its surfaces.  \n   The magnetic field produced by these poles (the *demagnetizing field*) stores energy in the surrounding space:\n   \\[\n   E_{\\text{mag}}=\\frac{1}{2}\\mu_0\\int \\mathbf{H}_d\\!\\cdot\\!\\mathbf{M}\\,dV .\n   \\]\n   The larger the net magnetization \\(\\mathbf{M}\\), the larger the demagnetizing field \\(\\mathbf{H}_d\\) and the higher the energy.\n\n2. **Domain formation**  \n   By breaking the grain into several domains whose magnetizations point in different directions, the surface pole density is reduced.  \n   - If two neighboring domains are magnetized in opposite directions, the magnetic charges at their common boundary cancel.  \n   - The external field produced by the grain is then much weaker, so the magnetostatic energy drops dramatically.\n\n3. **Trade\u2011off: domain\u2011wall energy**  \n   Creating a domain wall costs exchange and anisotropy energy (the spins must rotate gradually from one direction to the other).  \n   The system chooses the number of domains that minimizes the *sum* of:\n   \\[\n   E_{\\text{total}} = E_{\\text{mag}} + E_{\\text{wall}} .\n   \\]\n   For a small grain, the wall energy dominates and a single domain is favored.  \n   For a larger grain, the reduction in magnetostatic energy outweighs the wall cost, so multiple domains form.\n\n**Effect on the net magnetization**\n\n- **Zero external field**  \n  In the absence of an applied field, the domains orient themselves so that their magnetizations cancel as much as possible.  \n  The net magnetization of the grain is therefore close to zero (or very small), even though each domain is strongly magnetized internally.\n\n- **Applied field**  \n  When a magnetic field is applied, domains whose magnetization aligns with the field grow at the expense of others (domain wall motion).  \n  As more domains become aligned, the net magnetization increases toward the saturation value of the material.\n\n- **Remanence**  \n  After the field is removed, some domains remain aligned, giving a remanent magnetization.  \n  The magnitude of this remanence depends on how many domains were able to stay aligned and on the pinning of domain walls.\n\n**Bottom line**\n\nThe formation of magnetic domains is a self\u2011energy\u2011minimizing strategy: it reduces the long\u2011range magnetostatic energy by cancelling surface poles, at the cost of a modest increase in domain\u2011wall energy. The result is a grain that is internally strongly magnetized but has a much smaller net magnetization unless an external field forces the domains to align.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:27:45.463306498Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6367277300,
+        "load_duration": 280055768,
+        "prompt_eval_count": 1384,
+        "prompt_eval_duration": 318740958,
+        "eval_count": 771,
+        "eval_duration": 5231028148,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--d2b75fbe-eae5-4374-b14b-efa92ed4b336-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1384,
+        "output_tokens": 771,
+        "total_tokens": 2155
+      }
+    }
+  ],
+  "id": "Q26",
+  "condition": "rag",
+  "question": "What is the physical reason that the formation of magnetic domains in a ferromagnetic grain reduces its magnetostatic energy, and how does this affect the net magnetization of the grain?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

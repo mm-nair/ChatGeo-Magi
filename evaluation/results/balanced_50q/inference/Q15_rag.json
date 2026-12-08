@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "",
+  "messages": [
+    {
+      "content": "What is the primary reason that the IGRF and DGRF geomagnetic reference field models are typically tabulated only up to spherical harmonic degree and order 12, and what is the significance of higher-degree terms?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "4b5ee977-323f-42e5-960d-6fc56ac6b0db",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:23:53.661109292Z",
+        "done": true,
+        "done_reason": "length",
+        "total_duration": 15986710942,
+        "load_duration": 279816987,
+        "prompt_eval_count": 1391,
+        "prompt_eval_duration": 318787601,
+        "eval_count": 2048,
+        "eval_duration": 13992048208,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--88c1c14f-3dc1-4108-a348-723a3bd88f85-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1391,
+        "output_tokens": 2048,
+        "total_tokens": 3439
+      }
+    }
+  ],
+  "id": "Q15",
+  "condition": "rag",
+  "question": "What is the primary reason that the IGRF and DGRF geomagnetic reference field models are typically tabulated only up to spherical harmonic degree and order 12, and what is the significance of higher-degree terms?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

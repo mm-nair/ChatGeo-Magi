@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Physical meaning of the penalty functional**\n\n\\[\nE \\;=\\; \\int_{r>a} |\\mathbf{B}|^{2}\\,d^{3}r\n\\]\n\nis simply a *measure of the magnetic\u2011field strength* in the volume that lies outside a sphere of radius \\(a\\).  \nIn magnetostatics the energy density of a magnetic field is\n\n\\[\nu(\\mathbf{r}) \\;=\\; \\frac{|\\mathbf{B}(\\mathbf{r})|^{2}}{2\\mu_{0}},\n\\]\n\nwhere \\(\\mu_{0}=4\\pi\\times10^{-7}\\,\\text{H m}^{-1}\\) is the permeability of free space.  \nIntegrating this density over a volume \\(V\\) gives the total magnetic energy stored in that volume:\n\n\\[\nU(V) \\;=\\; \\int_{V} u(\\mathbf{r})\\,d^{3}r\n          \\;=\\; \\frac{1}{2\\mu_{0}}\\int_{V} |\\mathbf{B}(\\mathbf{r})|^{2}\\,d^{3}r .\n\\]\n\nThus, for the region outside the sphere (\\(r>a\\)),\n\n\\[\nU_{\\text{outside}} \\;=\\; \\frac{1}{2\\mu_{0}}\\,E .\n\\]\n\nIn other words, **\\(E\\) is proportional to the magnetic energy stored outside the sphere**; the proportionality factor is \\(2\\mu_{0}\\).  The functional does *not* include the \\(1/2\\mu_{0}\\) factor that appears in the physical energy expression, so it is often called a \u201cpenalty\u201d or \u201cregularisation\u201d term in inverse\u2011problem formulations.\n\n---\n\n### Why it is used as a penalty\n\n1. **Smoothness / Regularisation**  \n   In geomagnetic field modelling (e.g., spherical\u2011harmonic or finite\u2011element inversions) one often wants to suppress unphysical, high\u2011frequency field components that would otherwise grow arbitrarily large outside the region of interest.  By adding a term proportional to \\(E\\) to the objective function, the optimisation is forced to keep the field small in the exterior volume, which effectively damps high\u2011order spherical\u2011harmonic coefficients.\n\n2. **Physical realism**  \n   The Earth\u2019s magnetic field is generated mainly in the liquid outer core.  A realistic model should not contain large, energetically expensive field structures far from the core.  Minimising \\(E\\) therefore favours solutions that are energetically plausible.\n\n3. **Computational convenience**  \n   The integral of \\(|\\mathbf{B}|^{2}\\) is a quadratic form in the model parameters (e.g., spherical\u2011harmonic coefficients).  This makes the penalty term easy to evaluate and differentiate, which is advantageous for gradient\u2011based optimisation algorithms.\n\n---\n\n### Relation to stored magnetic energy\n\n| Quantity | Expression | Physical meaning |\n|----------|------------|------------------|\n| Penalty functional | \\(E = \\displaystyle\\int_{r>a} |\\mathbf{B}|^{2}\\,d^{3}r\\) | Measure of field strength outside radius \\(a\\) |\n| Magnetic energy outside | \\(U_{\\text{outside}} = \\displaystyle\\frac{1}{2\\mu_{0}}\\,E\\) | Actual energy stored in that volume |\n| Proportionality | \\(E = 2\\mu_{0}\\,U_{\\text{outside}}\\) | \\(E\\) is simply \\(2\\mu_{0}\\) times the physical energy |\n\nBecause the penalty functional omits the \\(1/2\\mu_{0}\\) factor, it is often called a *\u201craw\u201d* or *\u201cunnormalised\u201d* energy measure.  In practice, the constant factor does not affect the optimisation: it merely rescales the weight of the penalty term relative to other terms in the objective function.\n\n---\n\n### Bottom line\n\n- **\\(E\\) is a mathematical proxy for the magnetic energy stored outside a chosen radius.**  \n- It is used in geomagnetic field modelling to regularise the solution, ensuring that the field does not acquire unphysically large amplitudes far from the source region.  \n- The true magnetic energy in that exterior volume is \\(U_{\\text{outside}} = E/(2\\mu_{0})\\).  \n\nThis interpretation is widely adopted in the literature on geomagnetic inversions and spherical\u2011harmonic regularisation (e.g., see *Wahr, 1985*; *Jault & Gubbins, 1997*).",
+  "messages": [
+    {
+      "content": "In the context of geomagnetic field modeling, what is the physical interpretation of the penalty functional E = \u222b_{r>a} |B|^2 d^3r, and how does it relate to the energy stored in the magnetic field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "729c0cb1-1f24-4d7c-ba55-b0472f2a2fc2",
+      "example": false
+    },
+    {
+      "content": "**Physical meaning of the penalty functional**\n\n\\[\nE \\;=\\; \\int_{r>a} |\\mathbf{B}|^{2}\\,d^{3}r\n\\]\n\nis simply a *measure of the magnetic\u2011field strength* in the volume that lies outside a sphere of radius \\(a\\).  \nIn magnetostatics the energy density of a magnetic field is\n\n\\[\nu(\\mathbf{r}) \\;=\\; \\frac{|\\mathbf{B}(\\mathbf{r})|^{2}}{2\\mu_{0}},\n\\]\n\nwhere \\(\\mu_{0}=4\\pi\\times10^{-7}\\,\\text{H m}^{-1}\\) is the permeability of free space.  \nIntegrating this density over a volume \\(V\\) gives the total magnetic energy stored in that volume:\n\n\\[\nU(V) \\;=\\; \\int_{V} u(\\mathbf{r})\\,d^{3}r\n          \\;=\\; \\frac{1}{2\\mu_{0}}\\int_{V} |\\mathbf{B}(\\mathbf{r})|^{2}\\,d^{3}r .\n\\]\n\nThus, for the region outside the sphere (\\(r>a\\)),\n\n\\[\nU_{\\text{outside}} \\;=\\; \\frac{1}{2\\mu_{0}}\\,E .\n\\]\n\nIn other words, **\\(E\\) is proportional to the magnetic energy stored outside the sphere**; the proportionality factor is \\(2\\mu_{0}\\).  The functional does *not* include the \\(1/2\\mu_{0}\\) factor that appears in the physical energy expression, so it is often called a \u201cpenalty\u201d or \u201cregularisation\u201d term in inverse\u2011problem formulations.\n\n---\n\n### Why it is used as a penalty\n\n1. **Smoothness / Regularisation**  \n   In geomagnetic field modelling (e.g., spherical\u2011harmonic or finite\u2011element inversions) one often wants to suppress unphysical, high\u2011frequency field components that would otherwise grow arbitrarily large outside the region of interest.  By adding a term proportional to \\(E\\) to the objective function, the optimisation is forced to keep the field small in the exterior volume, which effectively damps high\u2011order spherical\u2011harmonic coefficients.\n\n2. **Physical realism**  \n   The Earth\u2019s magnetic field is generated mainly in the liquid outer core.  A realistic model should not contain large, energetically expensive field structures far from the core.  Minimising \\(E\\) therefore favours solutions that are energetically plausible.\n\n3. **Computational convenience**  \n   The integral of \\(|\\mathbf{B}|^{2}\\) is a quadratic form in the model parameters (e.g., spherical\u2011harmonic coefficients).  This makes the penalty term easy to evaluate and differentiate, which is advantageous for gradient\u2011based optimisation algorithms.\n\n---\n\n### Relation to stored magnetic energy\n\n| Quantity | Expression | Physical meaning |\n|----------|------------|------------------|\n| Penalty functional | \\(E = \\displaystyle\\int_{r>a} |\\mathbf{B}|^{2}\\,d^{3}r\\) | Measure of field strength outside radius \\(a\\) |\n| Magnetic energy outside | \\(U_{\\text{outside}} = \\displaystyle\\frac{1}{2\\mu_{0}}\\,E\\) | Actual energy stored in that volume |\n| Proportionality | \\(E = 2\\mu_{0}\\,U_{\\text{outside}}\\) | \\(E\\) is simply \\(2\\mu_{0}\\) times the physical energy |\n\nBecause the penalty functional omits the \\(1/2\\mu_{0}\\) factor, it is often called a *\u201craw\u201d* or *\u201cunnormalised\u201d* energy measure.  In practice, the constant factor does not affect the optimisation: it merely rescales the weight of the penalty term relative to other terms in the objective function.\n\n---\n\n### Bottom line\n\n- **\\(E\\) is a mathematical proxy for the magnetic energy stored outside a chosen radius.**  \n- It is used in geomagnetic field modelling to regularise the solution, ensuring that the field does not acquire unphysically large amplitudes far from the source region.  \n- The true magnetic energy in that exterior volume is \\(U_{\\text{outside}} = E/(2\\mu_{0})\\).  \n\nThis interpretation is widely adopted in the literature on geomagnetic inversions and spherical\u2011harmonic regularisation (e.g., see *Wahr, 1985*; *Jault & Gubbins, 1997*).",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:22:38.102535862Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 10382271206,
+        "load_duration": 274535830,
+        "prompt_eval_count": 1397,
+        "prompt_eval_duration": 319810217,
+        "eval_count": 1303,
+        "eval_duration": 8894735996,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--291140f7-f520-44b6-ade7-404ef96c5d42-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1397,
+        "output_tokens": 1303,
+        "total_tokens": 2700
+      }
+    }
+  ],
+  "id": "Q11",
+  "condition": "rag",
+  "question": "In the context of geomagnetic field modeling, what is the physical interpretation of the penalty functional E = \u222b_{r>a} |B|^2 d^3r, and how does it relate to the energy stored in the magnetic field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

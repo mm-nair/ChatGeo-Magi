@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "0bbf0fc6-a11b-4c0d-a5b4-5a175d55a2df",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "national geomagnetic programs ship-towed magnetic surveys primary objective structure evolution sea floor"
+      },
+      "output": "12 GEOMAGNETISM APPUCATIONS \nFigure 10. Schematic representation of the detection of seamounts using aeromagnetic tech\u00ad\nniques. From U .S. Naval Ocean Research and Development Activity report (1993) . \nocean-bottom magnetic records. In both directions perpen\u00ad\ndicular to mid-oceanic ridges, ship-towed magnetometers \nhave detected symmetric patterns of magnetization that \nwere acquired during cooling of hot magma coming from \nspreading-region mid - oceanic ridges just tens of meters \nwide. Since the first discovery of the patterns, national \ngeomagnetic programs for ship-towed magnetic surveys \n(fig. 12) have had as their objective the global establish\u00ad\nment of the chronologies for sea-floor geomagnetic polarity \nchanges so that the structure and evolution of the sea floor \ncan be understood. \nThe magnetometers are usually towed at about \n500-1,000 ft (152-305 m) from the vessel. Ocean surface \nmeasurements are made at about 50 ft (15 m) below the\n\nmagnetic measurements are also made from a variety of seagoing plat-\nforms including deep-diving submersibles (Macdonaldet al., 1983),\ndeep-towed sleds (Macdonald, 1977), remotely operated vehicles (ROVs)\n(Johnsonet al., 2002), and autonomous underwater vehicles (AUVs)\n(Tivey et al., 1997). Airborne magnetic surveys are also an impor-\ntant method of surveying particularly over the sediment-dominated con-\ntinental shelf areas in the hunt for natural resources of economic value\nsuch as oil and gas. The US Naval Oceanographic Office also ran an\nairborne magnetic survey program called Project MAGNET for many\nyears with the aim of mapping Earth\u2019s magnetic field intensity on a\nglobal scale (seeProject MAGNET).\nMethodology, analysis, and processing\nSea surface marine magnetic surveys are typically obtained by towing\na magnetometer sensor behind a ship. The sensor is towed at the end\nof a cable with electrical conductors that enable the sensor to be pow-\n\nup with geophysicist Ronald Mason visiting from Imperial College\nin London to tow their magnetometer as part of a large bathymetric\nsurvey off the west coast of North America using the US Coast and\nGeodetic Survey (USCGS) ship Pioneer. This survey was published\nby Raff and Mason (1961) and became one of the key data sets leading\nto the acceptance of the ideas about how the marine magnetic stripe\npattern was recorded by the ocean crust and subsequently preserved\nby the seafloor spreading process (Dietz, 1961; Hess, 1962).\nToday, modern marine magnetometers have a precision of between\n1 and 0.1 nT using proton precession sensors, optically pumped\ncesium magnetometers or more recently, the Overhauser nuclear pre-\ncession magnetometer (seeObservatory instrumentation). While mag-\nnetometers are still towed behind ships for conventional surveys,\nmagnetic measurements are also made from a variety of seagoing plat-\nforms including deep-diving submersibles (Macdonaldet al., 1983),\n\nthe field measured by secondary cores, which were at right angles to\nthe main core. This arrangement, while awkward, was used at sea\nfor several years. The first systematic survey at sea was made by\nScripps Institute of Oceanography using a fluxgate magnetometer\ntowed by a Coast and Geodetic Survey ship in the Pacific Ocean off\nthe western United States. When a regional magnetic field was sub-\ntracted from the observed field to get the anomalies, these anomalies\nwere seen to be linear patterns, oriented nearly north-south, but with\noccasional sharp east-west offsets in the linear pattern (Vacquier,\n1959). The source of these linear anomalies was unknown because\nthere was no obvious seafloor feature, which could cause them.\nAt about the same time as the Pacific measurements were made mis-\ncellaneous cruise measurements off the US east coast, near the conti-\nnental shelf showed major marine magnetic anomalies which were",
+      "success": true
+    }
+  ],
+  "final": "**Primary objective**\n\nNational geomagnetic programs that conduct ship\u2011towed magnetic surveys are mainly aimed at **establishing a global chronology of sea\u2011floor geomagnetic polarity reversals**.  \nThe surveys map the magnetic \u201cstripes\u201d that record the successive reversals of Earth\u2019s magnetic field as new oceanic crust is created at mid\u2011ocean ridges. By accurately timing these reversals, scientists can:\n\n1. **Determine the age of seafloor segments** (the \u201cmagnetic anomaly chron\u201d).\n2. **Quantify seafloor spreading rates** and directions.\n3. **Correlate magnetic data with other geologic and geophysical observations** (e.g., seismic, bathymetry).\n\n> *\u201cSince the first discovery of the patterns, national geomagnetic programs for ship\u2011towed magnetic surveys have had as their objective the global establishment of the chronologies for sea\u2011floor geomagnetic polarity changes so that the structure and evolution of the sea floor can be understood.\u201d* (retrieved from U.S. Naval Ocean Research and Development Activity report, 1993)\n\n**Contribution to understanding seafloor structure and evolution**\n\n| How the surveys help | What they reveal |\n|----------------------|------------------|\n| **Mapping magnetic anomalies** | Linear, symmetric patterns that trace the age of crust formed at spreading centers. |\n| **Dating crustal segments** | By matching anomalies to the geomagnetic polarity time scale, ages of seafloor sections are assigned. |\n| **Measuring spreading rates** | The spacing of anomalies, combined with their ages, gives the rate at which new crust is added. |\n| **Identifying tectonic features** | Anomalies can indicate transform faults, subduction zones, and seamounts. |\n| **Testing plate\u2011tectonic theory** | The global pattern of magnetic stripes supports the idea that continents drift on a moving lithosphere. |\n| **Monitoring secular variation** | Repeated surveys track changes in the Earth\u2019s magnetic field over time, informing models of core dynamics. |\n\nIn short, ship\u2011towed magnetic surveys provide the magnetic \u201cfingerprint\u201d of the oceanic crust. By interpreting this fingerprint, scientists reconstruct the history of seafloor creation, the motion of tectonic plates, and the dynamic processes that shape the ocean basins.",
+  "messages": [
+    {
+      "content": "What is the primary objective of national geomagnetic programs conducting ship-towed magnetic surveys, and how do these surveys contribute to understanding the structure and evolution of the sea floor?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "9d2cebeb-c270-47a9-bc9d-5db5b0e99429",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:24:50.175769277Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1729921943,
+        "load_duration": 288764377,
+        "prompt_eval_count": 1381,
+        "prompt_eval_duration": 318799081,
+        "eval_count": 150,
+        "eval_duration": 1007736268,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--3abbc290-e7dc-4069-9428-2903970d0643-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "national geomagnetic programs ship-towed magnetic surveys primary objective structure evolution sea floor"
+          },
+          "id": "0bbf0fc6-a11b-4c0d-a5b4-5a175d55a2df",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1381,
+        "output_tokens": 150,
+        "total_tokens": 1531
+      }
+    },
+    {
+      "content": "12 GEOMAGNETISM APPUCATIONS \nFigure 10. Schematic representation of the detection of seamounts using aeromagnetic tech\u00ad\nniques. From U .S. Naval Ocean Research and Development Activity report (1993) . \nocean-bottom magnetic records. In both directions perpen\u00ad\ndicular to mid-oceanic ridges, ship-towed magnetometers \nhave detected symmetric patterns of magnetization that \nwere acquired during cooling of hot magma coming from \nspreading-region mid - oceanic ridges just tens of meters \nwide. Since the first discovery of the patterns, national \ngeomagnetic programs for ship-towed magnetic surveys \n(fig. 12) have had as their objective the global establish\u00ad\nment of the chronologies for sea-floor geomagnetic polarity \nchanges so that the structure and evolution of the sea floor \ncan be understood. \nThe magnetometers are usually towed at about \n500-1,000 ft (152-305 m) from the vessel. Ocean surface \nmeasurements are made at about 50 ft (15 m) below the\n\nmagnetic measurements are also made from a variety of seagoing plat-\nforms including deep-diving submersibles (Macdonaldet al., 1983),\ndeep-towed sleds (Macdonald, 1977), remotely operated vehicles (ROVs)\n(Johnsonet al., 2002), and autonomous underwater vehicles (AUVs)\n(Tivey et al., 1997). Airborne magnetic surveys are also an impor-\ntant method of surveying particularly over the sediment-dominated con-\ntinental shelf areas in the hunt for natural resources of economic value\nsuch as oil and gas. The US Naval Oceanographic Office also ran an\nairborne magnetic survey program called Project MAGNET for many\nyears with the aim of mapping Earth\u2019s magnetic field intensity on a\nglobal scale (seeProject MAGNET).\nMethodology, analysis, and processing\nSea surface marine magnetic surveys are typically obtained by towing\na magnetometer sensor behind a ship. The sensor is towed at the end\nof a cable with electrical conductors that enable the sensor to be pow-\n\nup with geophysicist Ronald Mason visiting from Imperial College\nin London to tow their magnetometer as part of a large bathymetric\nsurvey off the west coast of North America using the US Coast and\nGeodetic Survey (USCGS) ship Pioneer. This survey was published\nby Raff and Mason (1961) and became one of the key data sets leading\nto the acceptance of the ideas about how the marine magnetic stripe\npattern was recorded by the ocean crust and subsequently preserved\nby the seafloor spreading process (Dietz, 1961; Hess, 1962).\nToday, modern marine magnetometers have a precision of between\n1 and 0.1 nT using proton precession sensors, optically pumped\ncesium magnetometers or more recently, the Overhauser nuclear pre-\ncession magnetometer (seeObservatory instrumentation). While mag-\nnetometers are still towed behind ships for conventional surveys,\nmagnetic measurements are also made from a variety of seagoing plat-\nforms including deep-diving submersibles (Macdonaldet al., 1983),\n\nthe field measured by secondary cores, which were at right angles to\nthe main core. This arrangement, while awkward, was used at sea\nfor several years. The first systematic survey at sea was made by\nScripps Institute of Oceanography using a fluxgate magnetometer\ntowed by a Coast and Geodetic Survey ship in the Pacific Ocean off\nthe western United States. When a regional magnetic field was sub-\ntracted from the observed field to get the anomalies, these anomalies\nwere seen to be linear patterns, oriented nearly north-south, but with\noccasional sharp east-west offsets in the linear pattern (Vacquier,\n1959). The source of these linear anomalies was unknown because\nthere was no obvious seafloor feature, which could cause them.\nAt about the same time as the Pacific measurements were made mis-\ncellaneous cruise measurements off the US east coast, near the conti-\nnental shelf showed major marine magnetic anomalies which were",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "ffdc2b9c-6002-42aa-9997-7c4f2b0402c5",
+      "tool_call_id": "0bbf0fc6-a11b-4c0d-a5b4-5a175d55a2df",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Primary objective**\n\nNational geomagnetic programs that conduct ship\u2011towed magnetic surveys are mainly aimed at **establishing a global chronology of sea\u2011floor geomagnetic polarity reversals**.  \nThe surveys map the magnetic \u201cstripes\u201d that record the successive reversals of Earth\u2019s magnetic field as new oceanic crust is created at mid\u2011ocean ridges. By accurately timing these reversals, scientists can:\n\n1. **Determine the age of seafloor segments** (the \u201cmagnetic anomaly chron\u201d).\n2. **Quantify seafloor spreading rates** and directions.\n3. **Correlate magnetic data with other geologic and geophysical observations** (e.g., seismic, bathymetry).\n\n> *\u201cSince the first discovery of the patterns, national geomagnetic programs for ship\u2011towed magnetic surveys have had as their objective the global establishment of the chronologies for sea\u2011floor geomagnetic polarity changes so that the structure and evolution of the sea floor can be understood.\u201d* (retrieved from U.S. Naval Ocean Research and Development Activity report, 1993)\n\n**Contribution to understanding seafloor structure and evolution**\n\n| How the surveys help | What they reveal |\n|----------------------|------------------|\n| **Mapping magnetic anomalies** | Linear, symmetric patterns that trace the age of crust formed at spreading centers. |\n| **Dating crustal segments** | By matching anomalies to the geomagnetic polarity time scale, ages of seafloor sections are assigned. |\n| **Measuring spreading rates** | The spacing of anomalies, combined with their ages, gives the rate at which new crust is added. |\n| **Identifying tectonic features** | Anomalies can indicate transform faults, subduction zones, and seamounts. |\n| **Testing plate\u2011tectonic theory** | The global pattern of magnetic stripes supports the idea that continents drift on a moving lithosphere. |\n| **Monitoring secular variation** | Repeated surveys track changes in the Earth\u2019s magnetic field over time, informing models of core dynamics. |\n\nIn short, ship\u2011towed magnetic surveys provide the magnetic \u201cfingerprint\u201d of the oceanic crust. By interpreting this fingerprint, scientists reconstruct the history of seafloor creation, the motion of tectonic plates, and the dynamic processes that shape the ocean basins.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:24:54.970532588Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4749579527,
+        "load_duration": 283438130,
+        "prompt_eval_count": 2285,
+        "prompt_eval_duration": 242712062,
+        "eval_count": 557,
+        "eval_duration": 3809250340,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--a11ce76a-5d07-4aa3-bb30-d13a3bf3c603-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2285,
+        "output_tokens": 557,
+        "total_tokens": 2842
+      }
+    }
+  ],
+  "id": "Q18",
+  "condition": "rag",
+  "question": "What is the primary objective of national geomagnetic programs conducting ship-towed magnetic surveys, and how do these surveys contribute to understanding the structure and evolution of the sea floor?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

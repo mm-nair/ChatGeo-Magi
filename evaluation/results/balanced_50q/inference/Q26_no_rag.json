@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Why domains lower the magnetostatic (demagnetizing) energy**\n\n1. **Stray\u2011field (magnetostatic) energy**  \n   A uniformly magnetized grain produces a strong magnetic field that extends outside the grain. This \u201cstray\u201d or \u201cdemagnetizing\u201d field stores magnetic energy in the surrounding space. The energy density is proportional to the square of the field, so a large external field means a large magnetostatic energy.\n\n2. **Domain formation cancels the external field**  \n   When the grain splits into several magnetic domains whose magnetization vectors point in different directions, the stray fields produced by each domain largely cancel one another.  \n   * For a simple two\u2011domain case, the magnetization in one domain points +\u202fM, the other \u2013\u202fM. The external field from the +\u202fM domain is nearly cancelled by the field from the \u2013\u202fM domain, leaving only a small fringe field at the domain walls.  \n   * Because the net external field is reduced, the magnetostatic energy stored in the surrounding space drops dramatically.\n\n3. **Energy trade\u2011off**  \n   Creating domains introduces domain walls, which cost exchange and anisotropy energy. The system balances these costs against the benefit of reduced magnetostatic energy. In most ferromagnetic grains, the reduction in magnetostatic energy outweighs the wall energy, so domains form spontaneously.\n\n**Effect on the net magnetization of the grain**\n\n- **Inside each domain** the material remains strongly magnetized (close to the saturation magnetization of the material).  \n- **Across the grain** the magnetization vectors are not all aligned. When you sum the vectors over the whole grain, the contributions partially cancel.  \n- **Result:** The *net* magnetization of the grain is lower than it would be if the grain were a single, uniformly magnetized domain. In the extreme case of a perfectly balanced two\u2011domain grain, the net magnetization could be zero even though each domain is fully magnetized.\n\nSo, domain formation is a self\u2011energy\u2011minimizing strategy: it keeps the internal magnetization high (maintaining magnetic order) while reducing the external stray field and thus the overall magnetostatic energy. The trade\u2011off is a reduced net magnetization for the grain as a whole.",
+  "messages": [
+    {
+      "content": "What is the physical reason that the formation of magnetic domains in a ferromagnetic grain reduces its magnetostatic energy, and how does this affect the net magnetization of the grain?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "91bbedaa-921c-4107-844c-e47d0f122969",
+      "example": false
+    },
+    {
+      "content": "**Why domains lower the magnetostatic (demagnetizing) energy**\n\n1. **Stray\u2011field (magnetostatic) energy**  \n   A uniformly magnetized grain produces a strong magnetic field that extends outside the grain. This \u201cstray\u201d or \u201cdemagnetizing\u201d field stores magnetic energy in the surrounding space. The energy density is proportional to the square of the field, so a large external field means a large magnetostatic energy.\n\n2. **Domain formation cancels the external field**  \n   When the grain splits into several magnetic domains whose magnetization vectors point in different directions, the stray fields produced by each domain largely cancel one another.  \n   * For a simple two\u2011domain case, the magnetization in one domain points +\u202fM, the other \u2013\u202fM. The external field from the +\u202fM domain is nearly cancelled by the field from the \u2013\u202fM domain, leaving only a small fringe field at the domain walls.  \n   * Because the net external field is reduced, the magnetostatic energy stored in the surrounding space drops dramatically.\n\n3. **Energy trade\u2011off**  \n   Creating domains introduces domain walls, which cost exchange and anisotropy energy. The system balances these costs against the benefit of reduced magnetostatic energy. In most ferromagnetic grains, the reduction in magnetostatic energy outweighs the wall energy, so domains form spontaneously.\n\n**Effect on the net magnetization of the grain**\n\n- **Inside each domain** the material remains strongly magnetized (close to the saturation magnetization of the material).  \n- **Across the grain** the magnetization vectors are not all aligned. When you sum the vectors over the whole grain, the contributions partially cancel.  \n- **Result:** The *net* magnetization of the grain is lower than it would be if the grain were a single, uniformly magnetized domain. In the extreme case of a perfectly balanced two\u2011domain grain, the net magnetization could be zero even though each domain is fully magnetized.\n\nSo, domain formation is a self\u2011energy\u2011minimizing strategy: it keeps the internal magnetization high (maintaining magnetic order) while reducing the external stray field and thus the overall magnetostatic energy. The trade\u2011off is a reduced net magnetization for the grain as a whole.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:27:50.847593674Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5343128834,
+        "load_duration": 270507536,
+        "prompt_eval_count": 1342,
+        "prompt_eval_duration": 324766804,
+        "eval_count": 636,
+        "eval_duration": 4306379260,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--86bc3b4b-2e26-41af-88c0-726a1d6324a6-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1342,
+        "output_tokens": 636,
+        "total_tokens": 1978
+      }
+    }
+  ],
+  "id": "Q26",
+  "condition": "no_rag",
+  "question": "What is the physical reason that the formation of magnetic domains in a ferromagnetic grain reduces its magnetostatic energy, and how does this affect the net magnetization of the grain?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

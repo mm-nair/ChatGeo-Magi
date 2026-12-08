@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Primary value of low\u2011field AMS in geology**\n\nLow\u2011field anisotropy of magnetic susceptibility (AMS) is a non\u2011destructive, rapid technique that reveals the *orientation of the magnetic mineral fabric* in a rock or sediment. By measuring the susceptibility tensor (the three principal axes: \u03c7\u2081\u202f>\u202f\u03c7\u2082\u202f>\u202f\u03c7\u2083), AMS provides:\n\n1. **Fabric orientation** \u2013 the direction of maximum, intermediate, and minimum magnetic susceptibility, which often aligns with the preferred orientation of magnetic grains (e.g., elongate hematite, magnetite, or goethite).  \n2. **Flow or deformation indicators** \u2013 in sedimentary sequences, the AMS axes can trace palaeocurrent directions, depositional shear, or post\u2011depositional tectonic strain.  \n3. **Rapid field mapping** \u2013 AMS can be measured in the field with portable instruments, enabling large\u2011scale mapping of sedimentary fabrics or tectonic fabrics without laboratory preparation.\n\nIn short, AMS is a powerful proxy for reconstructing sediment transport, depositional environments, and tectonic deformation patterns.\n\n---\n\n**Key aspect of interpreting AMS data**\n\nThe *interpretation* of AMS is not straightforward; it hinges on several critical factors:\n\n| Aspect | Why it matters |\n|--------|----------------|\n| **Magnetic mineralogy & grain size** | The AMS tensor reflects the orientation of magnetic grains. If the sample contains a mix of minerals (e.g., magnetite + hematite) or a wide grain\u2011size distribution, the tensor may be a composite of different fabrics. |\n| **Demagnetization history** | Low\u2011field AMS measures the *remanent* susceptibility of the sample. Post\u2011depositional remagnetization or diagenetic overprinting can alter the AMS axes. |\n| **Sampling geometry & density** | AMS is a statistical measure. Sparse or uneven sampling can bias the tensor. Adequate sample spacing and orientation are essential. |\n| **Geological context** | The AMS axes must be interpreted relative to known structural or depositional features. For example, in a fault\u2011filled basin, the AMS axes may reflect fault\u2011induced strain rather than sedimentary flow. |\n| **Principal\u2011axis ratios (K, T, R)** | The shape of the susceptibility ellipsoid (e.g., K\u202f=\u202f\u03c7\u2081/\u03c7\u2083, T\u202f=\u202f\u03c7\u2082/\u03c7\u2083) indicates the strength of anisotropy. Weak anisotropy (K\u202f\u2248\u202f1) may be dominated by random grain orientations, whereas strong anisotropy (K\u202f>\u202f2) suggests a well\u2011aligned fabric. |\n\n**Bottom line:** AMS is a *proxy* for fabric orientation, but its interpretation requires careful consideration of mineralogy, grain size, sampling strategy, and the geological setting. Only by integrating AMS with other sedimentological, structural, or geochemical data can robust conclusions about depositional or tectonic processes be drawn.",
+  "messages": [
+    {
+      "content": "What is the primary value of low field anisotropy of magnetic susceptibility (AMS) measurements in geological studies, and what is a key aspect of interpreting these measurements?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "4df05b38-e0a7-4161-95ac-8175a98d4c03",
+      "example": false
+    },
+    {
+      "content": "**Primary value of low\u2011field AMS in geology**\n\nLow\u2011field anisotropy of magnetic susceptibility (AMS) is a non\u2011destructive, rapid technique that reveals the *orientation of the magnetic mineral fabric* in a rock or sediment. By measuring the susceptibility tensor (the three principal axes: \u03c7\u2081\u202f>\u202f\u03c7\u2082\u202f>\u202f\u03c7\u2083), AMS provides:\n\n1. **Fabric orientation** \u2013 the direction of maximum, intermediate, and minimum magnetic susceptibility, which often aligns with the preferred orientation of magnetic grains (e.g., elongate hematite, magnetite, or goethite).  \n2. **Flow or deformation indicators** \u2013 in sedimentary sequences, the AMS axes can trace palaeocurrent directions, depositional shear, or post\u2011depositional tectonic strain.  \n3. **Rapid field mapping** \u2013 AMS can be measured in the field with portable instruments, enabling large\u2011scale mapping of sedimentary fabrics or tectonic fabrics without laboratory preparation.\n\nIn short, AMS is a powerful proxy for reconstructing sediment transport, depositional environments, and tectonic deformation patterns.\n\n---\n\n**Key aspect of interpreting AMS data**\n\nThe *interpretation* of AMS is not straightforward; it hinges on several critical factors:\n\n| Aspect | Why it matters |\n|--------|----------------|\n| **Magnetic mineralogy & grain size** | The AMS tensor reflects the orientation of magnetic grains. If the sample contains a mix of minerals (e.g., magnetite + hematite) or a wide grain\u2011size distribution, the tensor may be a composite of different fabrics. |\n| **Demagnetization history** | Low\u2011field AMS measures the *remanent* susceptibility of the sample. Post\u2011depositional remagnetization or diagenetic overprinting can alter the AMS axes. |\n| **Sampling geometry & density** | AMS is a statistical measure. Sparse or uneven sampling can bias the tensor. Adequate sample spacing and orientation are essential. |\n| **Geological context** | The AMS axes must be interpreted relative to known structural or depositional features. For example, in a fault\u2011filled basin, the AMS axes may reflect fault\u2011induced strain rather than sedimentary flow. |\n| **Principal\u2011axis ratios (K, T, R)** | The shape of the susceptibility ellipsoid (e.g., K\u202f=\u202f\u03c7\u2081/\u03c7\u2083, T\u202f=\u202f\u03c7\u2082/\u03c7\u2083) indicates the strength of anisotropy. Weak anisotropy (K\u202f\u2248\u202f1) may be dominated by random grain orientations, whereas strong anisotropy (K\u202f>\u202f2) suggests a well\u2011aligned fabric. |\n\n**Bottom line:** AMS is a *proxy* for fabric orientation, but its interpretation requires careful consideration of mineralogy, grain size, sampling strategy, and the geological setting. Only by integrating AMS with other sedimentological, structural, or geochemical data can robust conclusions about depositional or tectonic processes be drawn.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:20:42.318822828Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7072747904,
+        "load_duration": 278823947,
+        "prompt_eval_count": 1338,
+        "prompt_eval_duration": 325701870,
+        "eval_count": 862,
+        "eval_duration": 5869858758,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--c4746c3f-1e6a-48bf-b9c3-73bb8171cfa8-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1338,
+        "output_tokens": 862,
+        "total_tokens": 2200
+      }
+    }
+  ],
+  "id": "Q05",
+  "condition": "no_rag",
+  "question": "What is the primary value of low field anisotropy of magnetic susceptibility (AMS) measurements in geological studies, and what is a key aspect of interpreting these measurements?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

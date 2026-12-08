@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**WMM\u20112020 Gauss Coefficients**\n\n| Set | What it is | What it represents | Units |\n|-----|------------|--------------------|-------|\n| **Main\u2011field coefficients** (often written \\(g_{n,m}\\) and \\(h_{n,m}\\) or \\(a_{n,m}\\) and \\(b_{n,m}\\)) | The spherical\u2011harmonic coefficients that define the static (time\u2011independent) part of the Earth\u2019s magnetic field at the reference epoch (2020.0). | The spatial distribution of the magnetic field at the Earth\u2019s surface (and above) \u2013 i.e., the field that a compass would read at that epoch. | **nanotesla (nT)** |\n| **Secular\u2011variation coefficients** (often written \\(\\dot{g}_{n,m}\\) and \\(\\dot{h}_{n,m}\\) or \\(\\dot{a}_{n,m}\\) and \\(\\dot{b}_{n,m}\\)) | The time\u2011derivatives of the main\u2011field coefficients, giving the rate at which each coefficient changes per year. | The expected change in the magnetic field over time \u2013 the \u201cdrift\u201d that must be applied to the main field to predict the field at a future date. | **nanotesla per year (nT\u202fyr\u207b\u00b9)** |\n\nThese two sets are the only Gauss\u2011coefficient tables supplied in the WMM\u20112020 report. The main\u2011field coefficients are used to compute the field at any epoch, while the secular\u2011variation coefficients are added (multiplied by the time offset from the reference epoch) to update the field for future dates.",
+  "messages": [
+    {
+      "content": "According to the WMM2020 report, what are the two sets of Gauss coefficients provided by the World Magnetic Model, what do they represent, and in what units are they expressed?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "1cf69f4e-7cc3-4acd-a6fa-1cc5e395e069",
+      "example": false
+    },
+    {
+      "content": "**WMM\u20112020 Gauss Coefficients**\n\n| Set | What it is | What it represents | Units |\n|-----|------------|--------------------|-------|\n| **Main\u2011field coefficients** (often written \\(g_{n,m}\\) and \\(h_{n,m}\\) or \\(a_{n,m}\\) and \\(b_{n,m}\\)) | The spherical\u2011harmonic coefficients that define the static (time\u2011independent) part of the Earth\u2019s magnetic field at the reference epoch (2020.0). | The spatial distribution of the magnetic field at the Earth\u2019s surface (and above) \u2013 i.e., the field that a compass would read at that epoch. | **nanotesla (nT)** |\n| **Secular\u2011variation coefficients** (often written \\(\\dot{g}_{n,m}\\) and \\(\\dot{h}_{n,m}\\) or \\(\\dot{a}_{n,m}\\) and \\(\\dot{b}_{n,m}\\)) | The time\u2011derivatives of the main\u2011field coefficients, giving the rate at which each coefficient changes per year. | The expected change in the magnetic field over time \u2013 the \u201cdrift\u201d that must be applied to the main field to predict the field at a future date. | **nanotesla per year (nT\u202fyr\u207b\u00b9)** |\n\nThese two sets are the only Gauss\u2011coefficient tables supplied in the WMM\u20112020 report. The main\u2011field coefficients are used to compute the field at any epoch, while the secular\u2011variation coefficients are added (multiplied by the time offset from the reference epoch) to update the field for future dates.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:21:04.378406302Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5491678988,
+        "load_duration": 281859560,
+        "prompt_eval_count": 1343,
+        "prompt_eval_duration": 325725199,
+        "eval_count": 652,
+        "eval_duration": 4431510622,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--6d7fea5f-dcfd-4bf8-9810-835e5e6231ac-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1343,
+        "output_tokens": 652,
+        "total_tokens": 1995
+      }
+    }
+  ],
+  "id": "Q07",
+  "condition": "no_rag",
+  "question": "According to the WMM2020 report, what are the two sets of Gauss coefficients provided by the World Magnetic Model, what do they represent, and in what units are they expressed?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

@@ -1,0 +1,110 @@
+{
+  "calls": [
+    {
+      "id": "488ec59d-9023-441e-857f-de532c33f91a",
+      "name": "noaa_mag_api",
+      "args": {
+        "data_name": "totalintensity",
+        "start_time": "2025-02-29",
+        "end_time": "2025-02-29",
+        "location": "London"
+      },
+      "output": "Could not find totalintensity: Invalid date, location, or calculator response: day is out of range for month",
+      "success": false
+    }
+  ],
+  "final": "I\u2019m sorry, but **February\u202f29,\u202f2025 does not exist**\u20142025 is not a leap year, so the month has only 28 days.  \n\nIf you\u2019d like the total magnetic field intensity for London on a nearby date, I can provide it for:\n\n- **February\u202f28,\u202f2025** (the last day of February), or  \n- **March\u202f1,\u202f2025** (the first day of March).\n\nJust let me know which date you prefer, and I\u2019ll fetch the data for you.",
+  "messages": [
+    {
+      "content": "Calculate total intensity in London on 2025-02-29.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "7c1534d2-1a1e-4910-aa26-d5c93e8231bf",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:54:00.346674347Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2177163017,
+        "load_duration": 275948987,
+        "prompt_eval_count": 1258,
+        "prompt_eval_duration": 31357625,
+        "eval_count": 250,
+        "eval_duration": 1683169571,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--7b493479-2e9f-44e0-968f-4327bbb5b1cb-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "noaa_mag_api",
+          "args": {
+            "data_name": "totalintensity",
+            "start_time": "2025-02-29",
+            "end_time": "2025-02-29",
+            "location": "London"
+          },
+          "id": "488ec59d-9023-441e-857f-de532c33f91a",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1258,
+        "output_tokens": 250,
+        "total_tokens": 1508
+      }
+    },
+    {
+      "content": "Could not find totalintensity: Invalid date, location, or calculator response: day is out of range for month",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "noaa_mag_api",
+      "id": "6a069658-cc38-4815-9a98-64261a9a7ff9",
+      "tool_call_id": "488ec59d-9023-441e-857f-de532c33f91a",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "I\u2019m sorry, but **February\u202f29,\u202f2025 does not exist**\u20142025 is not a leap year, so the month has only 28 days.  \n\nIf you\u2019d like the total magnetic field intensity for London on a nearby date, I can provide it for:\n\n- **February\u202f28,\u202f2025** (the last day of February), or  \n- **March\u202f1,\u202f2025** (the first day of March).\n\nJust let me know which date you prefer, and I\u2019ll fetch the data for you.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:54:02.121987171Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1768337180,
+        "load_duration": 271064870,
+        "prompt_eval_count": 1338,
+        "prompt_eval_duration": 58216194,
+        "eval_count": 190,
+        "eval_duration": 1284451432,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--3284c6a3-5b9e-4148-af5b-8a4f2007a7ca-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1338,
+        "output_tokens": 190,
+        "total_tokens": 1528
+      }
+    }
+  ],
+  "id": "T20",
+  "condition": "tools_only",
+  "question": "Calculate total intensity in London on 2025-02-29."
+}

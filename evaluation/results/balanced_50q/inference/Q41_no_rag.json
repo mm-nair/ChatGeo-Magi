@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Magnetic moment of a current loop**\n\n| Symbol | Meaning | Units |\n|--------|---------|-------|\n| **\\(\\boldsymbol{\\mu}\\)** | Magnetic moment vector of the loop | A\u202f\u00b7\u202fm\u00b2 (ampere\u2011square\u2011metre) |\n| **\\(I\\)** | Current flowing in the loop | A (ampere) |\n| **\\(A\\)** | Area of the loop (scalar) | m\u00b2 |\n| **\\(\\hat{\\mathbf{n}}\\)** | Unit vector normal to the plane of the loop | \u2013 |\n\nThe magnetic moment is defined as\n\n\\[\n\\boxed{\\boldsymbol{\\mu}= I\\,A\\,\\hat{\\mathbf{n}}}\n\\]\n\n- **\\(A\\)** is the magnitude of the area enclosed by the loop.  \n- **\\(\\hat{\\mathbf{n}}\\)** is a unit vector perpendicular to the loop\u2019s plane.  \n- The direction of \\(\\boldsymbol{\\mu}\\) is given by the **right\u2011hand rule**.\n\n---\n\n### Direction rule (right\u2011hand rule)\n\n1. **Curl your fingers** in the direction of the conventional current (positive charge flow) around the loop.  \n2. **Point your thumb** in the direction that your fingers curl.  \n3. The thumb\u2019s direction is the direction of the magnetic moment vector \\(\\boldsymbol{\\mu}\\).\n\n> **Why the right\u2011hand rule?**  \n> The magnetic field produced by a current loop is analogous to the field of a bar magnet: the magnetic moment points from the south pole to the north pole of the equivalent dipole. The right\u2011hand rule ensures that the magnetic moment points from the loop\u2019s \u201csouth\u201d side to its \u201cnorth\u201d side, consistent with the Lorentz force law and the definition of magnetic dipole energy \\(U = -\\boldsymbol{\\mu}\\!\\cdot\\!\\mathbf{B}\\).\n\n---\n\n### Quick example\n\n- A circular loop of radius \\(r = 0.1\\)\u202fm carries a current \\(I = 5\\)\u202fA.  \n- Area \\(A = \\pi r^2 = 0.0314\\)\u202fm\u00b2.  \n- Magnetic moment magnitude: \\(\\mu = I A = 5 \\times 0.0314 = 0.157\\)\u202fA\u202fm\u00b2.  \n- If the loop lies in the \\(xy\\)-plane and the current flows counter\u2011clockwise when viewed from +\\(z\\), the magnetic moment points **along +\\(z\\)**.\n\n---\n\n**Summary**\n\n- **Definition:** \\(\\boldsymbol{\\mu} = I\\,A\\,\\hat{\\mathbf{n}}\\).  \n- **Direction:** Determined by the right\u2011hand rule (thumb points along \\(\\boldsymbol{\\mu}\\)).  \n- **Units:** A\u202f\u00b7\u202fm\u00b2.  \n\nThis vector fully characterizes the magnetic dipole behavior of a current loop in external magnetic fields.",
+  "messages": [
+    {
+      "content": "How is the magnetic moment of a current loop defined, and what rule determines its direction?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "9e428a10-6e7b-47b5-b10b-604107f3bb83",
+      "example": false
+    },
+    {
+      "content": "**Magnetic moment of a current loop**\n\n| Symbol | Meaning | Units |\n|--------|---------|-------|\n| **\\(\\boldsymbol{\\mu}\\)** | Magnetic moment vector of the loop | A\u202f\u00b7\u202fm\u00b2 (ampere\u2011square\u2011metre) |\n| **\\(I\\)** | Current flowing in the loop | A (ampere) |\n| **\\(A\\)** | Area of the loop (scalar) | m\u00b2 |\n| **\\(\\hat{\\mathbf{n}}\\)** | Unit vector normal to the plane of the loop | \u2013 |\n\nThe magnetic moment is defined as\n\n\\[\n\\boxed{\\boldsymbol{\\mu}= I\\,A\\,\\hat{\\mathbf{n}}}\n\\]\n\n- **\\(A\\)** is the magnitude of the area enclosed by the loop.  \n- **\\(\\hat{\\mathbf{n}}\\)** is a unit vector perpendicular to the loop\u2019s plane.  \n- The direction of \\(\\boldsymbol{\\mu}\\) is given by the **right\u2011hand rule**.\n\n---\n\n### Direction rule (right\u2011hand rule)\n\n1. **Curl your fingers** in the direction of the conventional current (positive charge flow) around the loop.  \n2. **Point your thumb** in the direction that your fingers curl.  \n3. The thumb\u2019s direction is the direction of the magnetic moment vector \\(\\boldsymbol{\\mu}\\).\n\n> **Why the right\u2011hand rule?**  \n> The magnetic field produced by a current loop is analogous to the field of a bar magnet: the magnetic moment points from the south pole to the north pole of the equivalent dipole. The right\u2011hand rule ensures that the magnetic moment points from the loop\u2019s \u201csouth\u201d side to its \u201cnorth\u201d side, consistent with the Lorentz force law and the definition of magnetic dipole energy \\(U = -\\boldsymbol{\\mu}\\!\\cdot\\!\\mathbf{B}\\).\n\n---\n\n### Quick example\n\n- A circular loop of radius \\(r = 0.1\\)\u202fm carries a current \\(I = 5\\)\u202fA.  \n- Area \\(A = \\pi r^2 = 0.0314\\)\u202fm\u00b2.  \n- Magnetic moment magnitude: \\(\\mu = I A = 5 \\times 0.0314 = 0.157\\)\u202fA\u202fm\u00b2.  \n- If the loop lies in the \\(xy\\)-plane and the current flows counter\u2011clockwise when viewed from +\\(z\\), the magnetic moment points **along +\\(z\\)**.\n\n---\n\n**Summary**\n\n- **Definition:** \\(\\boldsymbol{\\mu} = I\\,A\\,\\hat{\\mathbf{n}}\\).  \n- **Direction:** Determined by the right\u2011hand rule (thumb points along \\(\\boldsymbol{\\mu}\\)).  \n- **Units:** A\u202f\u00b7\u202fm\u00b2.  \n\nThis vector fully characterizes the magnetic dipole behavior of a current loop in external magnetic fields.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:32:28.886391238Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6668362398,
+        "load_duration": 284579528,
+        "prompt_eval_count": 1323,
+        "prompt_eval_duration": 318208990,
+        "eval_count": 810,
+        "eval_duration": 5500025209,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--9cea1e03-a90b-4da0-badd-3ce78c901a6c-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1323,
+        "output_tokens": 810,
+        "total_tokens": 2133
+      }
+    }
+  ],
+  "id": "Q41",
+  "condition": "no_rag",
+  "question": "How is the magnetic moment of a current loop defined, and what rule determines its direction?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

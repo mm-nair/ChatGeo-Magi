@@ -1,0 +1,46 @@
+{
+  "calls": [],
+  "final": "I\u2019m sorry, but the NOAA Magnetic Calculator APIs only provide magnetic field data up to the year\u202f2029 (using the World Magnetic Model). 2035 is outside that range, so I can\u2019t retrieve a reliable declination value for London in that year from the official NOAA service.\n\nIf you need a rough estimate for 2035, you could extrapolate from the latest WMM coefficients (2025\u20112029) or use a geomagnetic forecasting model, but that would be an approximation rather than an official NOAA value. Let me know if you\u2019d like help with that approach or anything else!",
+  "messages": [
+    {
+      "content": "Calculate declination in London in 2035.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "8c884649-0e05-4645-8010-418bac1c9fb7",
+      "example": false
+    },
+    {
+      "content": "I\u2019m sorry, but the NOAA Magnetic Calculator APIs only provide magnetic field data up to the year\u202f2029 (using the World Magnetic Model). 2035 is outside that range, so I can\u2019t retrieve a reliable declination value for London in that year from the official NOAA service.\n\nIf you need a rough estimate for 2035, you could extrapolate from the latest WMM coefficients (2025\u20112029) or use a geomagnetic forecasting model, but that would be an approximation rather than an official NOAA value. Let me know if you\u2019d like help with that approach or anything else!",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:53:51.791502185Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2302036095,
+        "load_duration": 275253524,
+        "prompt_eval_count": 1254,
+        "prompt_eval_duration": 28807860,
+        "eval_count": 267,
+        "eval_duration": 1800039578,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--7e16aba0-18f8-4eb8-af74-fd65735457bd-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1254,
+        "output_tokens": 267,
+        "total_tokens": 1521
+      }
+    }
+  ],
+  "id": "T18",
+  "condition": "tools_only",
+  "question": "Calculate declination in London in 2035."
+}

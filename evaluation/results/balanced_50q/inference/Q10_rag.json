@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "5cf75cd4-c971-4f0d-bd8f-5ec213ed37f7",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "BGS parent model parameterize core field regularization time dependence"
+      },
+      "output": "GMDL \n\u2022 Data density per unit area relative to the mean data density \nA final scaling was applied to these weights such that the sum of the total weights of observatory \ndata was approximately 10% of the sum of the total weights assigned to satellite data. \n \nMODEL DESCRIPTION \n \nThe BGS parent model co-estimates several field sources, and is parameterized as follows. \n\u2022 Core field: \no Spherical harmonic (SH) degree and order 15 \no Order 6 B-spline time dependence, with 6 month spaced knots from 2012.75 to \n2020.75 \no Regularized time integral of the 3rd time derivative of the radial magnetic field \nover the core-mantle boundary (CMB) \no R egularised 2nd time derivative of the radial magnetic field over the CMB, at the \nspline end knots \n\u2022 Large-scale crustal field correction: \no Static in time, described from SH degrees 16 to 30 \no Variation relative to the prior crustal field model used to correct data \n\u2022 Large-scale slowly varying external field: \no SH degree and order 1\n\nsmoothing applied to the core field by the regularisation. \n \nDERIVATION OF BGS MAI N FIELD AND SECULAR VARIATION \nCOEFFICIENTS FOR WMM 2020  \n \nThe BGS secular variation coefficients for 2020 to 2025 were taken to be the mean of the \ninstantaneous secular variation coefficients of the parent model, from 2018.5 to 2019.5 in \n0.1 year increments, inclusive. This period was chosen to be as up-to-date as possible given the \ndata used, while avoiding end-effects of the temporal B-spline parameterisation. These secular \nvariation coefficients were then used to calculate the BGS main field coefficients at 2020.0, by \npropagating the instantaneous main field coefficients of the parent model at 2019.5 forward in \ntime by six months.\n\n44 \n \n2.3. 2 BGS EXTENDED PARENT MODE L \n \nThe BGS estimates of the main field and secular variation coefficients for WMM2020 were \nderived from an extended parent model. This parent model includes smaller wavelength spatial \nfeatures, higher time derivatives of variations, and additional modelled contributions to Earth\u2019s \nobserved field. From this parent model, the large-scale internal field and its secular variation \ncould be more accurately extracted. The procedure for selecting, correcting and weighting data to \nproduce the parent model, parameterizing the model, and extracting the desired coefficients, is \ndescribed in the following sections. \n \nDATA SELECTION  \n \nTwo data sources were used to construct the parent model: (1) the ESA Swarm mission, and (2) \nthe ground observatory network. \n \nData were collected from available ground observatory locations for the period from 1st January \n2013 to 15th October 2019. The distribution of locations is shown Figure 5, and observatory\n\nThe idea of attempting to construct a smooth representation in time is\nan application of\u201cOccam\u2019s Razor,\u201dthat there should be no extra detail\nin the representation than that truly demanded by the data. This idea of\n\u201cregularization\u201d has been employed in the models ofTable T1 from\nthat of Bloxham (1987) onward. All the models minimize a combina-\ntion of norms on the core-mantle boundary (CMB) of the form:\nZ te\nts\nr\u00f0n1\u00de\nh ]\u00f0n2 \u00de\nt Br\nhi 2\ndO dt; (Eq. 5)\nwhere Br is the radial field on the CMB. The models produced by\nBloxham, Jackson and coworkers usen1 \u00bc 0 andn2 \u00bc 2 in one norm,\nand n1 \u00bc 1 and n2 \u00bc 0 (approximately) in a second norm; this is\nslightly different to that of the comprehensive models (see below).\nThe ufm1/ufm2 and gufm1 field models share a common aim,\nnamely to model the long-term secular variation at the core surface\nas accurately as possible. They were built using the B-spline basis with\nknots every 2.5 years, and from the largest datasets possible at the",
+      "success": true
+    }
+  ],
+  "final": "**BGS Parent Model \u2013 Core\u2011field parameterisation**\n\n| Aspect | Description |\n|--------|-------------|\n| **Spatial basis** | Spherical\u2011harmonic (SH) expansion truncated at **degree\u202f15** (order\u202f15). |\n| **Temporal basis** | **B\u2011splines of order\u202f6** (cubic\u2011spline family) with knots every **6\u202fmonths** from **2012.75\u202fyr** to **2020.75\u202fyr**. |\n| **Core\u2011field coefficients** | The SH coefficients \\(g_{n}^{m}(t),\\,h_{n}^{m}(t)\\) are expressed as linear combinations of the B\u2011spline basis functions. |\n| **Regularisation of time dependence** | 1. **Integral of the third time derivative** of the radial field at the core\u2011mantle boundary (CMB) is penalised \u2013 this keeps the *third derivative* of the field smooth over time.  <br>2. **Second time derivative** of the radial field at the *spline end knots* is also regularised \u2013 this damps rapid changes at the start and end of the time window.  <br>3. A **smoothing penalty** is applied to the core field itself (see the \u201csmoothing applied to the core field by the regularisation\u201d note in the document). |\n\n**Key points**\n\n* The model co\u2011estimates the core field together with a static large\u2011scale crustal correction (SH\u202f16\u201330) and a slowly varying external field (SH\u202f1).  \n* The temporal regularisation is designed to enforce a physically plausible, smoothly varying secular\u2011variation field while still allowing the data to dictate the main features.  \n* The B\u2011spline order\u202f6 provides enough flexibility to capture secular\u2011variation trends without over\u2011fitting short\u2011term noise.  \n\n**Citation**\n\n> \u201cThe BGS parent model co\u2011estimates several field sources, and is parameterized as follows. \u2022 Core field: spherical harmonic (SH) degree and order\u202f15; order\u202f6 B\u2011spline time dependence, with 6\u202fmonth spaced knots from 2012.75 to 2020.75; regularized time integral of the 3rd time derivative of the radial magnetic field over the core\u2011mantle boundary (CMB); regularised 2nd time derivative of the radial magnetic field over the CMB, at the spline end knots.\u201d (BGS parent model documentation)",
+  "messages": [
+    {
+      "content": "How does the BGS parent model parameterize the core field and what regularization is applied to its time dependence?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "7b6a6262-e3e4-4fae-bc75-d8e89b343acb",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:22:05.553439486Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 9285868018,
+        "load_duration": 271456075,
+        "prompt_eval_count": 1370,
+        "prompt_eval_duration": 318320435,
+        "eval_count": 1158,
+        "eval_duration": 7896518433,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--60f80840-ccb2-47b3-ac16-c8d8a8edda02-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "BGS parent model parameterize core field regularization time dependence"
+          },
+          "id": "5cf75cd4-c971-4f0d-bd8f-5ec213ed37f7",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1370,
+        "output_tokens": 1158,
+        "total_tokens": 2528
+      }
+    },
+    {
+      "content": "GMDL \n\u2022 Data density per unit area relative to the mean data density \nA final scaling was applied to these weights such that the sum of the total weights of observatory \ndata was approximately 10% of the sum of the total weights assigned to satellite data. \n \nMODEL DESCRIPTION \n \nThe BGS parent model co-estimates several field sources, and is parameterized as follows. \n\u2022 Core field: \no Spherical harmonic (SH) degree and order 15 \no Order 6 B-spline time dependence, with 6 month spaced knots from 2012.75 to \n2020.75 \no Regularized time integral of the 3rd time derivative of the radial magnetic field \nover the core-mantle boundary (CMB) \no R egularised 2nd time derivative of the radial magnetic field over the CMB, at the \nspline end knots \n\u2022 Large-scale crustal field correction: \no Static in time, described from SH degrees 16 to 30 \no Variation relative to the prior crustal field model used to correct data \n\u2022 Large-scale slowly varying external field: \no SH degree and order 1\n\nsmoothing applied to the core field by the regularisation. \n \nDERIVATION OF BGS MAI N FIELD AND SECULAR VARIATION \nCOEFFICIENTS FOR WMM 2020  \n \nThe BGS secular variation coefficients for 2020 to 2025 were taken to be the mean of the \ninstantaneous secular variation coefficients of the parent model, from 2018.5 to 2019.5 in \n0.1 year increments, inclusive. This period was chosen to be as up-to-date as possible given the \ndata used, while avoiding end-effects of the temporal B-spline parameterisation. These secular \nvariation coefficients were then used to calculate the BGS main field coefficients at 2020.0, by \npropagating the instantaneous main field coefficients of the parent model at 2019.5 forward in \ntime by six months.\n\n44 \n \n2.3. 2 BGS EXTENDED PARENT MODE L \n \nThe BGS estimates of the main field and secular variation coefficients for WMM2020 were \nderived from an extended parent model. This parent model includes smaller wavelength spatial \nfeatures, higher time derivatives of variations, and additional modelled contributions to Earth\u2019s \nobserved field. From this parent model, the large-scale internal field and its secular variation \ncould be more accurately extracted. The procedure for selecting, correcting and weighting data to \nproduce the parent model, parameterizing the model, and extracting the desired coefficients, is \ndescribed in the following sections. \n \nDATA SELECTION  \n \nTwo data sources were used to construct the parent model: (1) the ESA Swarm mission, and (2) \nthe ground observatory network. \n \nData were collected from available ground observatory locations for the period from 1st January \n2013 to 15th October 2019. The distribution of locations is shown Figure 5, and observatory\n\nThe idea of attempting to construct a smooth representation in time is\nan application of\u201cOccam\u2019s Razor,\u201dthat there should be no extra detail\nin the representation than that truly demanded by the data. This idea of\n\u201cregularization\u201d has been employed in the models ofTable T1 from\nthat of Bloxham (1987) onward. All the models minimize a combina-\ntion of norms on the core-mantle boundary (CMB) of the form:\nZ te\nts\nr\u00f0n1\u00de\nh ]\u00f0n2 \u00de\nt Br\nhi 2\ndO dt; (Eq. 5)\nwhere Br is the radial field on the CMB. The models produced by\nBloxham, Jackson and coworkers usen1 \u00bc 0 andn2 \u00bc 2 in one norm,\nand n1 \u00bc 1 and n2 \u00bc 0 (approximately) in a second norm; this is\nslightly different to that of the comprehensive models (see below).\nThe ufm1/ufm2 and gufm1 field models share a common aim,\nnamely to model the long-term secular variation at the core surface\nas accurately as possible. They were built using the B-spline basis with\nknots every 2.5 years, and from the largest datasets possible at the",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "f4432000-cd45-4eca-a120-7c1d4298cbd6",
+      "tool_call_id": "5cf75cd4-c971-4f0d-bd8f-5ec213ed37f7",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**BGS Parent Model \u2013 Core\u2011field parameterisation**\n\n| Aspect | Description |\n|--------|-------------|\n| **Spatial basis** | Spherical\u2011harmonic (SH) expansion truncated at **degree\u202f15** (order\u202f15). |\n| **Temporal basis** | **B\u2011splines of order\u202f6** (cubic\u2011spline family) with knots every **6\u202fmonths** from **2012.75\u202fyr** to **2020.75\u202fyr**. |\n| **Core\u2011field coefficients** | The SH coefficients \\(g_{n}^{m}(t),\\,h_{n}^{m}(t)\\) are expressed as linear combinations of the B\u2011spline basis functions. |\n| **Regularisation of time dependence** | 1. **Integral of the third time derivative** of the radial field at the core\u2011mantle boundary (CMB) is penalised \u2013 this keeps the *third derivative* of the field smooth over time.  <br>2. **Second time derivative** of the radial field at the *spline end knots* is also regularised \u2013 this damps rapid changes at the start and end of the time window.  <br>3. A **smoothing penalty** is applied to the core field itself (see the \u201csmoothing applied to the core field by the regularisation\u201d note in the document). |\n\n**Key points**\n\n* The model co\u2011estimates the core field together with a static large\u2011scale crustal correction (SH\u202f16\u201330) and a slowly varying external field (SH\u202f1).  \n* The temporal regularisation is designed to enforce a physically plausible, smoothly varying secular\u2011variation field while still allowing the data to dictate the main features.  \n* The B\u2011spline order\u202f6 provides enough flexibility to capture secular\u2011variation trends without over\u2011fitting short\u2011term noise.  \n\n**Citation**\n\n> \u201cThe BGS parent model co\u2011estimates several field sources, and is parameterized as follows. \u2022 Core field: spherical harmonic (SH) degree and order\u202f15; order\u202f6 B\u2011spline time dependence, with 6\u202fmonth spaced knots from 2012.75 to 2020.75; regularized time integral of the 3rd time derivative of the radial magnetic field over the core\u2011mantle boundary (CMB); regularised 2nd time derivative of the radial magnetic field over the CMB, at the spline end knots.\u201d (BGS parent model documentation)",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:22:11.643300485Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6042194139,
+        "load_duration": 283307687,
+        "prompt_eval_count": 2318,
+        "prompt_eval_duration": 245712635,
+        "eval_count": 727,
+        "eval_duration": 4987212957,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--8f6e904e-2ff4-4e93-aca8-7bb14857dffd-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2318,
+        "output_tokens": 727,
+        "total_tokens": 3045
+      }
+    }
+  ],
+  "id": "Q10",
+  "condition": "rag",
+  "question": "How does the BGS parent model parameterize the core field and what regularization is applied to its time dependence?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

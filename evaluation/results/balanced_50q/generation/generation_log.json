@@ -1,0 +1,1472 @@
+[
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 632,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the difference between chemical convection and thermal convection in the context of fluid dynamics within the Earth?",
+      "answer": "Chemical convection refers to motions arising from spatial variations in density due to differences in chemical content (composition), while thermal convection refers to motions caused by spatial variations in temperature.",
+      "topic": "core field and geodynamo",
+      "supporting_chunk": "C4",
+      "supporting_quote": "“Chemical convection” refers to\nmotions which arise due to spatial variations in density arising from var-\niations in the chemical content of the fluid; an alternate and equivalent\nname is“compositional convection.”Similarly, motions which arise due\nto spatial variations in temperature are called“thermal convection.”"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 1903,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the primary source of the magnetotelluric (MT) signal below and above 1 Hz, and how is the remote reference technique used to improve data quality in MT surveys?",
+      "answer": "Below 1 Hz, the MT source is due to currents in the magnetosphere, while above 1 Hz it originates from worldwide lightning; the remote reference technique improves data quality by using simultaneous measurements at multiple sites to remove bias and cultural noise.",
+      "topic": "ionospheric and magnetospheric effects",
+      "supporting_chunk": "C4",
+      "supporting_quote": "The MT source\nbelow 1 Hz is due to currents in the magnetosphere and above that\nfrom worldwide lightning. At about 1 Hz the natural signal strength\nis low, but schemes have been developed to compensate. The remote\nreference technique makes use of the simultaneous measurements of\nthe field at multiple sites to removes bias and cultural noise."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 3174,
+    "candidate": {
+      "status": "ok",
+      "question": "What are two major ways in which the geomagnetic field is utilized to study processes in the Earth and its environment, as highlighted by IAGA science?",
+      "answer": "According to IAGA science, the geomagnetic field is utilized through modern-day observatories that record rapid variations during magnetic storms caused by solar wind-magnetosphere interactions, and through the study of paleomagnetic imprints in rocks that provide records of geodynamic changes on geological timescales.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C5",
+      "supporting_quote": "Modern-day observatories record rapid variations during magnetic\nstorms caused by the interaction of the solar wind with the magneto-\nsphere; the imprinting of the paleomagnetic field in rocks provides\nrecords of geodynamic changes on geological timescales."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 4446,
+    "candidate": {
+      "status": "ok",
+      "question": "What are two key research directions proposed to improve the understanding and interpretation of chemical remanent magnetization (CRM) in paleomagnetic studies?",
+      "answer": "Two key research directions proposed are conducting controlled field and laboratory CRM experiments to recognize the varied geochemical environments that produce different magnetic minerals and their associated CRMs, and determining the ranges of magnetic and mineralogical stabilities with respect to different demagnetization procedures for isolating different CRM components.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C5",
+      "supporting_quote": "This goal would be\nadvanced by conducting controlled field and laboratory CRM experi-\nments to (1) recognize the varied geochemical environments that\nproduce different magnetic minerals and their associated CRMs;\n(2) determine the ranges of magnetic and mineralogical stabilities\nwith respect to different demagnetization procedures and for isolating\ndifferent CRM components;"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 5717,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the characteristic relationship between geomagnetic excursions and field intensity as observed in sedimentary records over the past 800,000 years, and how are these excursions reflected in cosmogenic radionuclide production rates?",
+      "answer": "Sedimentary records show that geomagnetic excursions over the past 800,000 years are commonly associated with intervals of very low field intensity, often less than 50% of the present-day value, and these intervals correspond to peaks in cosmogenic radionuclide production rates such as 10Be and 36Cl.",
+      "topic": "geomagnetic reversals and excursions",
+      "supporting_chunk": "C4",
+      "supporting_quote": "Several of the sedimentary records listed above suggest that excursions are\nassociated with a reduction in field strength to less than 50% of its present\nday value, but are not always associated with a directional change.\nThese intervals of weak geomagnetic field intensity are partly\nresponsible for peaks in radionuclide production rates. Peaks in10Be\nand 36Cl concentration interpreted as the Mono Lake Event and the\nLaschamp Event have been observed in the Vostok, Dome C, Byrd,\nCamp Century, and GRIP ice cores"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 6988,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the primary value of low field anisotropy of magnetic susceptibility (AMS) measurements in geological studies, and what is a key aspect of interpreting these measurements?",
+      "answer": "The primary value of low field anisotropy of magnetic susceptibility (AMS) measurements in geological studies is as a petrofabric indicator, and a key aspect of interpreting these measurements involves determining the orientation of the principal susceptibilities.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C5",
+      "supporting_quote": "One of the main interests in the determination of the low field\nanisotropy of magnetic susceptibility (AMS) is its value as a petrofab-\nric indicator. An important part of the interpretation of AMS measure-\nments in this context involves the orientation of the principal\nsusceptibilities."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 208,
+    "candidate": {
+      "status": "ok",
+      "question": "How does the anelastic approximation (AA) generalize to convection in multicomponent fluids such as the Earth's core, and what role do compositional differences play in this context?",
+      "answer": "The anelastic approximation generalizes to convection in multicomponent fluids by introducing the mass fraction of the light component, which is nearly homogenized by convection, and by replacing the thermal buoyancy force with a compositional buoyancy force characterized by the co-density. Compositional differences create buoyancy forces, so the buoyancy term is replaced by Cg, where C is the co-density reflecting both thermal and compositional contributions.",
+      "topic": "core field and geodynamo",
+      "supporting_chunk": "C5",
+      "supporting_quote": "The AA generalizes easily to convection in multicomponent fluids, such as the binary alloy often used to describe the dynamics of Earth ’s core. As for S , the mass fraction xð¼ xa þ x c Þ of the light component of the alloy is almost homogenized by convection when S is, so that Hxa ¼ 0 supplements (Eq. 48). Compositional differences create buoyancy forces, so that /C0 aS Sc g in (Eq. 57) is replaced by Cg , where C ¼/C0 aS Sc /C0 ax x c is the co-density..."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Encyclopedia_of_Geomagnetism.pdf",
+    "window_start": 1480,
+    "candidate": {
+      "status": "ok",
+      "question": "What physical property of the Sun enables the magnetic fields to be carried along with the convective motions, and how does this relate to the presence of electric fields in the moving gas?",
+      "answer": "The Sun's highly ionized and electrically conductive gaseous state enables its magnetic fields to be carried along with the convective motions; as a result, there can be no significant electric fields in the frame of reference of the moving gas, causing the magnetic fields to be 'caught up' and transported by the swirling gases.",
+      "topic": "core field and geodynamo",
+      "supporting_chunk": "C6",
+      "supporting_quote": "the Sun is entirely gaseous, and the gas is highly\nionized and an excellent conductor of electricity. Even the thin partially\nionized layer at the photosphere makes a fairly good conductor, given the\n100-km thickness of the layer. Hence there can be no significant electric\nfields in the frame of reference of the moving gas, from which it follows\nthat the magnetic fields are caught up in the swirling gases and carried\nbodily with them."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "WMM2020_Report.pdf",
+    "window_start": 26,
+    "candidate": {
+      "status": "ok",
+      "question": "According to the WMM2020 report, what are the two sets of Gauss coefficients provided by the World Magnetic Model, what do they represent, and in what units are they expressed?",
+      "answer": "According to the WMM2020 report, the World Magnetic Model provides two sets of Gauss coefficients to degree and order N=12: one set represents a spherical harmonic main field model for 2020.0 in units of nanotesla (nT), and the other set provides a predictive secular variation model for 2020.0 to 2025.0 in units of nT/year.",
+      "topic": "World Magnetic Model",
+      "supporting_chunk": "C2",
+      "supporting_quote": "WMM2020 comprises two sets of Gauss coefficients to degree and order N=12. One set provides a spherical harmonic main field model for 2020.0 in units of nT, the other set provides a predictive secular variation model for the period 2020.0 to 2025.0 in units of nT/year."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "WMM2020_Report.pdf",
+    "window_start": 84,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the purpose of the matrix R in the linear instrument model used for Swarm satellite magnetometer calibration, and how are its calibration parameters determined?",
+      "answer": "The matrix R in the linear instrument model rotates from the star tracker reference frame into the vector magnetometer frame, and its three calibration parameters (rotation angles) are determined by exploiting the conditions div(B) = 0 and curl(B) = 0 (outside auroral regions), allowing separation of misalignments from genuine magnetic fields via least-squares inversion.",
+      "topic": "satellite magnetic missions",
+      "supporting_chunk": "C4",
+      "supporting_quote": "The calibration parameters of the matrix R, namely the three rotation angles between the magnetometer and star tracker reference systems, are determined in a final, independent step. To determine these angles, one makes use of the fact that div(B) is zero, and chooses measurements outside of the auroral current regions, where curl(B) is also zero. Under these circumstances, the effect of misalignments of the star tracker and vector magnetometer reference system can be separated cleanly from genuine magnetic fields, and the three calibration parameters of the matrix R can be determined by a least-squares inversion."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "WMM2020_Report.pdf",
+    "window_start": 142,
+    "candidate": {
+      "status": "ok",
+      "question": "According to the WMM2020 report, what were the main reasons for the large grid variation errors observed in the WMM2015v1 model at the end of the 2015-2020 interval, and how did these errors influence subsequent model updates?",
+      "answer": "According to the WMM2020 report, the large grid variation errors in WMM2015v1 at the end of the 2015-2020 interval were due to the fast drift of the north magnetic dip pole and the occurrence of a geomagnetic jerk at the beginning of that cycle; these errors prompted the development and release of the WMM2015v2 out-of-cycle update, which significantly reduced the errors.",
+      "topic": "World Magnetic Model",
+      "supporting_chunk": "C2",
+      "supporting_quote": "These errors were related to the fast drift of the north magnetic dip pole during the 2015-2020 \ncycle, and the occurrence of a geomagnetic jerk at the beginning of that cycle. ... The detection of large grid variation \nerrors as part of the regular performance assessment of WMM2015v1 prompted the development \nand release of the WMM2015v2 out-of-cycle update."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "WMM2020_Report.pdf",
+    "window_start": 200,
+    "candidate": {
+      "status": "ok",
+      "question": "In the context of geomagnetic field analysis, what does a positive annual change in the north component (X) indicate, and how is this represented on a North Polar Stereographic Projection map?",
+      "answer": "A positive annual change in the north component (X) indicates an increase in the magnetic field strength toward the north, and on a North Polar Stereographic Projection map, this is represented by red contours.",
+      "topic": "secular variation and pole motion",
+      "supporting_chunk": "C3",
+      "supporting_quote": "Annual change north component (X). Contour interval is 5 nT / year, red contours positive (north) change; blue negative (south) change; green zero change. North Polar Region. Polar Stereographic Projection."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "WMM2020_Report.pdf",
+    "window_start": 6,
+    "candidate": {
+      "status": "skip",
+      "question": "",
+      "answer": "",
+      "topic": "",
+      "supporting_chunk": "",
+      "supporting_quote": ""
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "skipped_by_generator"
+  },
+  {
+    "document": "WMM2020_Report.pdf",
+    "window_start": 64,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the purpose of the WMM online calculators, and what flexibility do they offer users regarding the computation of magnetic field values?",
+      "answer": "The WMM online calculators allow users to compute values of the magnetic field at any point within the spatial domain of validity of the model and at any time between the model release and 2025.0, offering various input and output formats as well as web-based APIs.",
+      "topic": "World Magnetic Model",
+      "supporting_chunk": "C2",
+      "supporting_quote": "WMM online calculators allow users to compute values of the magnetic field at any point within the spatial domain of validity of the model, and at any time between the model release and 2025.0. Various input and output formats are available, as well as web-based application programming interfaces (API)."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "WMM2020_Report.pdf",
+    "window_start": 123,
+    "candidate": {
+      "status": "ok",
+      "question": "How does the BGS parent model parameterize the core field and what regularization is applied to its time dependence?",
+      "answer": "The BGS parent model parameterizes the core field using spherical harmonics up to degree and order 15, with order 6 B-spline time dependence (knots spaced every 6 months from 2012.75 to 2020.75), and applies regularization to the time integral of the third time derivative and the second time derivative (at spline end knots) of the radial magnetic field over the core-mantle boundary.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C4",
+      "supporting_quote": "Core field: \no Spherical harmonic (SH) degree and order 15 \no Order 6 B-spline time dependence, with 6 month spaced knots from 2012.75 to \n2020.75 \no Regularized time integral of the 3rd time derivative of the radial magnetic field \nover the core-mantle boundary (CMB) \no R egularised 2nd time derivative of the radial magnetic field over the CMB, at the \nspline end knots"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_2020_ipgp.pdf",
+    "window_start": 23,
+    "candidate": {
+      "status": "ok",
+      "question": "According to Helmholtz's theorem, how can a continuously differentiable vector field in three-dimensional space be uniquely determined, and what are the two types of sources that generate such a field?",
+      "answer": "Helmholtz's theorem states that a continuously differentiable vector field in three-dimensional space is uniquely determined by its divergence, its curl, and any jump discontinuities, provided it approaches zero at infinity; the two types of sources that generate the field are its divergence and its curl.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C3",
+      "supporting_quote": "A vector ﬁeld F in R3 which is continuously differentiable (except for\njump discontinuities across certain surfaces) is uniquely determined by its divergence, its curl and jump discontinuities if\nit approaches 0 at inﬁnity. The ﬁeld can be written as the sum of two parts\nF = −∇V + ∇×A (4)\n... the ﬁeld F is generated by two kinds of sources: one is the divergence of F, the\nother its curl."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "geomag_2020_ipgp.pdf",
+    "window_start": 77,
+    "candidate": {
+      "status": "ok",
+      "question": "In the context of geomagnetic field modeling, what is the physical interpretation of the penalty functional E = ∫_{r>a} |B|^2 d^3r, and how does it relate to the energy stored in the magnetic field?",
+      "answer": "The penalty functional E = ∫_{r>a} |B|^2 d^3r represents the total energy stored in the magnetic field outside a sphere of radius a, since |B(r)|^2/2μ₀ is the energy density of the magnetic field at position r, making E/2μ₀ the total magnetic energy outside the sphere.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C5",
+      "supporting_quote": "One candidate penalty function is\nE =\n∫\nr>a\n|B|2d3r. (70)\nSince |B(r)|2/2µ0 is the energy density of the magnetic ﬁeld at r, E/2µ0 is the total energy stored in B outside the sphere\nof radius a."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_2020_ipgp.pdf",
+    "window_start": 131,
+    "candidate": {
+      "status": "ok",
+      "question": "What does Alfvén's Theorem state about the behavior of magnetic field lines in a perfectly conducting fluid, and what is the implication for the relationship between the motion of the fluid and the magnetic field?",
+      "answer": "Alfvén's Theorem states that in a perfectly conducting material, magnetic lines of force are permanently attached to the material and move with it, implying that the motion of the fluid carries the magnetic field lines along, so they remain 'frozen' into the fluid.",
+      "topic": "core field and geodynamo",
+      "supporting_chunk": "C5",
+      "supporting_quote": "The theorem tells us that in perfectly conducting material the magnetic lines of force are permanently attached to the\nmaterial and move with it."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_2020_ipgp.pdf",
+    "window_start": 185,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the magnetic annihilator property in the context of induced crustal magnetization, and under what conditions does it result in no observable magnetic anomaly?",
+      "answer": "The magnetic annihilator property refers to the phenomenon where induced magnetization in a uniform shell (or series of shells) produces no observable magnetic anomaly outside the shell; this occurs when the magnetization is uniform or varies only with depth, so that lateral variability is absent.",
+      "topic": "crustal and lithospheric fields",
+      "supporting_chunk": "C3",
+      "supporting_quote": "The induced crustal magnetization from a uniform medium in a shell will produce no observable anomaly. You will easily see this generalizes to any series of shells, so χcan vary with depth, and the annihilator property persists."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "geomag_2020_ipgp.pdf",
+    "window_start": 5,
+    "candidate": {
+      "status": "ok",
+      "question": "What are the conventional field elements used to describe the Earth's magnetic field at a point on its surface, and how are declination and inclination defined in this context?",
+      "answer": "The Earth's magnetic field at a point is conventionally described by three elements: intensity (B = |B|), declination (D), and inclination (I). Declination is the azimuthal difference between magnetic north and geographic north (positive eastward), while inclination is the angle between the horizontal and the magnetic field direction, defined as positive downward.",
+      "topic": "field elements, units and coordinates",
+      "supporting_chunk": "C1",
+      "supporting_quote": "The difference in azimuth between magnetic\nnorth and true or geographic north is known as declination (positive eastward). The ﬁeld also has a vertical\ncontribution; the angle between the horizontal and the magnetic ﬁeld direction is known as the inclination\nand is by convention positive downward (see Figure 1.1). Three parameters are required to describe the\nmagnetic ﬁeld at any point on the surface of the Earth, and the conventional choices vary according to\nsubﬁelds of geomagnetism and paleomagnetism ."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_2020_ipgp.pdf",
+    "window_start": 59,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the Backus effect in geomagnetic field modeling, and how does it impact the accuracy of models based solely on total field intensity measurements?",
+      "answer": "The Backus effect refers to the insensitivity of geomagnetic field models based solely on total field intensity (|B|) measurements to errors perpendicular to the field direction, resulting in potentially large errors in the vector components even when the intensity is well modeled; this effect explains why models using only scalar data can predict similar intensities but differ by up to 2000 nT in vector components compared to models using vector data.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C6",
+      "supporting_quote": "Independent ﬁeld models using exclusively vector or scalar Magsat\ndata predict similar intensity at Earth’s surface, but show differences of up to 2000 nT in the vector components. This\nreﬂects the fact that optimization in the |B|model is insensitive to errors perpendicular to the ﬁeld, while the full vector is\nsensitive misﬁt in all directions. This perpendicular error effect is also referred to as the Backus effect."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 15,
+    "candidate": {
+      "status": "ok",
+      "question": "What are some specific scientific and technological applications associated with different period ranges of natural geomagnetic field fluctuations, particularly in the ranges from 0.25 seconds to 1 minute, 1 minute to 24 hours, and 1 day to 1 year?",
+      "answer": "Applications of geomagnetic field fluctuations include Earth crust exploration and detection of conductivity anomalies (0.25 seconds to 1 minute), studies of magnetospheric deformation, ionospheric currents, and impacts on satellites and power grids (1 minute to 24 hours), and investigations of core fluid motions, solar activity, and the creation of main-field magnetic navigation charts (1 day to 1 year).",
+      "topic": "geomagnetic storms and space weather",
+      "supporting_chunk": "C2",
+      "supporting_quote": "Each period range of natural geomagnetic field fluctuations is applicable to specific areas of study. For example, consider these: \n1. From 0.25 seconds to 1 minute: Earth crust explo­ration, detection of hidden conductivity anomalies, electric \npower transformer failures, hydromagnetic wave propaga­tion, and revelation of magnetospheric processes. \n2. From 1 minute to 24 hours: structure of magneto­spheric deformation and currents, thermospheric heating and \nwinds, ionospheric currents and tides, and conductivity char­acteristics of the Earth mantle and continental coastlines. \nGeomagnetic storms in this time scale affect a multitude of \nmanmade systems such as satellites, communication sys­tems, electric power grids, and long pipelines. \n3. From 1 day to 1 year: fluid motions within the \nEarth's core and at the core-mantle boundary, solar activity \nand solar sector changes, tropospheric weather changes, and"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 53,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the purpose of subtracting the International Geomagnetic Reference Field (IGRF) or Definitive Geomagnetic Reference Field (DGRF) from magnetic survey data when evaluating crustal magnetic irregularities?",
+      "answer": "Subtracting the IGRF or DGRF from magnetic survey data removes the contribution of the Earth's main field, allowing for proper evaluation and interpretation of magnetic irregularities caused by crustal deposits.",
+      "topic": "crustal and lithospheric fields",
+      "supporting_chunk": "C2",
+      "supporting_quote": "For proper evaluation of surface surveys for crustal magnetic irregularities, the contribution from the Earth's main field must be removed. Typically, the International Geomagnetic Reference Field or Definitive Geomagnetic Reference Field (IGRF and DGRF, prepared with field models designed by USGS and other national organiza­tions) representation of the main field in the study region is subtracted from the data set."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 91,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the primary reason that the IGRF and DGRF geomagnetic reference field models are typically tabulated only up to spherical harmonic degree and order 12, and what is the significance of higher-degree terms?",
+      "answer": "The IGRF and DGRF models are usually tabulated up to degree and order 12 because higher-degree polynomials begin to reflect Earth crustal anomalies, which are associated with small-scale geological features and whose field effects diminish rapidly with altitude.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C1",
+      "supporting_quote": "The global IGRF and DGRF (International and Defini­\ntive Geomagnetic Reference Fields) models are usually tab­\nulated to spherical harmonic analysis internal polynomial \ndegree and order 12 (although analyses are carried to higher \nlevels) because, at about that level, the higher polynomials \nbegin to reflect Earth crustal anomalies. Those anomalies of \nsmall size, less than about 100 km, generally have been cor­\nrelated with geological surface features. The field effects of \nthese anomalies disappear rapidly with altitude"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 129,
+    "candidate": {
+      "status": "ok",
+      "question": "What are two main limitations of relying solely on satellite magnetic field measurements for charting the Earth's magnetic field, as compared to surface observatories?",
+      "answer": "Two main limitations are that satellite fluxgate instruments are 100 times less sensitive than modern surface observatory systems, and the satellite's position above the current-carrying ionosphere causes the computed internal and external field parts to place ionospheric currents interior to the satellite, degrading main-field determination.",
+      "topic": "satellite magnetic missions",
+      "supporting_chunk": "C4",
+      "supporting_quote": "Satellite observations that encompass the full Earth have the great advantage of a global coverage unmatched by surface observatories; however, several drawbacks limit the prospect for total reliance on satellite measurements for charting of the Earth's magnetic field. Field values are dependent on position accuracy of the fast-moving space platform, and satellite fluxgate instruments are 100 times less sensitive than the modern surface observatory system."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": false,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": "Only the sensitivity limitation is supported; the ionospheric current placement issue is not mentioned in the evidence."
+    },
+    "decision": "rejected_by_validation"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 3,
+    "candidate": {
+      "status": "skip",
+      "question": "",
+      "answer": "",
+      "topic": "",
+      "supporting_chunk": "",
+      "supporting_quote": ""
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "skipped_by_generator"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 41,
+    "candidate": {
+      "status": "ok",
+      "question": "What are the main factors that determine the vulnerability of power grids to geomagnetically induced currents during geomagnetic storms?",
+      "answer": "The vulnerability of power grids to geomagnetically induced currents during geomagnetic storms depends on the proximity to regions of maximum auroral electrojet currents, the interconnection pattern of the power-grid system, and the regional geology, particularly the presence of high-resistance igneous rock.",
+      "topic": "geomagnetic storms and space weather",
+      "supporting_chunk": "C3",
+      "supporting_quote": "Power-grid vulnerability is dependent on the nearness to a region of maximum auroral electrojet currents, the interconnection pattern of the power-grid system, and the regional geology of high-resistance igneous rock."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 78,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the role of the ratio of internal to external spherical harmonic coefficients in determining the Earth's upper mantle conductivity, and how is this ratio used in the analysis?",
+      "answer": "The ratio of the internal to the external spherical harmonic coefficients, expressed in terms of phase and amplitude, is used to establish a transfer function that produces the conductivity profile from the spherical harmonic coefficients; for each coefficient, this allows the determination of the depth to a layer of given conductivity responsible for the induced field measurements.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C4",
+      "supporting_quote": "The method (Campbell, 1987) involves computation of the \nratio of the internal to the external components expressed \nin terms of phase and amplitude and the establishment of a \ntransfer function for producing the conductivity profile \nfrom the spherical harmonic coefficients. Then for each \nSHA coefficient the depth (d, in kilometerS) to a layer of \nconductivity (a, in siemens per meter) that could be \nresponsible for the induced field measurements is \nobtained."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 116,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the primary objective of present-day magnetic observatories regarding the measurement of the Earth's magnetic field, and what are the typical resolution and sampling rates achieved?",
+      "answer": "The primary objective of present-day magnetic observatories is the digital determination of the vector magnetic field with a resolution of about 0.1–0.01 gammas and an absolute value accuracy of about 2 gammas, typically sampled at a rate of one value every minute, with faster rates (every 0.1 seconds) for special rapid variation studies.",
+      "topic": "magnetic observatories and instrumentation",
+      "supporting_chunk": "C1",
+      "supporting_quote": "The present-day \nobjective for magnetic observatories is the digital determina­\ntion of the vector magnetic field to about 0.1-0.01 gammas \nresolution and about 2 gammas absolute value at a sampling \nrate of about one value every minute (and for special rapid \nvariation studies one value every 0.1 seconds)."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 28,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the primary cause of spacecraft circuitry failure during periods of high solar-terrestrial disturbance activity, and how does this influence satellite shielding design?",
+      "answer": "The primary cause of spacecraft circuitry failure during high solar-terrestrial disturbance activity is disturbance-time internal dielectric charging of satellite components and the resulting subsequent discharge; this influences satellite shielding design by making it a major weight-cost consideration, with shielding limited by projected lifetime considerations based on past geomagnetic storm data.",
+      "topic": "geomagnetic storms and space weather",
+      "supporting_chunk": "C4",
+      "supporting_quote": "Presently, it is thought that failure of spacecraft cir­cuitry is caused by disturbance-time internal dielectric \ncharging of satellite components and the resulting subse­\nquent discharge. Satellite shielding (a major weight-cost \nconsideration) is limited by projected lifetime considerations \nthat rely on the accurate interpretation of past solar-terres­\ntrial disturbance behavior extrapolated from geomagnetic \nstorm infOtmation provided by our observatories."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Geomagnetism_applications_Campbell.pdf",
+    "window_start": 66,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the primary objective of national geomagnetic programs conducting ship-towed magnetic surveys, and how do these surveys contribute to understanding the structure and evolution of the sea floor?",
+      "answer": "The primary objective of national geomagnetic programs conducting ship-towed magnetic surveys is the global establishment of the chronologies for sea-floor geomagnetic polarity changes, which enables understanding of the structure and evolution of the sea floor.",
+      "topic": "geomagnetic reversals and excursions",
+      "supporting_chunk": "C3",
+      "supporting_quote": "national geomagnetic programs for ship-towed magnetic surveys (fig. 12) have had as their objective the global establish­\nment of the chronologies for sea-floor geomagnetic polarity \nchanges so that the structure and evolution of the sea floor \ncan be understood."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "GeomagnetismTutorial_Reeve.pdf",
+    "window_start": 9,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the physical origin of the magnetic moment in materials, and how is the magnetic moment of a body determined from its internal structure?",
+      "answer": "The magnetic moment in materials originates from the motions of electric charges within them, such as rotation in orbits or spins about their axis, and the magnetic moment of a body is the vector sum of its internal moments.",
+      "topic": "core field and geodynamo",
+      "supporting_chunk": "C1",
+      "supporting_quote": "Theoretical and experimental studies have shown that the magnetic properties of materials result\nfrom the motions of electric charges within them, either rotation in orbits or spins about their\naxis. These motions constitute electric currents and thereby produce magnetic fields.\n... The magnetic moment of a body is the vector sum of\nits internal moments."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "GeomagnetismTutorial_Reeve.pdf",
+    "window_start": 34,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the physical mechanism by which moving seawater during events such as tsunamis generates secondary magnetic fields, and what factors determine the strength of this motional induction effect?",
+      "answer": "Moving electrically conducting seawater generates an electromotive force that induces electric fields, currents, and secondary magnetic fields; the strength of this motional induction effect is proportional to the ocean velocity and the strength of the vertical component of Earth's ambient magnetic field.",
+      "topic": "ionospheric and magnetospheric effects",
+      "supporting_chunk": "C1",
+      "supporting_quote": "As the electrically conducting seawater moves, it generates an electromotive force that induces electric fields, currents and secondary magnetic fields. This effect (motional induction) is proportional to the ocean velocity and strength of the vertical component of Earth’s ambient field."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "GeomagnetismTutorial_Reeve.pdf",
+    "window_start": 60,
+    "candidate": {
+      "status": "ok",
+      "question": "How is the planetary A-index (Ap-index) derived from the K-index, and why is it not a simple average of K-indices?",
+      "answer": "The planetary A-index (Ap-index) is derived by first converting the K-index at an observatory to a linear scale called the 'equivalent three hourly range' a-index, and then averaging eight such 'a' indices for the day; it is not a simple average of K-indices because the K-index is non-linear and quasi-logarithmic.",
+      "topic": "geomagnetic storms and space weather",
+      "supporting_chunk": "C6",
+      "supporting_quote": "The A-index indicates a daily average level for geomagnetic activity, but it is not a simple average of a set of K-indices because of the non-linear, quasi-logarithmic nature of the K-index. Instead, the K-index at an observatory is converted to a linear scale called the \"equivalent three hourly range\" a-index (with a lowercase “a”). The daily A-index is the average of eight \"a\" indices."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "GeomagnetismTutorial_Reeve.pdf",
+    "window_start": 85,
+    "candidate": {
+      "status": "ok",
+      "question": "What are two major deleterious effects of geomagnetic storms on technological systems, and what is the underlying physical mechanism responsible for these effects?",
+      "answer": "Two major deleterious effects of geomagnetic storms on technological systems are increased galvanic corrosion in metallic pipelines and voltage surges or blackouts in long-haul power transmission lines. The underlying physical mechanism is the induction of currents in long conductors by varying magnetic fields during geomagnetic storms.",
+      "topic": "geomagnetic storms and space weather",
+      "supporting_chunk": "C4",
+      "supporting_quote": "Varying magnetic fields can induce currents in long conductors. For example, currents induced in metallic pipelines can increase in the rate of galvanic corrosion. Currents induced in long-haul power transmission lines can result in voltage surges and blackouts as systems trip off line to protect themselves from the over-voltages and over-currents."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "GeomagnetismTutorial_Reeve.pdf",
+    "window_start": 1,
+    "candidate": {
+      "status": "ok",
+      "question": "What are the two fundamental magnetic quantities from which all other magnetic quantities are derived, and how are they physically interpreted in terms of their measurement or effect?",
+      "answer": "The two fundamental magnetic quantities are magnetic induction B (magnetic flux density), which measures the mechanical force experienced by a current-carrying conductor in a magnetic field, and magnetic field strength H (magnetizing force or intensity), which measures the ability of an electric current to produce magnetic induction at a given point.",
+      "topic": "field elements, units and coordinates",
+      "supporting_chunk": "C5",
+      "supporting_quote": "There are two basic magnetic quantities and one constant from which all other magnetic quantities are derived: [NBS]\n Magnetic induction, B (often called magnetic flux density). It measures the mechanical\nforce experienced by a current-carrying conductor in a magnetic field\n Magnetic field strength, H (often called magnetizing force, magnetizing field or magnetic\nintensity). It measures the ability of an electric current to produce magnetic induction at a\ngiven point"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap03.pdf",
+    "window_start": 13,
+    "candidate": {
+      "status": "ok",
+      "question": "How does the difference in internal demagnetizing factors between the long and short axes of an elongated single-domain (SD) ferromagnetic grain influence its magnetostatic energy and preferred direction of magnetization?",
+      "answer": "The difference in internal demagnetizing factors means that magnetization along the long axis results in much lower magnetostatic energy than magnetization perpendicular to it, so the grain energetically prefers to have its magnetization (js) aligned with the long axis.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C5",
+      "supporting_quote": "has much lower magnetostatic energy if magnetized along its length (Figure 3.3c) rather than perpendicular\nto its length (Figure 3.3d).  This is because the percentage of surface covered by magnetic charges is small\nwhen js  points along the long dimension of the grain (Figure 3.3c).  But magnetization perpendicular to the\nlong axis leads to a substantial surface charge (Figure 3.3d).  So the internal demagnetizing factor, N Dl ,\nalong the long axis is much less than the internal demagnetizing factor, N Dp , perpendicular to the long axis."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap03.pdf",
+    "window_start": 46,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the physical significance of the blocking temperature (T_B) in the context of thermoremanent magnetization (TRM) acquisition by single-domain ferromagnetic grains?",
+      "answer": "The blocking temperature (T_B) is the temperature below which a single-domain ferromagnetic grain's magnetic moment becomes stable against time decay, marking the transition from superparamagnetic to stable single-domain behavior; it is at this temperature that the action of the magnetic field produces TRM.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C4",
+      "supporting_quote": "magnetic moments of ferromagnetic\ngrains will be stable to time decay at or below the respective blocking temperatures,  T B , which are\ndistributed downward from the Curie temperature.  As temperature decreases through T B  of an indi-\nvidual SD grain, that grain experiences a dramatic increase in relaxation time, τ , and changes behavior\nfrom superparamagnetic to stable single domain.  It is the action of the magnetic field at the blocking\ntemperature that produces TRM."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap03.pdf",
+    "window_start": 79,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the characteristic alignment time (t₀) for a spherical ferromagnetic grain aligning with the geomagnetic field in water, and on which physical parameters does it depend according to the classic model of depositional detrital remanent magnetism?",
+      "answer": "The characteristic alignment time (t₀) for a spherical ferromagnetic grain aligning with the geomagnetic field in water is given by t₀ = η/(jH/6), where η is the viscosity of the fluid, j is the net magnetic moment per unit volume, and H is the magnetic field strength; notably, t₀ is independent of particle size.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C5",
+      "supporting_quote": "Now we proceed by realizing that the magnetic moment of the spherical particle is simply\nm = π  d 3 j\n6\n(3.38)\nwhere j is the net magnetic moment per unit volume.  Substituting this expression for m  back into Equation\n(3.37) yields t 0 , the characteristic alignment time:\nt jH0\n6= η\n(3.39)\nThis result shows that t 0  is independent of particle size, d ."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap03.pdf",
+    "window_start": 112,
+    "candidate": {
+      "status": "ok",
+      "question": "How does the temperature dependence of coercive force differ between single-domain magnetite and single-domain hematite, and what physical property dominates this dependence in each mineral?",
+      "answer": "For single-domain magnetite, the temperature dependence of coercive force is dominated by shape anisotropy and is given by h_c(T) = ΔN_D·js(T), whereas for single-domain hematite, coercivity is controlled by magnetocrystalline anisotropy with a more severe temperature dependence, given by h_c(T) = D·js^3(T).",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C2",
+      "supporting_quote": "For SD magnetite, a reasonable assertion is that coercivity is dominated by shape anisotropy and will be given by\nh c T() =Δ N D  js T() (3.50)\nwhere Δ N D is the difference in internal demagnetizing factor between short and long axes of the SD particle.\nFor SD hematite, coercivity is controlled by magnetocrystalline anisotropy that has more severe tempera-\nture dependence given by\nh c T() = D  js 3 T() (3.51)"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "geomag_chap03.pdf",
+    "window_start": 2,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the physical reason that the formation of magnetic domains in a ferromagnetic grain reduces its magnetostatic energy, and how does this affect the net magnetization of the grain?",
+      "answer": "The formation of magnetic domains reduces magnetostatic energy because it decreases the percent of the surface covered by magnetic charges and brings charges of opposite sign adjacent to each other; as a result, while the magnetization within each domain remains at saturation (js), the net magnetization of the entire grain becomes much less than js.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C4",
+      "supporting_quote": "Formation of magnetic domains  as shown in Figure 3.1b decreases magnetostatic energy because the\npercent of surface covered by magnetic charges is reduced and charges of opposite sign are adjacent\nrather than separated.  Internal to any individual domain, the magnetization is js , but the entire grain has net\nmagnetization, j << js ."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "01-03-Potemra_Geomag.pdf",
+    "window_start": 5,
+    "candidate": {
+      "status": "ok",
+      "question": "What are the main features of secular variation in the geomagnetic field that have been determined from historical and recent observations, including changes in the dipole moment, dipole orientation, and nondipole field behavior?",
+      "answer": "The main features of secular variation are: (1) a decrease in the dipole moment by 0.05% per year, possibly leading to polarity reversal in 1400–2000 years; (2) a westward precessional rotation of the dipole by 0.05° longitude per year; (3) a rotation of the dipole toward the geographic axis by 0.02° latitude per year; (4) a westward drift of the nondipole field by 0.2° longitude per year; and (5) growth and decay of nondipole features averaging about 10 nT per year.",
+      "topic": "secular variation and pole motion",
+      "supporting_chunk": "C6",
+      "supporting_quote": "The following five features of the secular varia­\ntion have been determined: 7 \n1. A decrease in the moment of the dipole field \nby 0.05070 per year, indicating that the present \ngeomagnetic field may reverse polarity 2000 \nyears from now. Preliminary analysis of Mag­\nsat data has revealed that this variation may \nbe more rapid than was suspected from previ­\nous observations, and that the field may re­\nverse polarity in only 1400 years; \n2. A westward precessional rotation of the di­\npole of 0.05 0 of longitude per year; \n3. A rotation of the dipole toward the geograph­\nic axis of 0.020 of latitude per year; \n4. A westward drift of the nondipole field of \n0.20 of longitude per year; \n5. Growth and decay of features of the nondi­\npole field with average changes of about \n10 nT per year."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "01-03-Potemra_Geomag.pdf",
+    "window_start": 22,
+    "candidate": {
+      "status": "ok",
+      "question": "What was the purpose of the Attitude Transfer System (ATS) on the Magsat satellite, and what optical technique did it employ to achieve this purpose?",
+      "answer": "The Attitude Transfer System (ATS) on Magsat was designed to measure the orientation of the vector sensors relative to the star cameras, using an optical technique involving mirrors attached to the vector sensor to make the necessary measurement.",
+      "topic": "satellite magnetic missions",
+      "supporting_chunk": "C3",
+      "supporting_quote": "A system was needed to measure the orientation of \nt he vector s ensors relative to the star cameras. This \ns ystem, the Attitude Transfer System (ATS), used \nan optical technique involving mirrors attached to \nthe vector sensor to make the necessary measure­"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "01-03-Potemra_Geomag.pdf",
+    "window_start": 38,
+    "candidate": {
+      "status": "ok",
+      "question": "What was the function of the scalar magnetometer on the Magsat satellite, and by what physical principle did it measure the Earth's magnetic field?",
+      "answer": "The scalar magnetometer on Magsat measured only the magnitude of the Earth's magnetic field by using optical pumping of atomic excitation states in cesium-133 gas.",
+      "topic": "satellite magnetic missions",
+      "supporting_chunk": "C5",
+      "supporting_quote": "The scalar magnetometer measured only the \nmagnitude of the field by optical pump­\ning of atomic excitation states in cesium-\n133 gas."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "01-03-Potemra_Geomag.pdf",
+    "window_start": 0,
+    "candidate": {
+      "status": "ok",
+      "question": "What was the significance of William Gilbert's 1600 treatise De Magnete for the scientific understanding of the Earth's magnetic field, and how did it influence navigation?",
+      "answer": "William Gilbert's 1600 treatise De Magnete was the first systematic and scientific study of the Earth's magnetic field, proclaiming that the Earth itself is a great magnet, and it was motivated by the need to improve navigation using the magnetic compass.",
+      "topic": "history of geomagnetism",
+      "supporting_chunk": "C2",
+      "supporting_quote": "The first systematic and scientific study of the \nearth's magnetic field was conducted by William \nGilbert, physician (later promoted to electrician) to \nQueen Elizabeth, who published in 1600 his procla­\nmation \"Magnus magnes ipse est globus ter­\nrestrius\" (the earth globe itself is a great magnet) \nin his De Magnete. 2 ... Gilbert's efforts may have been \ninspired by the need for Her Majesty's Navy to im­\nprove (if not understand) the principal means of \nnavigation - the magnetic compass."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "01-03-Potemra_Geomag.pdf",
+    "window_start": 16,
+    "candidate": {
+      "status": "ok",
+      "question": "What was the significance of the discovery made from the Orbiting Geophysical Observatory satellites in 1972 regarding the use of satellite data for studying the Earth's crust, and how did this influence subsequent satellite missions?",
+      "answer": "In 1972, scientists discovered from Orbiting Geophysical Observatory satellite data that useful information about the structure of the Earth's crust could be derived from satellite measurements—information that would be very difficult to detect in airplane survey data. This finding motivated the development of dedicated satellite missions like Magsat to study the Earth's crust and main magnetic field.",
+      "topic": "satellite magnetic missions",
+      "supporting_chunk": "C3",
+      "supporting_quote": "Thus it was \nsomewhat of a surprise when scientists discovered \nfrom the data of the Orbiting Geophysical Obser­\nvatory satellites in 1972 that useful information \nabout the structure of the earth's crust could be \nderived from satellite data - information that \nwould be very difficult to detect in airplane survey \ndata. Ideas for a satellite devoted to this objective \nwere discussed for a number of years, finally lead­"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "GEOMAGNETISM - A BRIEF HISTORICAL REVIEW.pdf",
+    "window_start": 2,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the physical mechanism by which geomagnetic storms cause a decrease in the Earth's magnetic field as observed by geomagnetic observatories, and what are two major technological systems affected by this process?",
+      "answer": "Geomagnetic storms cause a decrease in the Earth's magnetic field by allowing highly energetic charged particle flux to enter the magnetosphere, compressing magnetic field lines; these particles further penetrate the ionosphere, disrupting GPS communication and navigation systems of satellites and power grids on Earth.",
+      "topic": "geomagnetic storms and space weather",
+      "supporting_chunk": "C3",
+      "supporting_quote": "This decrease is caused by the highly energetic charged particle flux which enters the earth’s magnetosphere and compresses the magnetic field lines. These energetic charged particles penetrate still  further  into  the  earth’s  ionosphere  and  cause  severe  disruptions  in  the  GPS  communication  and navigation systems of the satellites and even disrupt the power grids on the earth."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "GEOMAGNETISM - A BRIEF HISTORICAL REVIEW.pdf",
+    "window_start": 12,
+    "candidate": {
+      "status": "ok",
+      "question": "Who first distinguished between geomagnetic quiet (calm) and magnetic disturbance (activity), and what term did Humboldt later coin for intense magnetic disturbances?",
+      "answer": "Graham first distinguished between geomagnetic quiet (calm) and magnetic disturbance (activity), and Humboldt later coined the term 'magnetic storm' for intense magnetic disturbances.",
+      "topic": "history of geomagnetism",
+      "supporting_chunk": "C2",
+      "supporting_quote": "Graham made the\nfirst disctinction between geomagnetic quiet or calm and magnetic disturbance ( or magnetic activity). When\na magnetic disturbance supposedly becomes intense, it is known as a magnetic storm – a brilliant word\ncoined by Humboldt."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "GEOMAGNETISM - A BRIEF HISTORICAL REVIEW.pdf",
+    "window_start": 22,
+    "candidate": {
+      "status": "ok",
+      "question": "What was the significance of the magnetic observatory established by Gauss in Göttingen for the measurement of the Earth's magnetic field?",
+      "answer": "The magnetic observatory established by Gauss in Göttingen was significant because it enabled the measurement of magnetic intensities in absolute units.",
+      "topic": "magnetic observatories and instrumentation",
+      "supporting_chunk": "C5",
+      "supporting_quote": "6. The Magnetic observatory established by Guass in Gottingen was much useful in the measurement of  the\nmagnetic intensities in absolute units."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Geomagnetism_history.pdf",
+    "window_start": 6,
+    "candidate": {
+      "status": "ok",
+      "question": "What are the omega and alpha effects in the context of the alpha-omega dynamo model for the Earth's core, and how do they contribute to the generation of a self-sustaining dynamo?",
+      "answer": "In the alpha-omega dynamo model, the omega effect is the conversion of a poloidal magnetic field to a toroidal one by the differential rotation of the conducting medium, while the alpha effect is the conversion of a toroidal field into a poloidal one by vertical convection and twisting due to the Coriolis force; together, these effects can generate a self-sustaining dynamo if the regenerated poloidal field sufficiently augments the original.",
+      "topic": "core field and geodynamo",
+      "supporting_chunk": "C3",
+      "supporting_quote": "He and H. Gellman in \n1954 calculated the action of an alpha-omega type dynamo. The \nomega effect is the conversion of a poloidal field to a toroidal one \nby the differential rotation of the conducting medium. The alpha \neffect, first discovered by Eugene N. Parker and developed by S. I. \nBraginski is the contrary conversion of a toroidal field into a \npoloidal one by the vertical convection of the medium together \nwith twisting due to Coriolis force. A self-sustaining dynamo will \noccur if the resulting poloidal field sufficiently augments the \noriginal poloidal field, as occurs in the homopolar generator."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Geomagnetism_history.pdf",
+    "window_start": 26,
+    "candidate": {
+      "status": "ok",
+      "question": "What was the significance of Arthur Schuster's application of Gauss's harmonic analysis technique to the study of diurnal variation in the geomagnetic field?",
+      "answer": "Arthur Schuster's use of Gauss's harmonic analysis technique demonstrated that the major part of the diurnal variation in the geomagnetic field originated outside the Earth, supporting the idea that external sources, rather than internal ones, were primarily responsible for this phenomenon.",
+      "topic": "ionospheric and magnetospheric effects",
+      "supporting_chunk": "C2",
+      "supporting_quote": "Soon after Stewart's suggestion Arthur Schuster showed, using Gauss's harmonic analysis technique, that the major part of the diurnal variation originated outside the Earth. This was implicit in Stewart's theory, in spite of the fact that the atmosphere was then considered to be an insulator; indeed little was known about the electrical properties of gases."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Geomagnetism_history.pdf",
+    "window_start": 45,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the significance of the ratio of vertical to horizontal magnetic field components in magnetotelluric studies, and what does it reveal about subsurface conductivity structure?",
+      "answer": "The ratio of vertical to horizontal magnetic field components serves as a measure of the lateral gradient of conductivity, revealing the presence of lateral inhomogeneities in subsurface conductivity structure.",
+      "topic": "crustal and lithospheric fields",
+      "supporting_chunk": "C4",
+      "supporting_quote": "According to theory, a uniform horizontal inducing field over a conductivity distribution depending on depth only (as was assumed by Cagniard) produces no vertical component. Thus the ratio of vertical to horizontal fields is a measure of the lateral gradient of conductivity."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Intro_Geomag_Campbell.pdf",
+    "window_start": 7,
+    "candidate": {
+      "status": "ok",
+      "question": "Who introduced the spherical harmonic method for geomagnetic field analysis, and in which century did this advancement occur?",
+      "answer": "Gauss introduced the spherical harmonic method for geomagnetic field analysis in the early nineteenth century.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C4",
+      "supporting_quote": "In the early nineteenth century, Gauss (1848) introduced improved magnetic ﬁeld observation techniques and the spherical harmonic method for geomagnetic ﬁeld analysis."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Intro_Geomag_Campbell.pdf",
+    "window_start": 27,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the physical origin of the magnetic properties of atoms, and under what condition do atoms tend to form domains with unique field direction?",
+      "answer": "The magnetic properties of atoms originate from the spinning charges of orbital electrons in their atomic structure; when atoms have unpaired electrons, their spins do not cancel, leading to a tendency for the spins of adjacent atoms or molecules to align and establish a domain of unique field direction.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C4",
+      "supporting_quote": "In this model the spinning charges of orbital electrons in the\natomic structure provide the major magnetic properties. Most atoms in\nnature contain even numbers of orbiting electrons, half circulating in\none direction, half in another, with both their orbital and spin magnetic\neffects canceling. When canceling does not occur, typically when there\nare unpaired electrons, there is a tendency for the spins of adjacent\natoms or molecules to align, establishing a domain of uniqueﬁeld di-\nrection."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "Intro_Geomag_Campbell.pdf",
+    "window_start": 47,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the relationship between the L-shell parameter and the equatorial radial distance of a dipole field line, and how is invariant latitude defined in terms of L for the Earth's magnetic field?",
+      "answer": "For a dipole field, the L-shell parameter is approximately equal to the number of Earth radii that the field line extends into space (re), except at high latitudes. The invariant latitude (in degrees) is defined by the relationship cos(invariant latitude) = 1/√L.",
+      "topic": "field elements, units and coordinates",
+      "supporting_chunk": "C3",
+      "supporting_quote": "for a dipole ﬁeld, the L-shell values may be considered almost equivalent to the number of Earth radii that the ﬁeld line extends into space, re, and is a good approximation for all but the high latitudes. The invariant latitude (in degrees) of a location is obtained from L by the relationship cos (invariant latitude) = 1√ L"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Intro_Geomag_Campbell.pdf",
+    "window_start": 0,
+    "candidate": {
+      "status": "skip",
+      "question": "",
+      "answer": "",
+      "topic": "",
+      "supporting_chunk": "",
+      "supporting_quote": ""
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "skipped_by_generator"
+  },
+  {
+    "document": "Intro_Geomag_Campbell.pdf",
+    "window_start": 20,
+    "candidate": {
+      "status": "ok",
+      "question": "How are the components of the geomagnetic field in the XYZ system related to those in the HDZ system, and what are the mathematical expressions for converting between these representations?",
+      "answer": "The XYZ system represents the geomagnetic field with X (northward), Y (eastward), and Z (vertical into the Earth), while the HDZ system uses H (horizontal magnitude), D (declination), and Z. The conversions are: X = H cos(D), Y = H sin(D), H = sqrt(X^2 + Y^2), and D = tan⁻¹(Y/X).",
+      "topic": "field elements, units and coordinates",
+      "supporting_chunk": "C3",
+      "supporting_quote": "Theﬁrst set is typically called the\nX, Y , and Z (XYZ-component) representation; the last set is called the\nH (horizontal), D (declination), and Z (into the Earth) ( HDZ-component)\nrepresentation (or sometimes DHZ ). ... By\nsimple geometry we obtain\nX = H cos(D), Y = H sin(D). (1.1)\n... The total ﬁeld strength,\nF (or T ), is given as\nF =\n√\nX 2 + Y 2 + Z2 =\n√\nH2 + Z2. (1.2)"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "Intro_Geomag_Campbell.pdf",
+    "window_start": 41,
+    "candidate": {
+      "status": "ok",
+      "question": "How can the inclination (I) of the Earth's magnetic field be used to determine geomagnetic latitude, and what is the mathematical relationship between inclination and colatitude for a dipole field?",
+      "answer": "The inclination I is related to colatitude θ by tan(I) = 2 cot(θ), so by measuring the horizontal (H) and vertical (Z) components of the field, one can determine geomagnetic latitude (90° − θ); this relationship allows the apparent latitude to be fixed from field measurements or paleomagnetic data.",
+      "topic": "field elements, units and coordinates",
+      "supporting_chunk": "C6",
+      "supporting_quote": "tan(I) = Z\nH = 2 cot( θ). (1.29)\nThis is a valuable relationship for measurements of continental drift\n(see Section 5.10). It means that we can determine our geomagnetic\nlatitude (90◦ − θ) from ﬁeld measurements of H and Z. Using ancient\nrocks to tell the ﬁeld direction in an earlier geological time, the ap-\nparent latitude of the region can be ﬁxed by Equation (1.29)."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap01.pdf",
+    "window_start": 6,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the mathematical relationship between the inclination (I) of the geomagnetic field and geographic latitude (λ) in the geocentric axial dipole (GAD) model, and why is this relationship fundamental to paleomagnetic methods?",
+      "answer": "In the geocentric axial dipole (GAD) model, the inclination (I) of the geomagnetic field is related to geographic latitude (λ) by tan I = 2 tan λ; this relationship, often called the dipole equation, is fundamental to paleomagnetic methods because it allows determination of paleolatitude from measured inclination.",
+      "topic": "field elements, units and coordinates",
+      "supporting_chunk": "C6",
+      "supporting_quote": "The inclination of the field can be determined by\ntan 2 sin\ncos 2 tanI H\nH\nv\nh\n= \n\n\n = \n\n\n =λ\nλ λ (1.15)\nand I increases from –90 °  at the geographic south pole to +90 °  at the geographic north pole.  Lines of equal\nI are parallel to lines of latitude and are simply related through Equation (1.15), which is a cornerstone of\nmany paleomagnetic methods and is often referred to as “the dipole equation.”"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap01.pdf",
+    "window_start": 25,
+    "candidate": {
+      "status": "ok",
+      "question": "How are the origins of geomagnetic secular variation subdivided in terms of their contributions and characteristic periodicities, and which component is associated with westward drift?",
+      "answer": "The origins of geomagnetic secular variation are crudely subdivided into (1) nondipole changes dominating shorter periods (less than 3000 years), and (2) changes of the dipolar field with longer periods; the nondipole component is associated with westward drift, exhibiting a longitudinal shift toward the west at about 0.4° longitude per year.",
+      "topic": "secular variation and pole motion",
+      "supporting_chunk": "C3",
+      "supporting_quote": "The origins of geomagnetic secular variation can be crudely subdivided into two contributions with over-\nlapping periodicities:  (1) nondipole changes dominating the shorter periods and (2) changes of the dipolar\nfield with longer periods.  Changes in the nondipole field dominate periodicities less than 3000 yr.  Nondipole\nfeatures appear to grow, decay, and deform with lifetimes of ~10 3  yr.  Over historic time, there has been a\ntendency for some features of the nondipole field to undergo westward drift , a longitudinal shift toward the\nwest at a rate of about 0.4 °  longitude per year."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "geomag_chap01.pdf",
+    "window_start": 43,
+    "candidate": {
+      "status": "ok",
+      "question": "How are the fundamental units of the magnetic quantities B, H, J, and M_v defined in the SI system, and what is the relationship between these quantities and magnetic susceptibility?",
+      "answer": "In the SI system, B (magnetic induction) and J (magnetization) have the unit tesla (T), while M_v (magnetic moment per unit volume) and H (magnetic field strength) have the unit amperes per meter (A/m); magnetic susceptibility χ is dimensionless, and J = χH/μ₀.",
+      "topic": "field elements, units and coordinates",
+      "supporting_chunk": "C2",
+      "supporting_quote": "In SI, B  and J  have the same fundamental unit, given the name tesla (T), and M v  and H  have the same\nfundamental unit, amperes/meter (A/m).  Again,  χ  is dimensionless (although this is not so obvious as it was\nfor cgs)."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap01.pdf",
+    "window_start": 0,
+    "candidate": {
+      "status": "ok",
+      "question": "How is the magnetic moment of a current loop defined, and what rule determines its direction?",
+      "answer": "The magnetic moment of a current loop is defined as M = I A n, where I is the current, A is the area of the loop, and n is the unit vector perpendicular to the plane of the loop; its direction is determined by the right-hand rule.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C3",
+      "supporting_quote": "For a loop with area A  carrying electrical current I, the magnetic moment is\nM  = I A n (1.2)\nwhere n  is the vector of unit length perpendicular to the plane of the loop.  The proper direction of n  (and\ntherefore M ) is given by the right-hand rule .  (Curl the fingers of your right hand in the direction of current flow\nand your right thumb points in the proper direction of the unit normal, n .)"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap07.pdf",
+    "window_start": 7,
+    "candidate": {
+      "status": "ok",
+      "question": "What is a virtual geomagnetic pole (VGP), and how is it determined from paleomagnetic data?",
+      "answer": "A virtual geomagnetic pole (VGP) is the position of the pole of a geocentric dipole that can account for the observed magnetic field direction at one location and at one point in time; it is calculated from a single observation of the geomagnetic field direction, such as a site-mean characteristic remanent magnetization (ChRM) direction in paleomagnetism.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C3",
+      "supporting_quote": "Any pole position that is calculated from a single observation of the direction of the geomagnetic field is called a virtual geomagnetic pole  (abbreviated VGP).  This is the position of the pole of a geocentric dipole that can account for the observed magnetic field direction at one location and at one point in time.  As in the example above, a VGP can be calculated from an observation of the present geomagnetic field direction at a particular locality.  If VGPs are determined from many globally distributed observations of the present geomagnetic field, these VGPs are scattered about the present geomagnetic pole.  In paleomagnetism, a\nsite-mean ChRM direction is a record of the past geomagnetic field direction at the sampling site location during the (ideally short) interval of time over which the ChRM was acquired.  Thus a pole position calcu-\nlated from a single site-mean ChRM direction is a virtual geomagnetic pole."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap07.pdf",
+    "window_start": 27,
+    "candidate": {
+      "status": "ok",
+      "question": "What does it indicate if the observed virtual geomagnetic pole (VGP) dispersion in a paleomagnetic data set is substantially larger than predicted from global secular variation, and what are possible causes for this increased dispersion?",
+      "answer": "If the observed VGP dispersion is substantially larger than predicted from global secular variation, it indicates that there is an additional source of VGP dispersion beyond secular variation, such as tectonic disturbance within the sampling region or difficulties in determining site-mean ChRM directions, making the paleomagnetic data of questionable reliability.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C1",
+      "supporting_quote": "The opposite situation is presented by a VGP dispersion which is substantially larger than predicted\nfrom Figure 7.4.  Such an observation indicates that there is a source of VGP dispersion in addition to\nsampling of secular variation.  Perhaps there has been tectonic disturbance within the sampling region or\nthere is difficulty in determining the site-mean ChRM directions.  In any case, an observed VGP dispersion\nthat substantially exceeds that predicted from Figure 7.4 is a danger signal indicating that the paleomag-\nnetic data are of questionable reliability."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap07.pdf",
+    "window_start": 47,
+    "candidate": {
+      "status": "ok",
+      "question": "How can slow cooling of deep-level igneous intrusions, such as plutonic rocks, affect the dispersion of characteristic remanent magnetization (ChRM) directions in paleomagnetic studies, and what is the consequence for interpreting geomagnetic secular variation?",
+      "answer": "Slow cooling of deep-level igneous intrusions can cause time-averaging of the geomagnetic field within a site or even within a sample, resulting in a lower between-site dispersion of ChRM directions than expected; this reduced dispersion reflects intra-site or intra-specimen time averaging rather than inadequate sampling of secular variation.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C3",
+      "supporting_quote": "But for deep-level igneous intrusions (especially plutonic\nrocks), acquisition of primary TRM may occur over millions of years.  This slow cooling can result in time-\naveraging of the geomagnetic field within-site (even within sample).\nAn example of this time integration of the geomagnetic field is provided by paleomagnetic studies of\nCretaceous plutonic rocks of the Sierra Nevada...the between-site dispersion...is substantially lower than the ~16° expected...this low dispersion results from intra-site or even intra-specimen time averaging..."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "geomag_chap07.pdf",
+    "window_start": 0,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the significance of the magnetic colatitude (p) in the calculation of a paleomagnetic pole position, and how is it determined from the site-mean inclination according to the dipole formula?",
+      "answer": "The magnetic colatitude (p) represents the great-circle angular distance from the observation site to the paleomagnetic pole and is determined from the site-mean inclination (Im) using the dipole formula, which relates p to Im by tan Im = 2 cot p.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C3",
+      "supporting_quote": "The first step is to determine the magnetic colatitude , p , which is the great-\ncircle distance from site to pole.  From the dipole formula (Equation (1.15)),\np I\nI\nm\nm\n= \n\n\n = \n\n\n\n−−cot 2 tan 211 tan"
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "geomag_chap07.pdf",
+    "window_start": 20,
+    "candidate": {
+      "status": "ok",
+      "question": "How does the dispersion of virtual geomagnetic poles (VGPs) vary with site latitude for rocks aged 0 to 5 million years, and what implication does this have for assessing the adequacy of paleomagnetic sampling of geomagnetic secular variation?",
+      "answer": "For rocks aged 0 to 5 million years, the dispersion of VGPs increases by almost a factor of two from the equator to the pole, providing a straightforward method to judge whether a collection of site-mean VGPs has adequately sampled geomagnetic secular variation.",
+      "topic": "secular variation and pole motion",
+      "supporting_chunk": "C4",
+      "supporting_quote": "2. The amount of dispersion of VGPs depends on the site latitude, increasing by almost a factor of two\nfrom equator to pole.  At least for rocks with ages of 0 to 5 Ma, this analysis provides a powerful and\nfairly simple method for judging whether a collection of site-mean VGPs from a paleomagnetic\nstudy has adequately sampled geomagnetic secular variation."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "state_report.pdf",
+    "window_start": 5,
+    "candidate": {
+      "status": "ok",
+      "question": "What are the two main sources of error considered in the calculation of the global root-mean-square error (RMSE) for each component of the World Magnetic Model (WMM), and how are they combined?",
+      "answer": "The two main sources of error in the WMM global RMSE calculation are the omission error (from magnetic fields not included in the WMM, such as crustal and disturbance fields) and the commission error (which includes both modeling error and secular variation forecasting error); these errors are combined by adding them in quadrature.",
+      "topic": "World Magnetic Model",
+      "supporting_chunk": "C4",
+      "supporting_quote": "The WMM global root-mean-square error (RMSE) for each component was obtained by adding in quadrature (i) the omission error, associated with magnetic fields not included in the WMM (e.g., crustal and disturbance magnetic fields), and (ii) the commission error, which includes both the modeling error and the secular variation forecasting error."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "state_report.pdf",
+    "window_start": 22,
+    "candidate": {
+      "status": "ok",
+      "question": "According to the State of the Geomagnetic Field report for December 2023, how do the drift speeds of the northern and southern magnetic dip poles compare between 2020 and 2024, and how did the actual drift speed of the northern pole relate to the WMM2020 forecast during this period?",
+      "answer": "Between 2020 and 2024, the northern magnetic dip pole drifted at an average speed of 41 km/year, while the southern pole drifted at 9 km/year; the actual drift speed of the northern pole remained close to the WMM2020 forecast during this period.",
+      "topic": "secular variation and pole motion",
+      "supporting_chunk": "C5",
+      "supporting_quote": "The fastest moving pole between 2020–2024 was the one located in the northern hemisphere, with an \naverage drift speed of 41 km/year compared to 9 km/year for the southern magnetic pole. The actual \ndrift speed has remained close to the drift speed forecast by WMM2020 (Figure 6)."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "state_report.pdf",
+    "window_start": 38,
+    "candidate": {
+      "status": "ok",
+      "question": "What data selection criteria were applied to Swarm satellite measurements in the development of the October 2023 reference geomagnetic core field model, and what was the purpose of these criteria?",
+      "answer": "In developing the October 2023 reference geomagnetic core field model, Swarm satellite data were selected during geomagnetically quiet periods, at low- and mid-latitudes between midnight and 5 a.m. local time to avoid strong ionospheric currents, and at high latitudes when the satellite was in darkness, all to minimize contamination from external and ionospheric sources.",
+      "topic": "satellite magnetic missions",
+      "supporting_chunk": "C6",
+      "supporting_quote": "We used Swarm A and B satellite data from the mission start (November 2013) until the end of September 2023. The Swarm data were preprocessed to select data during geomagnetically quiet periods using the selection criteria detailed in the WMM2020 Technical Report. We additionally selected data at low- and mid-latitudes between midnight and 5 a.m. local time in order to exclude regions of strong ionospheric current flow that would have introduced undesired signals into core field measurements. At high latitudes, we selected data when the satellite was in darkness using the solar zenith angle."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomagnetism_ncei.pdf",
+    "window_start": 0,
+    "candidate": {
+      "status": "ok",
+      "question": "How do directional drillers use the Earth's magnetic field for underground orientation, and what is a major source of error in this process that the High Definition Geomagnetic Model (HDGM) is designed to address?",
+      "answer": "Directional drillers use the Earth's magnetic field as a natural reference frame to orient the drill bit underground by comparing the magnetic field measured while drilling with a geomagnetic reference field; a major source of error in this process is crustal magnetic anomalies, which the High Definition Geomagnetic Model (HDGM) addresses by accounting for long-wavelength crustal anomalies to reduce geomagnetic referencing errors.",
+      "topic": "navigation and compasses",
+      "supporting_chunk": "C6",
+      "supporting_quote": "Directional drillers use the Earth’s magnetic field \nas a natural reference frame to orient the drill \nbit kilometers underground. The azimuth of the \nbottom-hole assembly is inferred by comparing the \nmagnetic field measured while drilling (MWD) with \na geomagnetic reference field. Crustal magnetic \nanomalies constitute a significant source of error \nin directional drilling if not accounted for in the \ngeomagnetic reference field. To meet increasing \ndemand for accurate geomagnetic referencing, \nNCEI produces the High Definition Geomagnetic \nModel (HDGM) which accounts for long-\nwavelength crustal magnetic anomalies. HDGM \nsignificantly reduces geomagnetic referencing \nerrors."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "wmm_25.txt",
+    "window_start": 4,
+    "candidate": {
+      "status": "ok",
+      "question": "What are the three main sources contributing to the Earth's magnetic field as measured by a sensor on or above the surface, and how do these sources interact?",
+      "answer": "The three main sources are the Earth's main magnetic field generated in the fluid outer core, the crustal field generated in the crust and upper mantle, and the combined disturbance field from electrical currents in the upper atmosphere and magnetosphere, which induce currents in the sea and ground; these fields are superimposed and interact through inductive processes.",
+      "topic": "core field and geodynamo",
+      "supporting_chunk": "C4",
+      "supporting_quote": "Earth's magnetic field, as measured by a magnetic sensor on or above Earth's surface, is actually the sum of magnetic fields generated by a variety of sources. These fields are superimposed on each other and through inductive processes interact with each other. The most important are these geomagnetic fields:\n\n    Earth's main magnetic field generated in the conducting, fluid outer core.\n    The crustal field generated in Earth's crust and upper mantle.\n    The combined disturbance field from electrical currents flowing in the upper atmosphere and magnetosphere, which induce electrical currents in the sea and ground."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "wmm_25.txt",
+    "window_start": 19,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the main reason that the WMMHR coefficient file format requires more digits of precision and longer lines compared to the standard WMM coefficient file, and how is this reflected in the structure of the WMMHR.COF file?",
+      "answer": "The WMMHR coefficient file requires more digits of precision and longer lines because it models the geomagnetic field up to degree 133 (compared to degree 12 for WMM), necessitating increased precision for accuracy; as a result, each data line in WMMHR.COF is 58 characters long, accommodating coefficients with four decimal places.",
+      "topic": "World Magnetic Model",
+      "supporting_chunk": "C4",
+      "supporting_quote": "The current WMM.COF file uses coefficients with only one decimal place. However, the WMMHR needs more precision to achieve sufficient accuracy due to the increase in degree from 12 to 133. To accommodate this increased precision, the WMMHR has a new coefficient format with 58 character lines (compared to 48-character lines for the WMM)."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap01.pdf",
+    "window_start": 4,
+    "candidate": {
+      "status": "ok",
+      "question": "How is magnetic susceptibility defined in relation to induced magnetization and applied magnetic field, and how does this relationship differ for isotropic versus anisotropic materials?",
+      "answer": "Magnetic susceptibility, χ, is defined as the proportionality constant relating induced magnetization Ji to the applied magnetic field H by Ji = χ H for isotropic materials, where Ji is parallel to H; for anisotropic materials, susceptibility is expressed as a tensor, requiring a 3 × 3 matrix, and Ji is not necessarily parallel to H.",
+      "topic": "paleomagnetism and rock magnetism",
+      "supporting_chunk": "C3",
+      "supporting_quote": "These quantities are related through the magnetic susceptibility, χ :\nJ i =  χ  H (1.6)\nThus, magnetic susceptibility , χ , can be regarded as the magnetizability of a substance.  The above expres-\nsion uses a scalar for susceptibility, implying that J i  is parallel H .  However, some materials display mag-\nnetic anisotropy,  wherein J i is not parallel to H .  For an anisotropic substance, magnetic susceptibility is expressed as a tensor, χχχχχ , requiring a 3 ×  3 matrix for full\ndescription."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "decision": "rejected_quote_not_verbatim"
+  },
+  {
+    "document": "geomag_chap01.pdf",
+    "window_start": 18,
+    "candidate": {
+      "status": "ok",
+      "question": "What is the nondipole field in geomagnetism, how is it determined, and what does its presence indicate about the structure of the Earth's magnetic field?",
+      "answer": "The nondipole field is the portion of the Earth's geomagnetic field that cannot be described by the best-fitting dipole; it is determined by subtracting the best-fitting dipolar field from the observed geomagnetic field, and its presence indicates the existence of higher-order (nondipole) components in the geomagnetic field structure.",
+      "topic": "field modeling, spherical harmonics and IGRF",
+      "supporting_chunk": "C1",
+      "supporting_quote": "But at other locations, up to 20% of the surface geomagnetic field cannot be described by even the best-fitting dipole.  This discrepancy indicates the presence of a higher-order portion of the geomagnetic field, which is called the nondipole field .  This nondipole field is determined by subtracting the best-fitting dipolar field from the observed geomagnetic field."
+    },
+    "returned_model": "gpt-4.1-2025-04-14",
+    "validation": {
+      "supported": true,
+      "self_contained": true,
+      "trivial": false,
+      "scientifically_accurate": "yes",
+      "duplicates_existing": false,
+      "issue": ""
+    },
+    "decision": "accepted"
+  },
+  {
+    "document": "geomag_chap01.pdf",
+    "decision": "replaced Q39 before freezing: What is the mathematical relationship between the inclination (I) of the geomagnetic field and geographic latitude (λ) in the geocentric axial dipole (GAD) model, and why is this relationship fundamental to paleomagnetic methods?"
+  }
+]

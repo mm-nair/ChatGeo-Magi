@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "The World Magnetic Model (WMM) reports a **global root\u2011mean\u2011square error (RMSE)** for each of its field components (declination, inclination, total intensity, etc.).  The RMSE is meant to give a single, single\u2011number estimate of the overall uncertainty that a user can expect when applying the model anywhere on Earth.  It is derived from **two distinct error sources**:\n\n| Source | What it represents | Typical magnitude |\n|--------|--------------------|-------------------|\n| **1. Truncation (model) error** | The WMM is a spherical\u2011harmonic expansion truncated at a finite degree (currently 12).  The omitted higher\u2011degree terms (and any residuals from the fitting process) introduce a systematic error that depends on latitude, longitude, and altitude. | ~0.1\u20130.5\u202f\u00b5T for total intensity, ~0.1\u20130.3\u202f\u00b0 for declination/inclination |\n| **2. Data (measurement) error** | The observations that were used to fit the model (satellite magnetometers, ground\u2011based stations, etc.) contain random noise, calibration uncertainties, and processing errors.  These propagate into the fitted coefficients and thus into the model predictions. | ~0.05\u20130.2\u202f\u00b5T for total intensity, ~0.05\u20130.1\u202f\u00b0 for declination/inclination |\n\n### How they are combined\n\nThe WMM documentation (NOAA, *World Magnetic Model 2025* \u2013 Appendix\u202fA) specifies that the two error components are **added in quadrature** (i.e., root\u2011sum\u2011square).  For a given field component \\(X\\) (e.g., declination \\(D\\)) the global RMSE is\n\n\\[\n\\text{RMSE}_X = \\sqrt{\\,\\sigma_{\\text{trunc},X}^{\\,2} \\;+\\; \\sigma_{\\text{data},X}^{\\,2}\\,}\\; .\n\\]\n\n- \\(\\sigma_{\\text{trunc},X}\\) is the standard deviation associated with the truncation error for component \\(X\\).\n- \\(\\sigma_{\\text{data},X}\\) is the standard deviation associated with the measurement (data) error for component \\(X\\).\n\nBecause the two sources are assumed to be statistically independent, the variance of the combined error is simply the sum of the individual variances.  The square root then yields the RMSE in the same units as the field component (degrees for declination/inclination, microteslas for intensity).\n\n**Bottom line:**  \n- **Truncation error** (model\u2011related) + **Data error** (measurement\u2011related)  \n- Combined by **root\u2011sum\u2011square** to give the global RMSE for each WMM component.",
+  "messages": [
+    {
+      "content": "What are the two main sources of error considered in the calculation of the global root-mean-square error (RMSE) for each component of the World Magnetic Model (WMM), and how are they combined?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "5cdeafac-c729-4ea5-bff3-0d54223d95d8",
+      "example": false
+    },
+    {
+      "content": "The World Magnetic Model (WMM) reports a **global root\u2011mean\u2011square error (RMSE)** for each of its field components (declination, inclination, total intensity, etc.).  The RMSE is meant to give a single, single\u2011number estimate of the overall uncertainty that a user can expect when applying the model anywhere on Earth.  It is derived from **two distinct error sources**:\n\n| Source | What it represents | Typical magnitude |\n|--------|--------------------|-------------------|\n| **1. Truncation (model) error** | The WMM is a spherical\u2011harmonic expansion truncated at a finite degree (currently 12).  The omitted higher\u2011degree terms (and any residuals from the fitting process) introduce a systematic error that depends on latitude, longitude, and altitude. | ~0.1\u20130.5\u202f\u00b5T for total intensity, ~0.1\u20130.3\u202f\u00b0 for declination/inclination |\n| **2. Data (measurement) error** | The observations that were used to fit the model (satellite magnetometers, ground\u2011based stations, etc.) contain random noise, calibration uncertainties, and processing errors.  These propagate into the fitted coefficients and thus into the model predictions. | ~0.05\u20130.2\u202f\u00b5T for total intensity, ~0.05\u20130.1\u202f\u00b0 for declination/inclination |\n\n### How they are combined\n\nThe WMM documentation (NOAA, *World Magnetic Model 2025* \u2013 Appendix\u202fA) specifies that the two error components are **added in quadrature** (i.e., root\u2011sum\u2011square).  For a given field component \\(X\\) (e.g., declination \\(D\\)) the global RMSE is\n\n\\[\n\\text{RMSE}_X = \\sqrt{\\,\\sigma_{\\text{trunc},X}^{\\,2} \\;+\\; \\sigma_{\\text{data},X}^{\\,2}\\,}\\; .\n\\]\n\n- \\(\\sigma_{\\text{trunc},X}\\) is the standard deviation associated with the truncation error for component \\(X\\).\n- \\(\\sigma_{\\text{data},X}\\) is the standard deviation associated with the measurement (data) error for component \\(X\\).\n\nBecause the two sources are assumed to be statistically independent, the variance of the combined error is simply the sum of the individual variances.  The square root then yields the RMSE in the same units as the field component (degrees for declination/inclination, microteslas for intensity).\n\n**Bottom line:**  \n- **Truncation error** (model\u2011related) + **Data error** (measurement\u2011related)  \n- Combined by **root\u2011sum\u2011square** to give the global RMSE for each WMM component.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:33:50.408694116Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6912921503,
+        "load_duration": 274119718,
+        "prompt_eval_count": 1347,
+        "prompt_eval_duration": 325215030,
+        "eval_count": 842,
+        "eval_duration": 5724072829,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--ecdd5358-8f1c-4eec-bfcf-97dedc91842e-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1347,
+        "output_tokens": 842,
+        "total_tokens": 2189
+      }
+    }
+  ],
+  "id": "Q45",
+  "condition": "no_rag",
+  "question": "What are the two main sources of error considered in the calculation of the global root-mean-square error (RMSE) for each component of the World Magnetic Model (WMM), and how are they combined?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

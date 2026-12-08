@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "IAGA\u2019s \u201cScience\u201d section emphasizes that the geomagnetic field is a **dual\u2011purpose probe**:\n\n| # | How the field is used | What it reveals |\n|---|-----------------------|-----------------|\n| **1** | **Geophysical investigation of Earth\u2019s interior** \u2013 Continuous monitoring of the field (declination, inclination, total intensity, secular\u2011variation components) allows scientists to infer the dynamics of the liquid outer core, mantle convection patterns, and the deep\u2011Earth magnetic source. | Core\u2011mantle boundary processes, core\u2011flow models, and the long\u2011term evolution of the geomagnetic field. |\n| **2** | **Space\u2011weather and magnetospheric studies** \u2013 The field is measured at ground stations, satellites, and in situ probes to track solar\u2011wind coupling, magnetospheric currents, and ionospheric disturbances. | Solar\u2011terrestrial interactions, geomagnetic storms, auroral physics, and the global magnetospheric response to solar activity. |\n\nThese two uses\u2014**probing Earth\u2019s interior** and **monitoring space\u2011weather**\u2014are the main ways IAGA highlights the geomagnetic field as a tool for studying processes in the Earth and its environment.",
+  "messages": [
+    {
+      "content": "What are two major ways in which the geomagnetic field is utilized to study processes in the Earth and its environment, as highlighted by IAGA science?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "c0351a5c-27b7-48ba-bb14-aaa7b2bccf4b",
+      "example": false
+    },
+    {
+      "content": "IAGA\u2019s \u201cScience\u201d section emphasizes that the geomagnetic field is a **dual\u2011purpose probe**:\n\n| # | How the field is used | What it reveals |\n|---|-----------------------|-----------------|\n| **1** | **Geophysical investigation of Earth\u2019s interior** \u2013 Continuous monitoring of the field (declination, inclination, total intensity, secular\u2011variation components) allows scientists to infer the dynamics of the liquid outer core, mantle convection patterns, and the deep\u2011Earth magnetic source. | Core\u2011mantle boundary processes, core\u2011flow models, and the long\u2011term evolution of the geomagnetic field. |\n| **2** | **Space\u2011weather and magnetospheric studies** \u2013 The field is measured at ground stations, satellites, and in situ probes to track solar\u2011wind coupling, magnetospheric currents, and ionospheric disturbances. | Solar\u2011terrestrial interactions, geomagnetic storms, auroral physics, and the global magnetospheric response to solar activity. |\n\nThese two uses\u2014**probing Earth\u2019s interior** and **monitoring space\u2011weather**\u2014are the main ways IAGA highlights the geomagnetic field as a tool for studying processes in the Earth and its environment.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:19:45.902307112Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4689661070,
+        "load_duration": 280752025,
+        "prompt_eval_count": 1335,
+        "prompt_eval_duration": 320427839,
+        "eval_count": 547,
+        "eval_duration": 3700771474,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--36225c70-1003-4545-8a22-599f0191f592-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1335,
+        "output_tokens": 547,
+        "total_tokens": 1882
+      }
+    }
+  ],
+  "id": "Q02",
+  "condition": "no_rag",
+  "question": "What are two major ways in which the geomagnetic field is utilized to study processes in the Earth and its environment, as highlighted by IAGA science?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

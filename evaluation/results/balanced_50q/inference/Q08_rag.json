@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "e4578f92-a3c2-4209-a375-8b7bb6f6a609",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "Swarm magnetometer calibration linear instrument model matrix R"
+      },
+      "output": "model with constant (over one day) calibration parameters. While these parameters may change \nslowly over the mission lifetime, they must be independent of strength or direction of the ambient \nmagnetic field. In particular, past satellite magnetic missions have shown that it is not possible to \nperform an in-orbit scalar calibration of a vector magnetometer when the component readings \nsuffer from a \u201ctransverse field effect\u201d (Brauer et al., 1997). \nT\nhe linear instrument model used for Swarm is similar to the one previously used to successfully \ncalibrate the Danish \u00d8rsted satellite (Olsen et al., 2003). It can be formulated as a linear \ntransform from the desired quantity B, the magnetic field vector in the reference frame of the star \ntracker, to the instrument output vector E as\n\n31 \n \n E = S  P  R  B  +  b (22) \nwhere S is a diagonal matrix of scale factors, P corrects for non-orthogonalities of the sensor \nelements, R rotates from the star tracker reference frame into the vector magnetometer frame, \nand b is the offset vector. Each of these corrections generally has three parameters which have \nto be determined in the calibration. (The Swarm calibration incorporates the characterization of a \nSun-driven disturbance field which includes more parameters, see T\u00f8ffner -Clausen et al., 2016). \n \nThe scalar in-orbit calibration is based on a comparison between the readings of the scalar and \nvector magnetometer. In a least-squares estimation procedure, the nine calibration parameters of \na fluxgate can be determined. Here, the synthetic laboratory test field is replaced by the natural \nambient field recorded over a day. This allows for regular verification of the offset vector b, non-\northogonalities P, and scale factors S.\n\nLevel-1 data. The data used for the WMM comes from the most recent Level-1(b) Swarm dataset \n(version 0505 and later), which is freely provided by ESA at \nhttps://earth.esa.int/web/guest/swarm/data-access.  \n2.2.1. 2 IN-ORBIT CALIBRATION OF SATELLITE MAGNE TOMETERS  \nE\nxperience with several satellite missions shows that calibration parameters can change \nsignificantly during deployment into space. Furthermore, calibration parameters exhibit gradual \nchanges over the life of the mission. Regular in-flight calibration and updates of the respective \nparameters is therefore essential. To enable a successful calibration in orbit, it is of critical \nimportance that the instruments be built in such a way that they can be described by a linear \nmodel with constant (over one day) calibration parameters. While these parameters may change \nslowly over the mission lifetime, they must be independent of strength or direction of the ambient\n\nT\u00f8ffner-Clausen, L., V. Lesur, N. Olsen and C. C. Finlay, 2016. In\u2011flight scalar calibration and \ncharacterisation of the Swarm magnetometry package. Earth Planets Space, 68:129. \ndoi:10.1186/s40623-016-0501-6",
+      "success": true
+    }
+  ],
+  "final": "**Purpose of the matrix\u202fR**\n\nIn the Swarm satellite magnetometer calibration the measured magnetic\u2011field vector **E** (the raw output of the three\u2011axis fluxgate) is related to the true magnetic field **B** expressed in the star\u2011tracker reference frame by the linear instrument model  \n\n\\[\n\\mathbf{E}= \\mathbf{S}\\,\\mathbf{P}\\,\\mathbf{R}\\,\\mathbf{B}+\\mathbf{b}\\; .\n\\]\n\n* **R** is a 3\u202f\u00d7\u202f3 rotation matrix that transforms the magnetic\u2011field vector from the star\u2011tracker (or spacecraft) reference frame into the intrinsic reference frame of the vector magnetometer.  \n  * The star tracker defines the spacecraft\u2019s attitude (roll, pitch, yaw).  \n  * The magnetometer\u2019s sensor axes are mounted on the spacecraft but are not guaranteed to be perfectly aligned with the star\u2011tracker axes.  \n  * R therefore corrects for any mis\u2011alignment (roll, pitch, yaw offsets) between the two frames.\n\nIn short, **R** removes the attitude\u2011dependent orientation error so that the calibrated field vector is expressed in the magnetometer\u2019s own coordinate system.\n\n---\n\n**How the calibration parameters of\u202fR are determined**\n\n1. **In\u2011orbit scalar calibration**  \n   * Swarm carries a scalar magnetometer that measures the magnitude of the ambient field.  \n   * The scalar reading is compared with the magnitude of the vector magnetometer\u2019s output (after applying the other calibration terms).  \n   * This comparison is performed over a full day of data, using the natural geomagnetic field as the \u201csynthetic laboratory field\u201d.\n\n2. **Least\u2011squares estimation**  \n   * The nine calibration parameters (three scale factors in\u202fS, three non\u2011orthogonality terms in\u202fP, three rotation angles in\u202fR, and the three offset components in\u202fb) are treated as unknowns.  \n   * A least\u2011squares fit is performed to minimize the difference between the scalar magnitude and the norm of the calibrated vector.  \n   * The fit is constrained so that the parameters are constant over the one\u2011day interval but can be updated daily.\n\n3. **Resulting R**  \n   * The rotation matrix is expressed in terms of three Euler angles (or equivalent quaternion) that represent the small mis\u2011alignments between the magnetometer and the star\u2011tracker.  \n   * These angles are typically on the order of a few degrees or less and are updated regularly as part of the daily calibration cycle.\n\n**Reference**\n\nT\u00f8ffner\u2011Clausen, L., V. Lesur, N. Olsen and C. C. Finlay, 2016. *In\u2011flight scalar calibration and characterisation of the Swarm magnetometry package*. Earth Planets Space, 68:129. doi:10.1186/s40623-016-0501-6.",
+  "messages": [
+    {
+      "content": "What is the purpose of the matrix R in the linear instrument model used for Swarm satellite magnetometer calibration, and how are its calibration parameters determined?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "6fe1083a-2838-40f1-9fd9-6c42943653c0",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:21:06.148966723Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1727014201,
+        "load_duration": 280831364,
+        "prompt_eval_count": 1377,
+        "prompt_eval_duration": 319019693,
+        "eval_count": 150,
+        "eval_duration": 1012136791,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--3b308b55-8827-4aa2-b1ac-600acbd8f3d7-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "Swarm magnetometer calibration linear instrument model matrix R"
+          },
+          "id": "e4578f92-a3c2-4209-a375-8b7bb6f6a609",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1377,
+        "output_tokens": 150,
+        "total_tokens": 1527
+      }
+    },
+    {
+      "content": "model with constant (over one day) calibration parameters. While these parameters may change \nslowly over the mission lifetime, they must be independent of strength or direction of the ambient \nmagnetic field. In particular, past satellite magnetic missions have shown that it is not possible to \nperform an in-orbit scalar calibration of a vector magnetometer when the component readings \nsuffer from a \u201ctransverse field effect\u201d (Brauer et al., 1997). \nT\nhe linear instrument model used for Swarm is similar to the one previously used to successfully \ncalibrate the Danish \u00d8rsted satellite (Olsen et al., 2003). It can be formulated as a linear \ntransform from the desired quantity B, the magnetic field vector in the reference frame of the star \ntracker, to the instrument output vector E as\n\n31 \n \n E = S  P  R  B  +  b (22) \nwhere S is a diagonal matrix of scale factors, P corrects for non-orthogonalities of the sensor \nelements, R rotates from the star tracker reference frame into the vector magnetometer frame, \nand b is the offset vector. Each of these corrections generally has three parameters which have \nto be determined in the calibration. (The Swarm calibration incorporates the characterization of a \nSun-driven disturbance field which includes more parameters, see T\u00f8ffner -Clausen et al., 2016). \n \nThe scalar in-orbit calibration is based on a comparison between the readings of the scalar and \nvector magnetometer. In a least-squares estimation procedure, the nine calibration parameters of \na fluxgate can be determined. Here, the synthetic laboratory test field is replaced by the natural \nambient field recorded over a day. This allows for regular verification of the offset vector b, non-\northogonalities P, and scale factors S.\n\nLevel-1 data. The data used for the WMM comes from the most recent Level-1(b) Swarm dataset \n(version 0505 and later), which is freely provided by ESA at \nhttps://earth.esa.int/web/guest/swarm/data-access.  \n2.2.1. 2 IN-ORBIT CALIBRATION OF SATELLITE MAGNE TOMETERS  \nE\nxperience with several satellite missions shows that calibration parameters can change \nsignificantly during deployment into space. Furthermore, calibration parameters exhibit gradual \nchanges over the life of the mission. Regular in-flight calibration and updates of the respective \nparameters is therefore essential. To enable a successful calibration in orbit, it is of critical \nimportance that the instruments be built in such a way that they can be described by a linear \nmodel with constant (over one day) calibration parameters. While these parameters may change \nslowly over the mission lifetime, they must be independent of strength or direction of the ambient\n\nT\u00f8ffner-Clausen, L., V. Lesur, N. Olsen and C. C. Finlay, 2016. In\u2011flight scalar calibration and \ncharacterisation of the Swarm magnetometry package. Earth Planets Space, 68:129. \ndoi:10.1186/s40623-016-0501-6",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "54c1e73a-5f3e-4395-aed3-6d57f6538f93",
+      "tool_call_id": "e4578f92-a3c2-4209-a375-8b7bb6f6a609",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Purpose of the matrix\u202fR**\n\nIn the Swarm satellite magnetometer calibration the measured magnetic\u2011field vector **E** (the raw output of the three\u2011axis fluxgate) is related to the true magnetic field **B** expressed in the star\u2011tracker reference frame by the linear instrument model  \n\n\\[\n\\mathbf{E}= \\mathbf{S}\\,\\mathbf{P}\\,\\mathbf{R}\\,\\mathbf{B}+\\mathbf{b}\\; .\n\\]\n\n* **R** is a 3\u202f\u00d7\u202f3 rotation matrix that transforms the magnetic\u2011field vector from the star\u2011tracker (or spacecraft) reference frame into the intrinsic reference frame of the vector magnetometer.  \n  * The star tracker defines the spacecraft\u2019s attitude (roll, pitch, yaw).  \n  * The magnetometer\u2019s sensor axes are mounted on the spacecraft but are not guaranteed to be perfectly aligned with the star\u2011tracker axes.  \n  * R therefore corrects for any mis\u2011alignment (roll, pitch, yaw offsets) between the two frames.\n\nIn short, **R** removes the attitude\u2011dependent orientation error so that the calibrated field vector is expressed in the magnetometer\u2019s own coordinate system.\n\n---\n\n**How the calibration parameters of\u202fR are determined**\n\n1. **In\u2011orbit scalar calibration**  \n   * Swarm carries a scalar magnetometer that measures the magnitude of the ambient field.  \n   * The scalar reading is compared with the magnitude of the vector magnetometer\u2019s output (after applying the other calibration terms).  \n   * This comparison is performed over a full day of data, using the natural geomagnetic field as the \u201csynthetic laboratory field\u201d.\n\n2. **Least\u2011squares estimation**  \n   * The nine calibration parameters (three scale factors in\u202fS, three non\u2011orthogonality terms in\u202fP, three rotation angles in\u202fR, and the three offset components in\u202fb) are treated as unknowns.  \n   * A least\u2011squares fit is performed to minimize the difference between the scalar magnitude and the norm of the calibrated vector.  \n   * The fit is constrained so that the parameters are constant over the one\u2011day interval but can be updated daily.\n\n3. **Resulting R**  \n   * The rotation matrix is expressed in terms of three Euler angles (or equivalent quaternion) that represent the small mis\u2011alignments between the magnetometer and the star\u2011tracker.  \n   * These angles are typically on the order of a few degrees or less and are updated regularly as part of the daily calibration cycle.\n\n**Reference**\n\nT\u00f8ffner\u2011Clausen, L., V. Lesur, N. Olsen and C. C. Finlay, 2016. *In\u2011flight scalar calibration and characterisation of the Swarm magnetometry package*. Earth Planets Space, 68:129. doi:10.1186/s40623-016-0501-6.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:21:11.945100865Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5749983472,
+        "load_duration": 287918621,
+        "prompt_eval_count": 2069,
+        "prompt_eval_duration": 210832941,
+        "eval_count": 696,
+        "eval_duration": 4751467849,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--9e1c7a3a-fb9c-4ceb-a859-fe2532d258f2-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2069,
+        "output_tokens": 696,
+        "total_tokens": 2765
+      }
+    }
+  ],
+  "id": "Q08",
+  "condition": "rag",
+  "question": "What is the purpose of the matrix R in the linear instrument model used for Swarm satellite magnetometer calibration, and how are its calibration parameters determined?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

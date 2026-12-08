@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Alfv\u00e9n\u2019s Theorem (the \u201cflux\u2011freezing\u201d theorem)**  \n\nIn a perfectly conducting fluid (i.e., electrical conductivity\u202f\u2192\u202f\u221e, so the magnetic diffusivity\u202f\u03b7\u202f=\u202f0), the magnetic flux through any material surface that moves with the fluid is conserved in time. Mathematically, for a surface\u202fS(t) that is carried by the fluid velocity **v**(t):\n\n\\[\n\\frac{d}{dt}\\int_{S(t)} \\mathbf{B}\\!\\cdot\\!\\mathrm{d}\\mathbf{S}=0 .\n\\]\n\nBecause the surface moves with the fluid, this is equivalent to saying that the magnetic field lines are *frozen* into the fluid: each fluid element carries with it the magnetic flux that originally threaded it.\n\n---\n\n### Implications for the relationship between fluid motion and the magnetic field\n\n| What the theorem says | What it means for the fluid\u2013field coupling |\n|-----------------------|---------------------------------------------|\n| **Flux conservation** | The magnetic flux through any comoving surface never changes. |\n| **Frozen\u2011in condition** | The magnetic field lines move exactly with the fluid elements. |\n| **No slip** | The field cannot slip past the fluid; the relative velocity between the field and the fluid is zero. |\n| **Ideal MHD dynamics** | The induction equation reduces to \\(\\partial\\mathbf{B}/\\partial t = \\nabla\\times(\\mathbf{v}\\times\\mathbf{B})\\), which is just the advection of the field by the flow. |\n\nIn practice, this means that if you pick a parcel of plasma and follow it as it moves, the magnetic field lines that thread that parcel will stay attached to it. Conversely, if the fluid is sheared or stretched, the magnetic field lines are dragged along, being stretched or twisted in the same way. This coupling underlies many astrophysical phenomena (e.g., solar coronal loops, magnetized accretion disks) and is the basis for the concept of magnetic reconnection, which requires a finite resistivity to break the frozen\u2011in condition.",
+  "messages": [
+    {
+      "content": "What does Alfv\u00e9n's Theorem state about the behavior of magnetic field lines in a perfectly conducting fluid, and what is the implication for the relationship between the motion of the fluid and the magnetic field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "655794da-b5c6-413b-9c70-a7144946652c",
+      "example": false
+    },
+    {
+      "content": "**Alfv\u00e9n\u2019s Theorem (the \u201cflux\u2011freezing\u201d theorem)**  \n\nIn a perfectly conducting fluid (i.e., electrical conductivity\u202f\u2192\u202f\u221e, so the magnetic diffusivity\u202f\u03b7\u202f=\u202f0), the magnetic flux through any material surface that moves with the fluid is conserved in time. Mathematically, for a surface\u202fS(t) that is carried by the fluid velocity **v**(t):\n\n\\[\n\\frac{d}{dt}\\int_{S(t)} \\mathbf{B}\\!\\cdot\\!\\mathrm{d}\\mathbf{S}=0 .\n\\]\n\nBecause the surface moves with the fluid, this is equivalent to saying that the magnetic field lines are *frozen* into the fluid: each fluid element carries with it the magnetic flux that originally threaded it.\n\n---\n\n### Implications for the relationship between fluid motion and the magnetic field\n\n| What the theorem says | What it means for the fluid\u2013field coupling |\n|-----------------------|---------------------------------------------|\n| **Flux conservation** | The magnetic flux through any comoving surface never changes. |\n| **Frozen\u2011in condition** | The magnetic field lines move exactly with the fluid elements. |\n| **No slip** | The field cannot slip past the fluid; the relative velocity between the field and the fluid is zero. |\n| **Ideal MHD dynamics** | The induction equation reduces to \\(\\partial\\mathbf{B}/\\partial t = \\nabla\\times(\\mathbf{v}\\times\\mathbf{B})\\), which is just the advection of the field by the flow. |\n\nIn practice, this means that if you pick a parcel of plasma and follow it as it moves, the magnetic field lines that thread that parcel will stay attached to it. Conversely, if the fluid is sheared or stretched, the magnetic field lines are dragged along, being stretched or twisted in the same way. This coupling underlies many astrophysical phenomena (e.g., solar coronal loops, magnetized accretion disks) and is the basis for the concept of magnetic reconnection, which requires a finite resistivity to break the frozen\u2011in condition.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:23:05.050343811Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6105190666,
+        "load_duration": 275803524,
+        "prompt_eval_count": 1346,
+        "prompt_eval_duration": 326974048,
+        "eval_count": 734,
+        "eval_duration": 4986161657,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--aac1e0dc-3be5-4a25-a73a-de948629a169-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1346,
+        "output_tokens": 734,
+        "total_tokens": 2080
+      }
+    }
+  ],
+  "id": "Q12",
+  "condition": "no_rag",
+  "question": "What does Alfv\u00e9n's Theorem state about the behavior of magnetic field lines in a perfectly conducting fluid, and what is the implication for the relationship between the motion of the fluid and the magnetic field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

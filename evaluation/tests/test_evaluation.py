@@ -455,6 +455,9 @@ class EvaluationTests(unittest.TestCase):
                 "retrieval_heldout_2doc.json",
             )
         }
+        benchmarks["balanced_50q"] = json.loads(
+            (ROOT / "evaluation/benchmarks/retrieval.json").read_text(encoding="utf-8")
+        )
         for name, items in benchmarks.items():
             for item in items:
                 rel_ids = item.get("relevant_chunk_ids", [])
@@ -477,7 +480,7 @@ class EvaluationTests(unittest.TestCase):
 
         ws = ROOT / "revision_workspace/final_retrieval_revision"
         index_specs = [
-            ("expanded_stella_s2p_cosine", ("retrieval.json", "retrieval_heldout.json")),
+            ("expanded_stella_s2p_cosine", ("retrieval.json", "retrieval_heldout.json", "balanced_50q")),
             ("two_doc_stella_s2p_cosine", ("retrieval_2doc.json", "retrieval_heldout_2doc.json")),
         ]
         for db_name, bench_names in index_specs:
@@ -546,53 +549,6 @@ class EvaluationTests(unittest.TestCase):
                 ]
                 hits += retrieval_metrics(item, docs)["hit_at_4"]
             self.assertEqual(hits, expected_hits)
-
-    def test_inference_isolation_wiring(self):
-        import ast
-
-        source = (
-            ROOT / "evaluation/legacy_email_experiment/eval_inference.py"
-        ).read_text()
-        tree = ast.parse(source)
-        function = next(
-            node
-            for node in tree.body
-            if isinstance(node, ast.FunctionDef) and node.name == "run_model"
-        )
-        module = ast.Module(body=[function], type_ignores=[])
-
-        class FakeConfig:
-            pass
-
-        class FakeAgent:
-            threads = []
-
-            @staticmethod
-            def get_shared_resources(config):
-                return None, None, None
-
-            def __init__(self, config):
-                pass
-
-            def initialize(self, *args):
-                pass
-
-            def invoke(self, question, thread_id):
-                self.threads.append(thread_id)
-                return {"messages": [type("Message", (), {"content": "ok"})()]}
-
-        namespace = {
-            "SystemConfig": FakeConfig,
-            "ChatGeoMagi": FakeAgent,
-            "uuid4": lambda: type("ID", (), {"hex": "run"})(),
-        }
-        exec(compile(module, "<isolated_function>", "exec"), namespace)
-        goldens = [{"id": 1, "question": "first"}, {"id": 2, "question": "second"}]
-        namespace["run_model"]("fake", goldens)
-        self.assertEqual(FakeAgent.threads, ["run-1", "run-2"])
-        FakeAgent.threads.clear()
-        namespace["run_model"]("fake", goldens, isolated_sessions=False)
-        self.assertEqual(FakeAgent.threads, ["1", "1"])
 
     def test_query_instructions_only_on_queries_and_presets(self):
         cfg_c = SystemConfig.from_preset("stella_s2p_cosine", retrieval_k=6)

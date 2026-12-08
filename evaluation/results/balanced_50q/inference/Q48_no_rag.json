@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**How directional drillers use the Earth\u2019s magnetic field**\n\n1. **Magnetometer\u2011based navigation**  \n   - A small, high\u2011sensitivity magnetometer is mounted on the drill string (usually in the drill pipe or in a dedicated \u201cmagnetometer\u2011pipe\u201d section).  \n   - As the drill bit advances, the magnetometer continuously records the three\u2011component magnetic field vector **B** = (Bx, By, Bz) in the drill\u2011string reference frame.  \n   - The measured field is compared to a *reference* magnetic field that is expected at the drill\u2019s geographic location and depth.  \n   - By solving for the rotation that aligns the measured vector with the reference vector, the drill\u2011string attitude (inclination and azimuth) is inferred.  \n   - This attitude is then used in a *directional drilling* system (often coupled with a gyroscope or a \u201cdownhole compass\u201d) to steer the bit toward a target (e.g., a reservoir zone or a wellbore intersection).\n\n2. **Reference field sources**  \n   - The reference field is usually taken from a global geomagnetic model such as the World Magnetic Model (WMM) or the International Geomagnetic Reference Field (IGRF).  \n   - These models provide the expected magnetic field components at any point on Earth for a given epoch.\n\n**Major source of error that the HDGM addresses**\n\n| Error source | Why it matters for drilling | How HDGM helps |\n|--------------|----------------------------|----------------|\n| **Local magnetic anomalies** (e.g., ferrous drill\u2011pipe, cuttings, nearby ore bodies) | The magnetometer measures the *sum* of the Earth\u2019s field and any local disturbances. If the local field is not accurately known, the inferred attitude can be off by several degrees, leading to a mis\u2011steered well. | HDGM incorporates high\u2011resolution, site\u2011specific magnetic data (from satellite, airborne, and ground surveys) that capture small\u2011scale anomalies. By providing a more accurate baseline field, it reduces the mismatch between measured and expected fields. |\n| **Coarse spatial resolution of standard models** (WMM/IGRF) | These models are typically 1\u00b0\u20132\u00b0 grid\u2011spaced. At a drill site, the true field can vary by tens of nanoteslas over a few kilometers, which is significant for precise navigation. | HDGM offers a finer grid (often <\u202f0.1\u00b0) and incorporates recent observations, yielding a more accurate field estimate at the exact drill location. |\n| **Temporal drift** | The Earth\u2019s field changes slowly (secular variation). If the model epoch is outdated, the reference field will be slightly wrong. | HDGM is updated more frequently and includes secular\u2011variation terms, ensuring the reference field stays current. |\n\n**Bottom line**\n\nDirectional drillers rely on the Earth\u2019s magnetic field to determine the drill\u2011string attitude. The biggest pitfall is that the magnetic field measured in\u2011hole is contaminated by local anomalies and by the coarse resolution of standard global models. The High\u2011Definition Geomagnetic Model (HDGM) mitigates these errors by delivering a high\u2011resolution, up\u2011to\u2011date magnetic field map that captures small\u2011scale variations, thereby improving the accuracy of the orientation and reducing costly drilling mistakes.",
+  "messages": [
+    {
+      "content": "How do directional drillers use the Earth's magnetic field for underground orientation, and what is a major source of error in this process that the High Definition Geomagnetic Model (HDGM) is designed to address?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "62f808bb-a5c4-4641-ae66-f559d074b17d",
+      "example": false
+    },
+    {
+      "content": "**How directional drillers use the Earth\u2019s magnetic field**\n\n1. **Magnetometer\u2011based navigation**  \n   - A small, high\u2011sensitivity magnetometer is mounted on the drill string (usually in the drill pipe or in a dedicated \u201cmagnetometer\u2011pipe\u201d section).  \n   - As the drill bit advances, the magnetometer continuously records the three\u2011component magnetic field vector **B** = (Bx, By, Bz) in the drill\u2011string reference frame.  \n   - The measured field is compared to a *reference* magnetic field that is expected at the drill\u2019s geographic location and depth.  \n   - By solving for the rotation that aligns the measured vector with the reference vector, the drill\u2011string attitude (inclination and azimuth) is inferred.  \n   - This attitude is then used in a *directional drilling* system (often coupled with a gyroscope or a \u201cdownhole compass\u201d) to steer the bit toward a target (e.g., a reservoir zone or a wellbore intersection).\n\n2. **Reference field sources**  \n   - The reference field is usually taken from a global geomagnetic model such as the World Magnetic Model (WMM) or the International Geomagnetic Reference Field (IGRF).  \n   - These models provide the expected magnetic field components at any point on Earth for a given epoch.\n\n**Major source of error that the HDGM addresses**\n\n| Error source | Why it matters for drilling | How HDGM helps |\n|--------------|----------------------------|----------------|\n| **Local magnetic anomalies** (e.g., ferrous drill\u2011pipe, cuttings, nearby ore bodies) | The magnetometer measures the *sum* of the Earth\u2019s field and any local disturbances. If the local field is not accurately known, the inferred attitude can be off by several degrees, leading to a mis\u2011steered well. | HDGM incorporates high\u2011resolution, site\u2011specific magnetic data (from satellite, airborne, and ground surveys) that capture small\u2011scale anomalies. By providing a more accurate baseline field, it reduces the mismatch between measured and expected fields. |\n| **Coarse spatial resolution of standard models** (WMM/IGRF) | These models are typically 1\u00b0\u20132\u00b0 grid\u2011spaced. At a drill site, the true field can vary by tens of nanoteslas over a few kilometers, which is significant for precise navigation. | HDGM offers a finer grid (often <\u202f0.1\u00b0) and incorporates recent observations, yielding a more accurate field estimate at the exact drill location. |\n| **Temporal drift** | The Earth\u2019s field changes slowly (secular variation). If the model epoch is outdated, the reference field will be slightly wrong. | HDGM is updated more frequently and includes secular\u2011variation terms, ensuring the reference field stays current. |\n\n**Bottom line**\n\nDirectional drillers rely on the Earth\u2019s magnetic field to determine the drill\u2011string attitude. The biggest pitfall is that the magnetic field measured in\u2011hole is contaminated by local anomalies and by the coarse resolution of standard global models. The High\u2011Definition Geomagnetic Model (HDGM) mitigates these errors by delivering a high\u2011resolution, up\u2011to\u2011date magnetic field map that captures small\u2011scale variations, thereby improving the accuracy of the orientation and reducing costly drilling mistakes.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:35:05.94264008Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 15953548547,
+        "load_duration": 284825458,
+        "prompt_eval_count": 1347,
+        "prompt_eval_duration": 325463543,
+        "eval_count": 2042,
+        "eval_duration": 13942999427,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--4e0e684e-b420-4cc8-afdb-0b29e50497ab-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1347,
+        "output_tokens": 2042,
+        "total_tokens": 3389
+      }
+    }
+  ],
+  "id": "Q48",
+  "condition": "no_rag",
+  "question": "How do directional drillers use the Earth's magnetic field for underground orientation, and what is a major source of error in this process that the High Definition Geomagnetic Model (HDGM) is designed to address?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

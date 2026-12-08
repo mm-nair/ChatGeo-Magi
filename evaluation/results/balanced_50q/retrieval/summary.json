@@ -1,0 +1,57 @@
+{
+  "preset": "stella_s2p_cosine",
+  "k": 4,
+  "total_questions": 50,
+  "scored_questions": 50,
+  "hits_at_4": 40,
+  "hit_at_4": 0.8,
+  "recall_at_4": 0.7316666666666667,
+  "precision_at_4": 0.28,
+  "support_coverage_at_4": 0.78,
+  "total_slots_scored": 200,
+  "unique_chunks_scored": 191,
+  "unique_chunks_all": 191,
+  "max_chunk_frequency_scored": 2,
+  "top_repeated_chunks_scored": [
+    [
+      "2dd2ccd43f20ce3e21e8b7c3c54b557aee7ca0212f2e0d5c6c178aaf5668e0c3",
+      2
+    ],
+    [
+      "d7fa840eb04b4983ec886224d2249394661d5003967df9836cdef4fa9c55ecd1",
+      2
+    ],
+    [
+      "28936e5e3f1fc78213cdb3aacf47b14c4a5cbe2eac93b7fb26c59cae7719ac40",
+      2
+    ],
+    [
+      "c481e43fd06be583988806d640f86915af199bcf1d95caddc128f56833bf785b",
+      2
+    ],
+    [
+      "a683857e8ad5c0caed89c54dc1bf3715dcde303c68e7c647b905e8c4e272d4b4",
+      2
+    ],
+    [
+      "0c0d7576dac848a1208ef507e6f8d49783db9efcb0749e669d7e0891de6b63b6",
+      2
+    ],
+    [
+      "937926aafaded992e39a59d58db7f9c16a157553b8493875acdb392979a6dc3a",
+      2
+    ],
+    [
+      "12ac8b3480c572529d32df680b442437f9d3ba3ff4ab6f059f3d86f780899aab",
+      2
+    ],
+    [
+      "b3b9d6478f20f8b30ebe2b4e0dd49574e464280808d1c46b36f10993cf870b3c",
+      2
+    ],
+    [
+      "33616d8bf405d535f415dc0d2039fe9d4efd63642b749fd99d27b4390826861a",
+      1
+    ]
+  ]
+}
