@@ -72,28 +72,37 @@ def plot_retrieval(results_dir: Path = RESULTS_DIR, output_dir: Path = OUTPUT_DI
     apply_style()
     overall = read_csv_rows(Path(results_dir) / "retrieval_summary.csv")[0]
 
+    scored_questions = int(overall["scored_questions"])
+    hit_rate = float(overall["hit_at_4"]) * 100.0
+    recall_rate = float(overall["recall_at_4"]) * 100.0
+
     entries = [
         (
-            f"All questions (n={int(overall['scored_questions'])})",
-            int(overall["hits_at_4"]),
-            int(overall["scored_questions"]),
-            float(overall["hit_at_4"]) * 100.0,
+            f"Hit@4\n(n={scored_questions} questions)",
+            f"{hit_rate:.1f}%",
+            hit_rate,
             COLORS["navy"],
+        ),
+        (
+            f"Mean Recall@4\n(n={scored_questions} questions)",
+            f"{recall_rate:.1f}%",
+            recall_rate,
+            COLORS["teal"],
         ),
     ]
 
     fig, ax = plt.subplots(figsize=FIGSIZE_RETRIEVAL, layout="constrained")
     x = np.arange(len(entries))
-    rates = [item[3] for item in entries]
-    colors = [item[4] for item in entries]
+    rates = [item[2] for item in entries]
+    colors = [item[3] for item in entries]
 
     ax.set_axisbelow(True)
-    bars = ax.bar(x, rates, width=0.4, color=colors)
-    for bar, (_, hits, total, rate, _) in zip(bars, entries):
+    bars = ax.bar(x, rates, width=0.5, color=colors)
+    for bar, (_, value_label, rate, _) in zip(bars, entries):
         ax.text(
             bar.get_x() + bar.get_width() / 2.0,
             rate + 1.8,
-            f"{hits}/{total} ({rate:.1f}%)",
+            value_label,
             ha="center",
             va="bottom",
             fontsize=FONT_SIZE - 0.5,
@@ -101,12 +110,12 @@ def plot_retrieval(results_dir: Path = RESULTS_DIR, output_dir: Path = OUTPUT_DI
             color="#222222",
         )
 
-    ax.set_xlim(-0.6, 0.6)
+    ax.set_xlim(-0.55, 1.55)
     ax.set_ylim(0, 100)
     ax.set_yticks([0, 20, 40, 60, 80, 100])
     ax.set_xticks(x)
     ax.set_xticklabels([item[0] for item in entries])
-    ax.set_ylabel("Top-4 retrieval hit rate (%)")
+    ax.set_ylabel("Top-4 retrieval performance (%)")
     ax.grid(axis="y", linestyle="--", alpha=0.35)
 
     return save_figure(fig, Path(output_dir) / "retrieval_performance", export_png=export_png)
