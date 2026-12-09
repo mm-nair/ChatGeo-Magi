@@ -205,6 +205,10 @@ def plot_question_differences(results_dir: Path = RESULTS_DIR, output_dir: Path 
     qids = [row["id"] for row in question_rows]
     xq = np.arange(len(qids))
     diffs_15_nr = [float(row["diff_15doc_minus_norag_gpt4omini"]) for row in question_rows]
+    empty_pairs = [
+        row["no_rag_empty"] == "True" or row["rag_15doc_empty"] == "True"
+        for row in question_rows
+    ]
 
     fig, ax = plt.subplots(figsize=FIGSIZE_QUESTIONS, layout="constrained")
     ax.set_axisbelow(True)
@@ -214,7 +218,20 @@ def plot_question_differences(results_dir: Path = RESULTS_DIR, output_dir: Path 
         for d in diffs_15_nr
     ]
     bars = ax.bar(xq, diffs_15_nr, width=0.62, color=bar_colors, zorder=2)
+    for bar, empty_pair in zip(bars, empty_pairs):
+        if empty_pair:
+            bar.set_hatch("////")
+            bar.set_edgecolor("white")
+            bar.set_linewidth(0)
     ax.axhline(0.0, color="#222222", linewidth=1.0, zorder=3)
+    unchanged_positions = [x for x, d in zip(xq, diffs_15_nr) if abs(d) <= 1e-9]
+    ax.scatter(
+        unchanged_positions,
+        [0.0] * len(unchanged_positions),
+        s=16,
+        color=COLORS["gray"],
+        zorder=4,
+    )
 
     for bar, d in zip(bars, diffs_15_nr):
         if abs(d) > 1e-9:
@@ -233,6 +250,14 @@ def plot_question_differences(results_dir: Path = RESULTS_DIR, output_dir: Path 
     legend_handles = [
         mpatches.Patch(facecolor=COLORS["teal"], label="Improved"),
         mpatches.Patch(facecolor=COLORS["vermilion"], label="Worsened"),
+        plt.Line2D(
+            [], [], marker="o", linestyle="none", markersize=4,
+            color=COLORS["gray"], label="Unchanged",
+        ),
+        mpatches.Patch(
+            facecolor="white", edgecolor="#555555", hatch="////",
+            label="Pair contains an empty response",
+        ),
     ]
 
     ax.set_xlim(-0.7, len(qids) - 0.3)
@@ -242,7 +267,7 @@ def plot_question_differences(results_dir: Path = RESULTS_DIR, output_dir: Path 
     ax.set_xticks(xq)
     ax.set_xticklabels(qids, fontsize=FONT_SIZE - 1.5, rotation=90)
     ax.set_xlabel("Question")
-    ax.set_ylabel("Score diff (15-doc RAG & No RAG)")
+    ax.set_ylabel("Score difference (RAG minus no RAG)")
     ax.grid(axis="y", linestyle="--", alpha=0.35)
     ax.legend(
         handles=legend_handles,

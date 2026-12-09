@@ -1,6 +1,9 @@
 # ChatGeo-Magi Evaluation
 
-This folder holds the evaluation reported in the revised manuscript. The final system is the agentic ChatGeo-Magi (`agentic/`) running GPT-OSS 20B through Ollama, with retrieval over a 15-document public corpus and NOAA calculator tools. All headline results come from the balanced 50-question benchmark (experiment version `balanced_50q_v2`) and the 20-prompt NOAA tool-calling benchmark (16 valid requests, 4 deliberately invalid).
+This folder holds the data, scripts and results for the evaluation in the revised manuscript. The evaluated system is the agentic ChatGeo-Magi (`agentic/`) running GPT-OSS 20B through Ollama, with retrieval over a 15-document corpus and NOAA calculator tools. There are two benchmarks:
+
+- **RAG benchmark:** 50 questions, experiment version `balanced_50q_v2`.
+- **Tool-calling benchmark:** 20 NOAA prompts, 16 valid and 4 deliberately invalid.
 
 ## Results
 
@@ -13,30 +16,40 @@ This folder holds the evaluation reported in the revised manuscript. The final s
 | Paired difference, RAG minus no-RAG | +0.154 (95% CI +0.058 to +0.256) |
 | Questions improved / unchanged / worse | 25 / 13 / 12 |
 | Paired difference without the 6 pairs that contain an empty answer | +0.102 (95% CI +0.032 to +0.177, n = 44) |
+| Paired difference without the 11 pairs that contain a token-limited answer | +0.097 (95% CI +0.026 to +0.174, n = 39) |
+| Tool selection / execution / numerical agreement | 16/16 / 16/16 / 16/16 |
+| Exact parameters and call order | 12/16 |
+| Reference numbers / returned model in final answer | 15/16 / 16/16 |
+| Plot data agreement | 1/1 |
+| Invalid requests rejected (manual label) | 3/4 |
 
-Tool-calling results are in `results/tool_summary.json`.
+## Configuration
 
-## Methods
-
-**Benchmark.** One 50-question benchmark is used for both retrieval and answer correctness. Questions were allocated across all 15 corpus documents (at most 6 per document). [`goldens.py`](goldens.py) gave GPT-4.1 (temperature 0, seed 20261208) six-chunk excerpts spread evenly through each document, never a truncated concatenation of the corpus. A question was accepted only if:
-
-- its supporting quote matched the source chunk verbatim,
-- it did not refer to the source text,
-- it did not duplicate an earlier question, and
-- a separate GPT-4.1 pass judged the answer supported, self-contained, non-trivial and accurate.
-
-The two-page NCEI overview supports one question rather than two. One near-duplicate (Q39) was replaced before inference. The set was frozen before any model was run.
-
-**Relevance.** For each question, GPT-4.1 judged which chunks in the top-20 retrieval pool, plus the source chunk and its neighbours, alone give sufficient evidence for the answer. The pool is deeper than k = 4, so every chunk that can count toward Hit@4 was judged. These labels are model-generated and not expert-verified.
+**Benchmark.**
+- **Questions:** 50, from all 15 corpus documents, at most 6 per document.
+- **Generation:** GPT-4.1 (temperature 0, seed 20261208), working from six-chunk excerpts of each document ([`goldens.py`](goldens.py)).
+- **Acceptance checks:** a question was kept only if its supporting quote matched the source chunk verbatim, it was not a duplicate, and a second GPT-4.1 pass accepted it. Q39 was replaced before inference.
+- **Relevance labels:** GPT-4.1 judged the top-20 retrieval pool plus the source chunk and its neighbours.
+- Questions, answers and relevance labels are model-generated and not expert-verified.
 
 **Retrieval.** NovaSearch/stella_en_1.5B_v5 (revision `7817065102fd9e1b031fe874e910c01f40b2f001`), 1024-dimensional normalized embeddings, cosine distance, s2p query prompt, 1000/200 character chunks, 8,863 chunks, top-4 results. Chunk IDs are SHA-256 hashes of chunk text, source file, page and start index ([`public_retrieval.py`](public_retrieval.py)).
 
-**Answer correctness.**
+**Answering.**
+- **Model:** GPT-OSS 20B, Ollama digest `17052f91a42e97930aa6e28a6c6c06a983e6a58dbb00434885a0cf5313e376f7`.
+- **Settings:** temperature 0, seed 20261115, 8192-token context, 2048-token output limit.
+- **Conditions:** each question was answered once with and once without the retriever, each in a fresh session. The calculator and plotting tools were available in both conditions.
+- **App settings differ:** the interactive app uses Ollama's default generation settings instead of these.
 
-- GPT-OSS 20B (Ollama digest `17052f91a42e97930aa6e28a6c6c06a983e6a58dbb00434885a0cf5313e376f7`; temperature 0, seed 20261115, 8192-token context, 2048-token output limit) answered every question with and without the retrieval tool, giving 100 responses in fresh sessions.
-- GPT-4o-mini (`gpt-4o-mini-2024-07-18`) scored each response 0–10 against the reference with the rubric in [`openai_reference_judge.py`](openai_reference_judge.py), after passing five calibration cases. Scores were normalized to 0–1.
-- Confidence intervals are percentile bootstraps over question pairs (100,000 resamples, seed 20261115; [`benchmark_metrics.py`](benchmark_metrics.py)).
-- Empty responses are kept and score 0.
+**Judging.**
+- **Judge:** GPT-4o-mini (`gpt-4o-mini-2024-07-18`) scored each response 0–10 against the reference answer, using the rubric and five calibration cases in [`openai_reference_judge.py`](openai_reference_judge.py).
+- **Scores:** normalized to 0–1. Empty responses score 0.
+- **Confidence intervals:** percentile bootstraps over question pairs, 100,000 resamples, seed 20261115 ([`benchmark_metrics.py`](benchmark_metrics.py)).
+
+**Tool calling.**
+- **Run:** same model and settings, with calculator and plotting tools only.
+- **Code revision:** the traces were recorded at an earlier revision, commit `9120ca0` with uncommitted changes, not the current code.
+- **References:** collected by querying the NOAA calculator directly with the `query_without_key` parameters in `benchmarks/tool_expected.json`. Tolerances are 0.011° for angles and 0.11 nT for field values.
+- **Invalid-request labels (T17–T20):** assigned by reading the traces. `score_live_tools.py` does not produce them.
 
 ## Files
 
@@ -53,32 +66,61 @@ The two-page NCEI overview supports one question rather than two. One near-dupli
 | `results/balanced_50q/judge/` | Raw judge scores and reasons for all 100 responses, calibration results, and judge metadata |
 | `results/balanced_50q/index/` | Metadata of the Chroma index used (configuration hash, document hashes, chunk count, dimension) |
 | `results/balanced_50q/run_pipeline.sh` | The exact commands executed on the evaluation VM |
-| `results/tool_calling/` | The 20 raw tool-calling traces and the NOAA reference responses |
+| `results/tool_calling/` | The 20 raw tool-calling traces with run metadata and generated plots, and the raw NOAA reference responses |
+| `results/london_case_study/` | The London case-study trace, response, plot and metadata |
 | `plot_outputs/` | The three publication figures (PDF and PNG) |
 | `archive/benchmark_v1_25q/` | The retired 25-question and 14-question held-out benchmarks and their results, kept for reference only |
 
 Raw records keep the paths of the machine they were produced on.
 
+The corpus documents are not included. Some need publisher access (`Encyclopedia_of_Geomagnetism.pdf`), and some manifest links point to catalogue or product pages rather than files (`geomag_chap01/03/07.pdf`, `Geomagnetism_history.pdf`, `wmm_25.txt`). Retrieval reproduces exactly only with files that match the manifest hashes.
+
 ## Reproducing
 
-From the repository root, inside `nix develop` or with `evaluation/requirements.txt` installed:
+### Recompute the saved statistics
+
+These steps need no model, API key or documents. Run them from the repository root, inside `nix develop` or after `pip install -r evaluation/requirements.txt`. `nix develop` provides only these packages. The commands write only to `/tmp/cgm-check`.
 
 ```bash
-python evaluation/openai_reference_judge.py --from-scores evaluation/results/balanced_50q/judge/all_scores.json --results-dir evaluation/results --benchmark evaluation/benchmarks/retrieval.json --traces evaluation/results/balanced_50q/inference
-python evaluation/score_live_tools.py --traces evaluation/results/tool_calling/traces --output tool_rescored
-python evaluation/plots.py
+mkdir -p /tmp/cgm-check
+cp evaluation/results/retrieval_per_question.csv /tmp/cgm-check/
+python evaluation/openai_reference_judge.py --from-scores evaluation/results/balanced_50q/judge/all_scores.json --results-dir /tmp/cgm-check --benchmark evaluation/benchmarks/retrieval.json --traces evaluation/results/balanced_50q/inference
+for name in rag_statistical_summary.json rag_question_scores.csv rag_model_scores.csv; do diff evaluation/results/$name /tmp/cgm-check/$name; done
+python evaluation/score_live_tools.py --traces evaluation/results/tool_calling/traces --output /tmp/cgm-check/tools
+python evaluation/plots.py --output-dir /tmp/cgm-check/figures
+python -m unittest discover -s evaluation/tests
 ```
 
-The first command rebuilds the RAG statistics from the saved judge scores, the second re-scores the tool traces, and the third regenerates the figures. None of them needs a model or API key.
+What to expect:
 
-Rerunning retrieval needs the corpus PDFs and a cached Stella model, with `agentic/requirements.txt` installed. Building the index with `build_public_index.py` (omit `--skip-build`) takes a GPU. Identical chunk IDs require the same text extraction as the original run: pypdf 5.1.0, langchain-community 0.3.19, langchain-text-splitters 0.3.6 and chromadb 1.0.13 under Python 3.11.2. The full package list is in `results/balanced_50q/inference/metadata.json`. The Chroma index itself (about 600 MB) is not stored in the repository.
+- **RAG statistics.** The judge script rebuilds them from the saved scores, and the `diff` loop should print nothing. The script reads per-question retrieval hits from `--results-dir`, which is why that file is copied first.
+- **Token-limited pairs.** The 11-pair result is not written by any script. It excludes pairs where either trace's last model message has `done_reason` `length`.
+- **Tool metrics.** The re-scored `tool_summary.json` matches `results/tool_summary.json` except for the manually added `invalid_request_handling` block.
 
-New inference uses `run_revision_inference.py` with the model digest above, and judging uses `openai_reference_judge.py` with `OPENAI_API_KEY`. The commands are in `results/balanced_50q/run_pipeline.sh`.
+### Regenerate the publication figures
 
-## Limitations
+`python evaluation/plots.py` overwrites `plot_outputs/`. Use `--output-dir` to write the figures elsewhere, or `--figure retrieval`, `rag` or `questions` to draw a single figure.
 
-- Questions, reference answers and relevance labels were generated and checked by GPT-4.1 and have not been reviewed by a geomagnetism expert.
-- GPT-4o-mini is the only correctness judge.
-- Seven responses are empty because the model reached its 2048-token output limit: Q15 RAG, Q31 both conditions, and Q44, Q46, Q47 and Q50 without RAG.
-- The RAG agent called the retriever on 31 of 50 questions, so the RAG condition measures the agent as deployed.
-- Three questions concern a December 2023 report and are time-dependent.
+### Rerun retrieval, inference and judging
+
+Rerunning these stages needs:
+
+- the corpus files in `agentic/data/`,
+- `agentic/requirements.txt` installed,
+- a cached Stella model,
+- Ollama with the model digest above,
+- a GPU (the original run used a 40 GB A100),
+- `OPENAI_API_KEY` for judging.
+
+Identical chunk IDs require pypdf 5.1.0, langchain-community 0.3.19, langchain-text-splitters 0.3.6 and chromadb 1.0.13 under Python 3.11.2. The full package list is in `results/balanced_50q/inference/metadata.json`. The Chroma index (about 600 MB) is not stored; build it with `build_public_index.py` without `--skip-build`.
+
+The commands are in `results/balanced_50q/run_pipeline.sh`, with the evaluation VM's paths. Some scripts write into the repository by default, so point these options at new paths to keep the committed files:
+
+- `goldens.py` writes `benchmarks/retrieval.json` and `goldens.csv` unless `--benchmark` and `--goldens` are given.
+- `build_public_index.py` and `openai_reference_judge.py` write summaries into `--results-dir`.
+
+`run_revision_inference.py` refuses to write into an existing output directory.
+
+### Recreate the NOAA reference values
+
+The collection script is not part of the current tree. Recreating the references needs `CALC_API_KEY` and `GEOCODE_API_KEY`, and means querying the calculator with the `query_without_key` parameters in `benchmarks/tool_expected.json`. The live service may return different values from the saved responses (calculator version 1.2.1).
