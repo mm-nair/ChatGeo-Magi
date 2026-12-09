@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**The two fundamental magnetic quantities**\n\n| Quantity | Symbol | Units | What it represents (physical interpretation) |\n|----------|--------|-------|----------------------------------------------|\n| **Magnetic flux density** | **B** | tesla (T) or gauss (G) | The amount of magnetic flux that passes through a unit area perpendicular to the field. It is the field that exerts a force on a moving electric charge (Lorentz force) and is what most magnetometers (fluxgate, Hall\u2011effect, etc.) directly measure. |\n| **Magnetic field intensity** | **H** | ampere\u2011metre\u207b\u00b9 (A\u202fm\u207b\u00b9) | The \u201cmagnetizing force\u201d that produces the magnetic field. In free space it is proportional to the current that generates the field (Amp\u00e8re\u2019s law). In a material it is related to the magnetization **M** of the medium. It is derived from **B** via the relation **B = \u03bc\u2080 (H + M)**, where \u03bc\u2080 is the permeability of free space. |\n\n---\n\n### How they are measured or observed\n\n| Quantity | Typical measurement | Practical effect |\n|----------|---------------------|------------------|\n| **B** | Fluxgate or Hall\u2011effect magnetometers directly sense the magnetic flux density. The sensor\u2019s magnetic core or Hall element responds to the local magnetic field, producing a voltage proportional to **B**. | Determines the Earth\u2019s magnetic field strength at a point; used for navigation, geophysical surveys, and space\u2011weather monitoring. |\n| **H** | Not measured directly in most field surveys. Instead, **H** is calculated from the measured **B** and the known magnetic permeability of the surrounding medium (often taken as \u03bc\u2080 for air). | Used in theoretical calculations (e.g., Amp\u00e8re\u2019s law, magnetic energy density) and in engineering contexts where the magnetizing force of currents or permanent magnets is of interest. |\n\n---\n\n### Why they are considered \u201cfundamental\u201d\n\n- **B** is the primary observable of the magnetic field; all other magnetic quantities (declination, inclination, total intensity, horizontal/vertical components, etc.) are derived from its vector components.\n- **H** is the source term in Maxwell\u2019s equations for magnetostatics; it tells us how currents or magnetized materials generate the field. Knowing **H** allows us to predict how the field will change when the source changes.\n\nIn geomagnetism, the Earth\u2019s magnetic field is usually reported in terms of **B** (total intensity, declination, inclination). The field intensity **H** is implicitly involved in the physics that generates **B**, but it is rarely quoted directly in field surveys because it requires knowledge of the medium\u2019s permeability.\n\n**References**\n\n- NOAA National Centers for Environmental Information, *Geomagnetism* (https://www.ngdc.noaa.gov/geomag/).\n- USGS, *Earth\u2019s Magnetic Field* (https://www.usgs.gov/centers/eros/science/earths-magnetic-field).",
+  "messages": [
+    {
+      "content": "What are the two fundamental magnetic quantities from which all other magnetic quantities are derived, and how are they physically interpreted in terms of their measurement or effect?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "4eda1c50-92fe-467b-8b7c-ece9e5b7f879",
+      "example": false
+    },
+    {
+      "content": "**The two fundamental magnetic quantities**\n\n| Quantity | Symbol | Units | What it represents (physical interpretation) |\n|----------|--------|-------|----------------------------------------------|\n| **Magnetic flux density** | **B** | tesla (T) or gauss (G) | The amount of magnetic flux that passes through a unit area perpendicular to the field. It is the field that exerts a force on a moving electric charge (Lorentz force) and is what most magnetometers (fluxgate, Hall\u2011effect, etc.) directly measure. |\n| **Magnetic field intensity** | **H** | ampere\u2011metre\u207b\u00b9 (A\u202fm\u207b\u00b9) | The \u201cmagnetizing force\u201d that produces the magnetic field. In free space it is proportional to the current that generates the field (Amp\u00e8re\u2019s law). In a material it is related to the magnetization **M** of the medium. It is derived from **B** via the relation **B = \u03bc\u2080 (H + M)**, where \u03bc\u2080 is the permeability of free space. |\n\n---\n\n### How they are measured or observed\n\n| Quantity | Typical measurement | Practical effect |\n|----------|---------------------|------------------|\n| **B** | Fluxgate or Hall\u2011effect magnetometers directly sense the magnetic flux density. The sensor\u2019s magnetic core or Hall element responds to the local magnetic field, producing a voltage proportional to **B**. | Determines the Earth\u2019s magnetic field strength at a point; used for navigation, geophysical surveys, and space\u2011weather monitoring. |\n| **H** | Not measured directly in most field surveys. Instead, **H** is calculated from the measured **B** and the known magnetic permeability of the surrounding medium (often taken as \u03bc\u2080 for air). | Used in theoretical calculations (e.g., Amp\u00e8re\u2019s law, magnetic energy density) and in engineering contexts where the magnetizing force of currents or permanent magnets is of interest. |\n\n---\n\n### Why they are considered \u201cfundamental\u201d\n\n- **B** is the primary observable of the magnetic field; all other magnetic quantities (declination, inclination, total intensity, horizontal/vertical components, etc.) are derived from its vector components.\n- **H** is the source term in Maxwell\u2019s equations for magnetostatics; it tells us how currents or magnetized materials generate the field. Knowing **H** allows us to predict how the field will change when the source changes.\n\nIn geomagnetism, the Earth\u2019s magnetic field is usually reported in terms of **B** (total intensity, declination, inclination). The field intensity **H** is implicitly involved in the physics that generates **B**, but it is rarely quoted directly in field surveys because it requires knowledge of the medium\u2019s permeability.\n\n**References**\n\n- NOAA National Centers for Environmental Information, *Geomagnetism* (https://www.ngdc.noaa.gov/geomag/).\n- USGS, *Earth\u2019s Magnetic Field* (https://www.usgs.gov/centers/eros/science/earths-magnetic-field).",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:26:19.912456118Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7819263581,
+        "load_duration": 272903286,
+        "prompt_eval_count": 1377,
+        "prompt_eval_duration": 318859679,
+        "eval_count": 966,
+        "eval_duration": 6551121118,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--ee72a8e1-0b0e-477b-81db-dd2c8b1986e6-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1377,
+        "output_tokens": 966,
+        "total_tokens": 2343
+      }
+    }
+  ],
+  "id": "Q22",
+  "condition": "rag",
+  "question": "What are the two fundamental magnetic quantities from which all other magnetic quantities are derived, and how are they physically interpreted in terms of their measurement or effect?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

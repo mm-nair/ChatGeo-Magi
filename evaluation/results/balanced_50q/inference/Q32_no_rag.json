@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "The magnetic observatory that Carl Friedrich\u202fGauss founded in G\u00f6ttingen in 1835 was a watershed moment for geomagnetism for several reasons:\n\n| Significance | What it meant for Earth\u2011magnetism |\n|--------------|-----------------------------------|\n| **First systematic, long\u2011term magnetic record** | Prior to G\u00f6ttingen, magnetic observations were sporadic and often made with crude instruments. Gauss\u2019s station collected daily measurements of declination, inclination, and total intensity with a precision that was unprecedented at the time. This created the first continuous, high\u2011quality time series that could be used to study secular variation. |\n| **Standardization of instruments and methods** | Gauss introduced the *magneto\u2011gravitational* apparatus and a rigorous observing protocol (e.g., fixed observation times, careful calibration). These standards were quickly adopted by other observatories, leading to a network of comparable data worldwide. |\n| **Foundation for the International Geomagnetic Reference Field (IGRF)** | The data from G\u00f6ttingen were the backbone of the first global magnetic field model (the *Gauss\u2013Gau\u00df* model) and later the IGRF. The observatory\u2019s records were used to determine the main\u2011field coefficients that describe the Earth\u2019s magnetic field at the surface. |\n| **Catalyst for theoretical advances** | Gauss used the observatory\u2019s data to develop the mathematical theory of the Earth\u2019s magnetic field, including the concept of the *magnetic potential* and the *spherical\u2011harmonic* expansion. His work laid the groundwork for modern geomagnetic modeling. |\n| **Educational and institutional legacy** | The observatory became a training ground for future geomagnetists and a model for scientific collaboration. It demonstrated that a dedicated, well\u2011instrumented station could produce data of lasting scientific value. |\n\nIn short, Gauss\u2019s G\u00f6ttingen observatory turned magnetic observation from a patchwork of anecdotal measurements into a disciplined, quantitative science. It provided the first reliable, long\u2011term data set that enabled the construction of global magnetic field models and the development of the mathematical framework that still underpins geomagnetic research today.",
+  "messages": [
+    {
+      "content": "What was the significance of the magnetic observatory established by Gauss in G\u00f6ttingen for the measurement of the Earth's magnetic field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "9719f6e2-b46d-4b3a-a517-ce1943f2b4ce",
+      "example": false
+    },
+    {
+      "content": "The magnetic observatory that Carl Friedrich\u202fGauss founded in G\u00f6ttingen in 1835 was a watershed moment for geomagnetism for several reasons:\n\n| Significance | What it meant for Earth\u2011magnetism |\n|--------------|-----------------------------------|\n| **First systematic, long\u2011term magnetic record** | Prior to G\u00f6ttingen, magnetic observations were sporadic and often made with crude instruments. Gauss\u2019s station collected daily measurements of declination, inclination, and total intensity with a precision that was unprecedented at the time. This created the first continuous, high\u2011quality time series that could be used to study secular variation. |\n| **Standardization of instruments and methods** | Gauss introduced the *magneto\u2011gravitational* apparatus and a rigorous observing protocol (e.g., fixed observation times, careful calibration). These standards were quickly adopted by other observatories, leading to a network of comparable data worldwide. |\n| **Foundation for the International Geomagnetic Reference Field (IGRF)** | The data from G\u00f6ttingen were the backbone of the first global magnetic field model (the *Gauss\u2013Gau\u00df* model) and later the IGRF. The observatory\u2019s records were used to determine the main\u2011field coefficients that describe the Earth\u2019s magnetic field at the surface. |\n| **Catalyst for theoretical advances** | Gauss used the observatory\u2019s data to develop the mathematical theory of the Earth\u2019s magnetic field, including the concept of the *magnetic potential* and the *spherical\u2011harmonic* expansion. His work laid the groundwork for modern geomagnetic modeling. |\n| **Educational and institutional legacy** | The observatory became a training ground for future geomagnetists and a model for scientific collaboration. It demonstrated that a dedicated, well\u2011instrumented station could produce data of lasting scientific value. |\n\nIn short, Gauss\u2019s G\u00f6ttingen observatory turned magnetic observation from a patchwork of anecdotal measurements into a disciplined, quantitative science. It provided the first reliable, long\u2011term data set that enabled the construction of global magnetic field models and the development of the mathematical framework that still underpins geomagnetic research today.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:29:38.60914848Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4688414139,
+        "load_duration": 284664994,
+        "prompt_eval_count": 1330,
+        "prompt_eval_duration": 320117186,
+        "eval_count": 547,
+        "eval_duration": 3700900102,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--5c22a130-d3a5-431f-8a50-92ea73ccc5cc-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1330,
+        "output_tokens": 547,
+        "total_tokens": 1877
+      }
+    }
+  ],
+  "id": "Q32",
+  "condition": "no_rag",
+  "question": "What was the significance of the magnetic observatory established by Gauss in G\u00f6ttingen for the measurement of the Earth's magnetic field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

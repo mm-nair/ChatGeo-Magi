@@ -1,0 +1,110 @@
+{
+  "calls": [
+    {
+      "id": "d1317a6f-5977-4dc1-844d-0ac55a100c29",
+      "name": "noaa_mag_api",
+      "args": {
+        "data_name": "inclination",
+        "start_time": "2026-01-01",
+        "end_time": "2026-01-01",
+        "location": "London"
+      },
+      "output": "{\"component\": \"inclination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2026, \"value\": 66.54089, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 51.5074456, \"longitude\": -0.1277653, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "success": true
+    }
+  ],
+  "final": "**Inclination in London on 2026\u201101\u201101**\n\n- **Value:**\u202f66.54\u202f\u00b0  \n- **Units:** degrees (positive values indicate a downward inclination toward the Earth\u2019s interior)  \n- **Model:**\u202fWMM\u20112025 (World Magnetic Model, 2025\u20112029 version)  \n- **Uncertainty:**\u202f\u00b1\u202f0.20\u202f\u00b0 (reported by the model)\n\nThis estimate comes from NOAA\u2019s geomagnetic calculator using the WMM\u20112025 model for the specified date and location.",
+  "messages": [
+    {
+      "content": "Give inclination in London on 2026-01-01.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "276a97cc-23eb-421e-90c8-91d5f0f42cdd",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:17.223667794Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1595349772,
+        "load_duration": 273877372,
+        "prompt_eval_count": 1257,
+        "prompt_eval_duration": 62332840,
+        "eval_count": 167,
+        "eval_duration": 1131795958,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--3e57ab35-bb25-48f7-ad37-245f5cb0a09e-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "noaa_mag_api",
+          "args": {
+            "data_name": "inclination",
+            "start_time": "2026-01-01",
+            "end_time": "2026-01-01",
+            "location": "London"
+          },
+          "id": "d1317a6f-5977-4dc1-844d-0ac55a100c29",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1257,
+        "output_tokens": 167,
+        "total_tokens": 1424
+      }
+    },
+    {
+      "content": "{\"component\": \"inclination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2026, \"value\": 66.54089, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 51.5074456, \"longitude\": -0.1277653, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "noaa_mag_api",
+      "id": "1b7b7b42-62bf-4370-b30d-2f7b4bcba333",
+      "tool_call_id": "d1317a6f-5977-4dc1-844d-0ac55a100c29",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Inclination in London on 2026\u201101\u201101**\n\n- **Value:**\u202f66.54\u202f\u00b0  \n- **Units:** degrees (positive values indicate a downward inclination toward the Earth\u2019s interior)  \n- **Model:**\u202fWMM\u20112025 (World Magnetic Model, 2025\u20112029 version)  \n- **Uncertainty:**\u202f\u00b1\u202f0.20\u202f\u00b0 (reported by the model)\n\nThis estimate comes from NOAA\u2019s geomagnetic calculator using the WMM\u20112025 model for the specified date and location.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:18.991835249Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1626185245,
+        "load_duration": 275693136,
+        "prompt_eval_count": 1783,
+        "prompt_eval_duration": 157951083,
+        "eval_count": 156,
+        "eval_duration": 1064029602,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--b5489e77-6a5e-48ec-ac1e-dc6a96a8f8a2-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1783,
+        "output_tokens": 156,
+        "total_tokens": 1939
+      }
+    }
+  ],
+  "id": "T02",
+  "condition": "tools_only",
+  "question": "Give inclination in London on 2026-01-01."
+}

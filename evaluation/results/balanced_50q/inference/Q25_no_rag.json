@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Characteristic alignment time (t\u2080)**  \nFor a *spherical* ferromagnetic grain settling in a viscous fluid (e.g., water) and aligning with the geomagnetic field, the classic depositional detrital\u2011remanent\u2011magnetism (DDRM) model gives\n\n\\[\n\\boxed{t_{0}\\;=\\;\\frac{6\\,\\eta}{\\mu_{0}\\,M_{\\mathrm{s}}\\,H}}\n\\]\n\nwhere  \n\n* **\u03b7** \u2013 dynamic viscosity of the fluid (water, \u2248\u202f1\u202fmPa\u00b7s at 20\u202f\u00b0C)  \n* **\u03bc\u2080** \u2013 permeability of free space (4\u03c0\u202f\u00d7\u202f10\u207b\u2077\u202fH\u202fm\u207b\u00b9)  \n* **M\u209b** \u2013 saturation magnetization of the grain (A\u202fm\u207b\u00b9)  \n* **H** \u2013 magnitude of the geomagnetic field (A\u202fm\u207b\u00b9, \u2248\u202f30\u201360\u202f\u00b5T \u2192 30\u201360\u202f\u00d7\u202f10\u207b\u2076\u202fT, so H\u202f\u2248\u202fB/\u03bc\u2080)\n\n---\n\n### Dependence on physical parameters\n\n| Parameter | Role in t\u2080 | Physical intuition |\n|-----------|------------|--------------------|\n| **Viscosity (\u03b7)** | Directly proportional | Higher viscosity \u2192 more drag \u2192 slower alignment |\n| **Saturation magnetization (M\u209b)** | Inversely proportional | Stronger magnetic moment \u2192 larger torque \u2192 faster alignment |\n| **Geomagnetic field (H)** | Inversely proportional | Stronger field \u2192 larger torque \u2192 faster alignment |\n| **Permeability (\u03bc\u2080)** | Inversely proportional | Constant for free space; sets the conversion between H and B |\n| **Grain size (radius r)** | **Cancels out** for a perfect sphere | For a sphere, the rotational drag (\u221d\u202fr\u00b3) and magnetic moment (\u221d\u202fr\u00b3) scale the same, so t\u2080 is size\u2011independent. For non\u2011spherical grains, a shape factor would re\u2011introduce size dependence. |\n\nThus, in the classic DDRM framework, the alignment time for a spherical grain in water depends only on the fluid\u2019s viscosity, the grain\u2019s saturation magnetization, the geomagnetic field strength, and the universal constant \u03bc\u2080. It is independent of the grain\u2019s radius.",
+  "messages": [
+    {
+      "content": "What is the characteristic alignment time (t\u2080) for a spherical ferromagnetic grain aligning with the geomagnetic field in water, and on which physical parameters does it depend according to the classic model of depositional detrital remanent magnetism?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "9c67c0cd-730c-48a3-8640-d0094728a0a0",
+      "example": false
+    },
+    {
+      "content": "**Characteristic alignment time (t\u2080)**  \nFor a *spherical* ferromagnetic grain settling in a viscous fluid (e.g., water) and aligning with the geomagnetic field, the classic depositional detrital\u2011remanent\u2011magnetism (DDRM) model gives\n\n\\[\n\\boxed{t_{0}\\;=\\;\\frac{6\\,\\eta}{\\mu_{0}\\,M_{\\mathrm{s}}\\,H}}\n\\]\n\nwhere  \n\n* **\u03b7** \u2013 dynamic viscosity of the fluid (water, \u2248\u202f1\u202fmPa\u00b7s at 20\u202f\u00b0C)  \n* **\u03bc\u2080** \u2013 permeability of free space (4\u03c0\u202f\u00d7\u202f10\u207b\u2077\u202fH\u202fm\u207b\u00b9)  \n* **M\u209b** \u2013 saturation magnetization of the grain (A\u202fm\u207b\u00b9)  \n* **H** \u2013 magnitude of the geomagnetic field (A\u202fm\u207b\u00b9, \u2248\u202f30\u201360\u202f\u00b5T \u2192 30\u201360\u202f\u00d7\u202f10\u207b\u2076\u202fT, so H\u202f\u2248\u202fB/\u03bc\u2080)\n\n---\n\n### Dependence on physical parameters\n\n| Parameter | Role in t\u2080 | Physical intuition |\n|-----------|------------|--------------------|\n| **Viscosity (\u03b7)** | Directly proportional | Higher viscosity \u2192 more drag \u2192 slower alignment |\n| **Saturation magnetization (M\u209b)** | Inversely proportional | Stronger magnetic moment \u2192 larger torque \u2192 faster alignment |\n| **Geomagnetic field (H)** | Inversely proportional | Stronger field \u2192 larger torque \u2192 faster alignment |\n| **Permeability (\u03bc\u2080)** | Inversely proportional | Constant for free space; sets the conversion between H and B |\n| **Grain size (radius r)** | **Cancels out** for a perfect sphere | For a sphere, the rotational drag (\u221d\u202fr\u00b3) and magnetic moment (\u221d\u202fr\u00b3) scale the same, so t\u2080 is size\u2011independent. For non\u2011spherical grains, a shape factor would re\u2011introduce size dependence. |\n\nThus, in the classic DDRM framework, the alignment time for a spherical grain in water depends only on the fluid\u2019s viscosity, the grain\u2019s saturation magnetization, the geomagnetic field strength, and the universal constant \u03bc\u2080. It is independent of the grain\u2019s radius.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:27:39.05238671Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14182466871,
+        "load_duration": 281700195,
+        "prompt_eval_count": 1357,
+        "prompt_eval_duration": 325067383,
+        "eval_count": 1811,
+        "eval_duration": 12340383151,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--e254c849-bc71-492e-b731-00941d7f1c87-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1357,
+        "output_tokens": 1811,
+        "total_tokens": 3168
+      }
+    }
+  ],
+  "id": "Q25",
+  "condition": "no_rag",
+  "question": "What is the characteristic alignment time (t\u2080) for a spherical ferromagnetic grain aligning with the geomagnetic field in water, and on which physical parameters does it depend according to the classic model of depositional detrital remanent magnetism?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

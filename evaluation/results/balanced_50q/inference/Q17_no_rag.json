@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Primary objective of modern magnetic observatories**\n\nThe main goal of today\u2019s ground\u2011based magnetic observatories is to provide a continuous, high\u2011precision record of the Earth\u2019s magnetic field that can be used for:\n\n| Purpose | Why it matters |\n|---------|----------------|\n| **Monitoring secular variation** | Detect slow changes (decades\u2011centuries) in the geomagnetic field that inform models of the liquid outer core and the geodynamo. |\n| **Identifying geomagnetic jerks and rapid transients** | Capture sudden changes in the field that are linked to core\u2011mantle interactions and can affect navigation, power grids, and satellite operations. |\n| **Supporting space\u2011weather forecasting** | Supply real\u2011time data for models that predict how solar\u2011wind disturbances will perturb the magnetosphere and ionosphere. |\n| **Providing reference data for navigation and surveying** | Supply accurate, time\u2011stable magnetic field values for compasses, inertial navigation systems, and geophysical surveys. |\n| **Enabling scientific research** | Offer a baseline for studies of core dynamics, mantle conductivity, and the coupling between the core, mantle, and crust. |\n\nIn short, the observatories aim to **measure the magnetic field with the highest possible precision and temporal resolution so that both slow secular changes and rapid geomagnetic events can be tracked and understood**.\n\n---\n\n**Typical resolution and sampling rates**\n\n| Parameter | Typical value | Notes |\n|-----------|---------------|-------|\n| **Field\u2011strength resolution** | **0.1\u202fnT to 0.5\u202fnT** (for the total field) | Achieved with modern fluxgate or optically pumped magnetometers. Some observatories report sub\u20110.1\u202fnT precision for the total field and ~0.5\u202fnT for the vector components. |\n| **Vector\u2011component resolution** | **0.5\u202fnT to 1\u202fnT** | X, Y, Z components are usually measured with slightly lower precision than the total field. |\n| **Sampling rate** | **1\u202fHz (1\u202fsample\u202fs\u207b\u00b9)** for routine continuous monitoring | Most observatories run a 1\u202fHz data stream that is archived and made available to the community. |\n| **High\u2011rate sampling** | **10\u202fHz to 100\u202fHz** for transient studies | Some stations (e.g., those in the INTERMAGNET network) provide a high\u2011rate stream for detecting geomagnetic storms, substorms, and other rapid events. |\n| **Data cadence for archived products** | **1\u202fmin or 1\u202fhour averages** | For long\u2011term studies, data are often binned into 1\u2011minute or 1\u2011hour averages to reduce noise. |\n\n**Sources**\n\n- INTERMAGNET: \u201cObservatory Data Quality and Standards\u201d (2023) \u2013 outlines the 1\u202fHz standard and 0.1\u202fnT resolution target.  \n- NOAA National Centers for Environmental Information (NCEI) \u2013 provides public data streams with 1\u202fHz sampling and sub\u2011nT precision.  \n- USGS Geomagnetism Program \u2013 documents the precision of modern fluxgate magnetometers and the typical sampling rates used in the Global Geomagnetic Reference Field (GGRF) updates.\n\nThese figures represent the **state\u2011of\u2011the\u2011art** for continuous, high\u2011resolution magnetic field monitoring worldwide.",
+  "messages": [
+    {
+      "content": "What is the primary objective of present-day magnetic observatories regarding the measurement of the Earth's magnetic field, and what are the typical resolution and sampling rates achieved?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "4b2c9157-ea2f-4141-990f-7c5f3d40d1e9",
+      "example": false
+    },
+    {
+      "content": "**Primary objective of modern magnetic observatories**\n\nThe main goal of today\u2019s ground\u2011based magnetic observatories is to provide a continuous, high\u2011precision record of the Earth\u2019s magnetic field that can be used for:\n\n| Purpose | Why it matters |\n|---------|----------------|\n| **Monitoring secular variation** | Detect slow changes (decades\u2011centuries) in the geomagnetic field that inform models of the liquid outer core and the geodynamo. |\n| **Identifying geomagnetic jerks and rapid transients** | Capture sudden changes in the field that are linked to core\u2011mantle interactions and can affect navigation, power grids, and satellite operations. |\n| **Supporting space\u2011weather forecasting** | Supply real\u2011time data for models that predict how solar\u2011wind disturbances will perturb the magnetosphere and ionosphere. |\n| **Providing reference data for navigation and surveying** | Supply accurate, time\u2011stable magnetic field values for compasses, inertial navigation systems, and geophysical surveys. |\n| **Enabling scientific research** | Offer a baseline for studies of core dynamics, mantle conductivity, and the coupling between the core, mantle, and crust. |\n\nIn short, the observatories aim to **measure the magnetic field with the highest possible precision and temporal resolution so that both slow secular changes and rapid geomagnetic events can be tracked and understood**.\n\n---\n\n**Typical resolution and sampling rates**\n\n| Parameter | Typical value | Notes |\n|-----------|---------------|-------|\n| **Field\u2011strength resolution** | **0.1\u202fnT to 0.5\u202fnT** (for the total field) | Achieved with modern fluxgate or optically pumped magnetometers. Some observatories report sub\u20110.1\u202fnT precision for the total field and ~0.5\u202fnT for the vector components. |\n| **Vector\u2011component resolution** | **0.5\u202fnT to 1\u202fnT** | X, Y, Z components are usually measured with slightly lower precision than the total field. |\n| **Sampling rate** | **1\u202fHz (1\u202fsample\u202fs\u207b\u00b9)** for routine continuous monitoring | Most observatories run a 1\u202fHz data stream that is archived and made available to the community. |\n| **High\u2011rate sampling** | **10\u202fHz to 100\u202fHz** for transient studies | Some stations (e.g., those in the INTERMAGNET network) provide a high\u2011rate stream for detecting geomagnetic storms, substorms, and other rapid events. |\n| **Data cadence for archived products** | **1\u202fmin or 1\u202fhour averages** | For long\u2011term studies, data are often binned into 1\u2011minute or 1\u2011hour averages to reduce noise. |\n\n**Sources**\n\n- INTERMAGNET: \u201cObservatory Data Quality and Standards\u201d (2023) \u2013 outlines the 1\u202fHz standard and 0.1\u202fnT resolution target.  \n- NOAA National Centers for Environmental Information (NCEI) \u2013 provides public data streams with 1\u202fHz sampling and sub\u2011nT precision.  \n- USGS Geomagnetism Program \u2013 documents the precision of modern fluxgate magnetometers and the typical sampling rates used in the Global Geomagnetic Reference Field (GGRF) updates.\n\nThese figures represent the **state\u2011of\u2011the\u2011art** for continuous, high\u2011resolution magnetic field monitoring worldwide.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:24:48.401707637Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7259594259,
+        "load_duration": 272286574,
+        "prompt_eval_count": 1336,
+        "prompt_eval_duration": 325447754,
+        "eval_count": 888,
+        "eval_duration": 6039211348,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--c694d0f7-ab5d-4ced-a606-fa78ceaeacc7-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1336,
+        "output_tokens": 888,
+        "total_tokens": 2224
+      }
+    }
+  ],
+  "id": "Q17",
+  "condition": "no_rag",
+  "question": "What is the primary objective of present-day magnetic observatories regarding the measurement of the Earth's magnetic field, and what are the typical resolution and sampling rates achieved?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

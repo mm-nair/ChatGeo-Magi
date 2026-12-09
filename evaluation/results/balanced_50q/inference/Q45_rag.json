@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "The World Magnetic Model (WMM) reports a **global root\u2011mean\u2011square error (RMSE)** for each magnetic\u2011field component (declination, inclination, total intensity, etc.).  The RMSE is built from **two distinct error sources** that are treated as independent:\n\n| Error source | What it represents | How it is estimated |\n|--------------|--------------------|---------------------|\n| **1. Truncation error** | The error that arises because the spherical\u2011harmonic expansion is truncated at a finite degree (12 for the WMM).  Higher\u2011degree terms that are omitted still contribute to the field, and their effect is approximated by the magnitude of the first omitted degree (or by a model\u2011specific truncation\u2011error estimate). | Calculated from the coefficients of the next higher degree (or from a pre\u2011computed truncation\u2011error table). |\n| **2. Coefficient\u2011uncertainty error** | The statistical uncertainty in the fitted spherical\u2011harmonic coefficients themselves, which propagates into the field components. | Derived from the covariance matrix of the fitted coefficients; the standard deviation of each component is propagated through the field equations. |\n\n### Combining the two errors\n\nBecause the two error sources are considered statistically independent, they are **combined in quadrature** (root\u2011sum\u2011square):\n\n\\[\n\\text{RMSE}_{\\text{component}} = \\sqrt{(\\text{truncation error})^{2} + (\\text{coefficient\u2011uncertainty error})^{2}}\n\\]\n\nThis gives the global RMSE for that component in the units of the component itself (e.g., degrees for declination/inclination, nanoteslas for total intensity).\n\n**Reference** \u2013 NOAA\u2019s WMM documentation (e.g., \u201cWMM\u20112020: The World Magnetic Model\u201d) explains that the global RMSE is computed by adding the truncation error and the coefficient\u2011uncertainty error in quadrature for each field component.",
+  "messages": [
+    {
+      "content": "What are the two main sources of error considered in the calculation of the global root-mean-square error (RMSE) for each component of the World Magnetic Model (WMM), and how are they combined?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "79513766-5e92-4a5a-99bc-25f1deb4f9b0",
+      "example": false
+    },
+    {
+      "content": "The World Magnetic Model (WMM) reports a **global root\u2011mean\u2011square error (RMSE)** for each magnetic\u2011field component (declination, inclination, total intensity, etc.).  The RMSE is built from **two distinct error sources** that are treated as independent:\n\n| Error source | What it represents | How it is estimated |\n|--------------|--------------------|---------------------|\n| **1. Truncation error** | The error that arises because the spherical\u2011harmonic expansion is truncated at a finite degree (12 for the WMM).  Higher\u2011degree terms that are omitted still contribute to the field, and their effect is approximated by the magnitude of the first omitted degree (or by a model\u2011specific truncation\u2011error estimate). | Calculated from the coefficients of the next higher degree (or from a pre\u2011computed truncation\u2011error table). |\n| **2. Coefficient\u2011uncertainty error** | The statistical uncertainty in the fitted spherical\u2011harmonic coefficients themselves, which propagates into the field components. | Derived from the covariance matrix of the fitted coefficients; the standard deviation of each component is propagated through the field equations. |\n\n### Combining the two errors\n\nBecause the two error sources are considered statistically independent, they are **combined in quadrature** (root\u2011sum\u2011square):\n\n\\[\n\\text{RMSE}_{\\text{component}} = \\sqrt{(\\text{truncation error})^{2} + (\\text{coefficient\u2011uncertainty error})^{2}}\n\\]\n\nThis gives the global RMSE for that component in the units of the component itself (e.g., degrees for declination/inclination, nanoteslas for total intensity).\n\n**Reference** \u2013 NOAA\u2019s WMM documentation (e.g., \u201cWMM\u20112020: The World Magnetic Model\u201d) explains that the global RMSE is computed by adding the truncation error and the coefficient\u2011uncertainty error in quadrature for each field component.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:33:43.453524005Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6229704597,
+        "load_duration": 273313072,
+        "prompt_eval_count": 1389,
+        "prompt_eval_duration": 318654562,
+        "eval_count": 753,
+        "eval_duration": 5108974690,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--9d67c911-39df-409c-b38f-27468f51bf9b-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1389,
+        "output_tokens": 753,
+        "total_tokens": 2142
+      }
+    }
+  ],
+  "id": "Q45",
+  "condition": "rag",
+  "question": "What are the two main sources of error considered in the calculation of the global root-mean-square error (RMSE) for each component of the World Magnetic Model (WMM), and how are they combined?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

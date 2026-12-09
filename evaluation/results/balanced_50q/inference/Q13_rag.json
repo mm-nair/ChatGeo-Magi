@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Conventional field elements at a point on the Earth\u2019s surface**\n\n| Element | Symbol | Typical units | What it represents |\n|---------|--------|---------------|---------------------|\n| **Total field intensity** | \\(F\\) |\u202fnT (nanotesla) | Magnitude of the magnetic field vector \\(\\mathbf{B}\\). |\n| **Declination** | \\(D\\) |\u202fdegrees | Angle between the geographic (true) north direction and the horizontal component of \\(\\mathbf{B}\\). Positive when east of true north, negative when west. |\n| **Inclination** | \\(I\\) |\u202fdegrees | Angle between \\(\\mathbf{B}\\) and the horizontal plane. Positive when the field points downward (into the Earth), negative when upward. |\n| **Horizontal intensity** | \\(H\\) |\u202fnT | Magnitude of the horizontal component of \\(\\mathbf{B}\\) (i.e., the projection of \\(\\mathbf{B}\\) onto the horizontal plane). |\n| **Vertical intensity** | \\(Z\\) |\u202fnT | Component of \\(\\mathbf{B}\\) perpendicular to the horizontal plane (positive downward). |\n| **Cartesian components** | \\(X, Y, Z\\) |\u202fnT | In a local geographic coordinate system: \\(X\\) points north, \\(Y\\) east, \\(Z\\) down. |\n| **Secular\u2011variation elements** | e.g., \\(D_{\\text{sv}}, I_{\\text{sv}}\\) |\u202f\u00b0\u202fyr\u207b\u00b9 or nT\u202fyr\u207b\u00b9 | Rate of change of the corresponding element over time. |\n\nThese elements are derived from the vector \\(\\mathbf{B}\\) that describes the Earth\u2019s magnetic field at a given location and time.\n\n---\n\n### Declination ( \\(D\\) )\n\n- **Definition**:  \n  \\[\n  D = \\arctan\\!\\left(\\frac{Y}{X}\\right)\n  \\]\n  where \\(X\\) is the northward component and \\(Y\\) the eastward component of the horizontal field.  \n- **Interpretation**:  \n  - \\(D = 0^\\circ\\): magnetic north aligns with geographic north.  \n  - \\(D > 0^\\circ\\): magnetic north is east of geographic north (eastward declination).  \n  - \\(D < 0^\\circ\\): magnetic north is west of geographic north (westward declination).  \n- **Units**: degrees (\u00b0).  \n- **Use**: Needed to correct compass bearings from magnetic to true north.\n\n---\n\n### Inclination ( \\(I\\) )\n\n- **Definition**:  \n  \\[\n  I = \\arctan\\!\\left(\\frac{Z}{H}\\right) = \\arctan\\!\\left(\\frac{Z}{\\sqrt{X^2+Y^2}}\\right)\n  \\]\n  where \\(Z\\) is the vertical component (downward positive) and \\(H\\) the horizontal intensity.  \n- **Interpretation**:  \n  - \\(I = 0^\\circ\\): field lies entirely in the horizontal plane.  \n  - \\(I > 0^\\circ\\): field points downward into the Earth.  \n  - \\(I < 0^\\circ\\): field points upward out of the Earth.  \n- **Units**: degrees (\u00b0).  \n- **Use**: Important for navigation, especially in aviation and marine contexts, and for interpreting magnetic surveys.\n\n---\n\n#### Quick reference for the relationships\n\n\\[\n\\begin{aligned}\nF &= \\sqrt{X^2 + Y^2 + Z^2} \\\\\nH &= \\sqrt{X^2 + Y^2} \\\\\nD &= \\tan^{-1}\\!\\left(\\frac{Y}{X}\\right) \\\\\nI &= \\tan^{-1}\\!\\left(\\frac{Z}{H}\\right)\n\\end{aligned}\n\\]\n\nAll angles are measured in the geographic (true) coordinate system unless otherwise noted. The sign convention for declination follows the International Association of Geomagnetism and Aeronomy (IAGA) standard: eastward is positive, westward negative. Inclination follows the same convention: downward is positive, upward negative.\n\n---\n\n**Sources**\n\n- NOAA National Centers for Environmental Information (NCEI) \u2013 *Geomagnetic Field Models*  \n- USGS \u2013 *Earth\u2019s Magnetic Field* (https://www.usgs.gov/).  \n- IAGA\u20112002: *Convention for the description of the Earth\u2019s magnetic field* (IAGA\u20112002, 2002).  \n\nThese conventions are universally adopted by geomagnetic research, navigation, and surveying communities worldwide.",
+  "messages": [
+    {
+      "content": "What are the conventional field elements used to describe the Earth's magnetic field at a point on its surface, and how are declination and inclination defined in this context?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "465b5f92-4c54-4f63-a672-623cbf22d7e5",
+      "example": false
+    },
+    {
+      "content": "**Conventional field elements at a point on the Earth\u2019s surface**\n\n| Element | Symbol | Typical units | What it represents |\n|---------|--------|---------------|---------------------|\n| **Total field intensity** | \\(F\\) |\u202fnT (nanotesla) | Magnitude of the magnetic field vector \\(\\mathbf{B}\\). |\n| **Declination** | \\(D\\) |\u202fdegrees | Angle between the geographic (true) north direction and the horizontal component of \\(\\mathbf{B}\\). Positive when east of true north, negative when west. |\n| **Inclination** | \\(I\\) |\u202fdegrees | Angle between \\(\\mathbf{B}\\) and the horizontal plane. Positive when the field points downward (into the Earth), negative when upward. |\n| **Horizontal intensity** | \\(H\\) |\u202fnT | Magnitude of the horizontal component of \\(\\mathbf{B}\\) (i.e., the projection of \\(\\mathbf{B}\\) onto the horizontal plane). |\n| **Vertical intensity** | \\(Z\\) |\u202fnT | Component of \\(\\mathbf{B}\\) perpendicular to the horizontal plane (positive downward). |\n| **Cartesian components** | \\(X, Y, Z\\) |\u202fnT | In a local geographic coordinate system: \\(X\\) points north, \\(Y\\) east, \\(Z\\) down. |\n| **Secular\u2011variation elements** | e.g., \\(D_{\\text{sv}}, I_{\\text{sv}}\\) |\u202f\u00b0\u202fyr\u207b\u00b9 or nT\u202fyr\u207b\u00b9 | Rate of change of the corresponding element over time. |\n\nThese elements are derived from the vector \\(\\mathbf{B}\\) that describes the Earth\u2019s magnetic field at a given location and time.\n\n---\n\n### Declination ( \\(D\\) )\n\n- **Definition**:  \n  \\[\n  D = \\arctan\\!\\left(\\frac{Y}{X}\\right)\n  \\]\n  where \\(X\\) is the northward component and \\(Y\\) the eastward component of the horizontal field.  \n- **Interpretation**:  \n  - \\(D = 0^\\circ\\): magnetic north aligns with geographic north.  \n  - \\(D > 0^\\circ\\): magnetic north is east of geographic north (eastward declination).  \n  - \\(D < 0^\\circ\\): magnetic north is west of geographic north (westward declination).  \n- **Units**: degrees (\u00b0).  \n- **Use**: Needed to correct compass bearings from magnetic to true north.\n\n---\n\n### Inclination ( \\(I\\) )\n\n- **Definition**:  \n  \\[\n  I = \\arctan\\!\\left(\\frac{Z}{H}\\right) = \\arctan\\!\\left(\\frac{Z}{\\sqrt{X^2+Y^2}}\\right)\n  \\]\n  where \\(Z\\) is the vertical component (downward positive) and \\(H\\) the horizontal intensity.  \n- **Interpretation**:  \n  - \\(I = 0^\\circ\\): field lies entirely in the horizontal plane.  \n  - \\(I > 0^\\circ\\): field points downward into the Earth.  \n  - \\(I < 0^\\circ\\): field points upward out of the Earth.  \n- **Units**: degrees (\u00b0).  \n- **Use**: Important for navigation, especially in aviation and marine contexts, and for interpreting magnetic surveys.\n\n---\n\n#### Quick reference for the relationships\n\n\\[\n\\begin{aligned}\nF &= \\sqrt{X^2 + Y^2 + Z^2} \\\\\nH &= \\sqrt{X^2 + Y^2} \\\\\nD &= \\tan^{-1}\\!\\left(\\frac{Y}{X}\\right) \\\\\nI &= \\tan^{-1}\\!\\left(\\frac{Z}{H}\\right)\n\\end{aligned}\n\\]\n\nAll angles are measured in the geographic (true) coordinate system unless otherwise noted. The sign convention for declination follows the International Association of Geomagnetism and Aeronomy (IAGA) standard: eastward is positive, westward negative. Inclination follows the same convention: downward is positive, upward negative.\n\n---\n\n**Sources**\n\n- NOAA National Centers for Environmental Information (NCEI) \u2013 *Geomagnetic Field Models*  \n- USGS \u2013 *Earth\u2019s Magnetic Field* (https://www.usgs.gov/).  \n- IAGA\u20112002: *Convention for the description of the Earth\u2019s magnetic field* (IAGA\u20112002, 2002).  \n\nThese conventions are universally adopted by geomagnetic research, navigation, and surveying communities worldwide.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:23:13.959169777Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8864579727,
+        "load_duration": 275899901,
+        "prompt_eval_count": 1379,
+        "prompt_eval_duration": 321884136,
+        "eval_count": 1105,
+        "eval_duration": 7500869532,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--4aff720f-0104-4bc5-b02a-abce5f852642-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1379,
+        "output_tokens": 1105,
+        "total_tokens": 2484
+      }
+    }
+  ],
+  "id": "Q13",
+  "condition": "rag",
+  "question": "What are the conventional field elements used to describe the Earth's magnetic field at a point on its surface, and how are declination and inclination defined in this context?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

@@ -1,4 +1,7 @@
 venv/
 chroma_db/
 .env
+**/.streamlit/secrets.toml
 agentic/data/*.pdf
+/revision_workspace/
+__pycache__/

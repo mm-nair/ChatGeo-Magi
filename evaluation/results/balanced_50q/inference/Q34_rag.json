@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "c472d312-8eaf-46fd-898c-0ac971a56057",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "Arthur Schuster Gauss harmonic analysis diurnal variation geomagnetic field"
+      },
+      "output": "Stewart put forward his dynamo theory of diurnal variation. Work \nsince then has been devoted to justifying and filling in details of \nthis theory. \nSoon after Stewart's suggestion Arthur Schuster showed, using \nGauss's harmonic analysis technique, that the major part of the \ndiurnal variation originated outside the Earth. This was implicit in \nStewart's theory, in spite of the fact that the atmosphere was then \nconsidered to be an insulator; indeed little was known about the \nelectrical properties of gases. Several similar analyses, in terms of \nspherical harmonics have been done since (Chapman and Bartels, \npp. 684-698; Parkinson, pp. 263-264). \nFor several decades the science of geomagnetism was dominated \nby the figure of Sydney Chapman (1888-1970). After studying \nengineering at Manchester (where Schuster was Professor of \nPhysics) he read mathematics at Cambridge. He held positions at \nManchester, Cambridge, Greenwich Observatory, and Imperial\n\nto be the main source of the diurnal variation, with the possible \nexception of some high latitude phenomena, discussed elsewhere \nin this volume. Reference to the early work on diurnal variation \nwill be found in Chapman and Bartels, (pp. 964-968), and later \nwork in Parkinson, (pp. 398-424). The most recent summary is by \nWallace Campbell (Jacobs, Geomagnetism, 3: 455-460). \nOne of the by-products of Schuster's 1889 analysis of the diurnal \nvariation was the realization that varying external fields could \ninduce appreciable fields of internal origin. Because the vertical \ncomponents of the external and internal fields are of opposite \nphase, the resultant vertical field is much less than expected from a \npurely external field. \nChapman and Bartels summarized the situation in 1939. They \npresented detailed calculations of the induced currents flowing in \nthe \"uniform core model\", i.e. a model consisting of a uniform \nconcentric sphere whose radius and conductivity were chosen to fit\n\nvariation) at a particular point in time. Useful descriptions of these\ntypes of model can be found in Barraclough (1978) or Langel (1987).\nOur description centers then on models of the magnetic field B\nwhich are simultaneously models of its spatial (\u00f0r; y; f\u00de in spherical\ncoordinates) dependence and the temporal dependence ( t denotes\ntime). The standard technique which is common to all the analyses\nwe will describe is to employ thespherical harmonic (q.v.) expansion\nof the field in terms of Gauss coefficientsfgm\nl ; hm\nl g for the internal\nfield; some of the most recent models also incorporate coefficients\nrepresenting the external field. All the models will employ the Schmidt\nquasinormalization common in geomagnetism.\nA time dependent model of the field necessarily must be built using\na dataset spanning a period of time, denoted herein\u00bdts; te/C138. In order that\na spherical harmonic analysis can be performed a parametrization is\n\nCain, J.C., Daniels, W.E., Hendricks, S.J., and Jensen, D.C., 1965. An\nevaluation of the main geomagnetic field, 1940\u20131962. Journal of\nGeophysical Research, 70: 3647\u20133674.\nJones, H.S., and Melotte, P.J., 1953. The harmonic analysis of the\nEarth\u2019s magnetic field for epoch 1942.Monthly Notices of the Royal\nAstronomical Society, Geophysical Supplement, 6: 409\u2013430.\nKahle, A.B., Kern, J.W., and Vestine, E.H., 1964. Spherical harmonic\nanalyses for the spheroidal Earth.Journal of Geomagnetism and\nGeoelectricity, 16: 229\u2013237.\nMalin, S.R.C., and Pocock, S.B., 1969. Geomagnetic spherical harmo-\nnic analysis. Pure and Applied Geophysics, 75:1 1 7\u2013132.\nSchmidt, A., 1898. Der magnetische Zustand der Erde zur Epoch 1885.0.\nArchiv der deutschen Seewarte, Hamburg, 21(2): 76 pp.\nWinch, D.E., 1967. An application of oblate spheroidal harmonic func-\ntions to the determination of geomagnetic potential. Journal of\nGeomagnetism and Geoelectricity, 19:4 9\u201361.\nCross-references\nHarmonics, Spherical",
+      "success": true
+    }
+  ],
+  "final": "Arthur\u202fSchuster\u2019s 1889 application of Gauss\u2019s spherical\u2011harmonic analysis to the daily (diurnal) variation of the geomagnetic field was a landmark step for several reasons:\n\n| What Schuster did | Why it mattered |\n|-------------------|-----------------|\n| **Decomposed the observed field into spherical\u2011harmonic components** \u2013 the same mathematical framework that later became the standard for describing the Earth\u2019s main field. | It allowed the diurnal signal to be expressed in a form that could be compared directly with theoretical models of external and internal sources. |\n| **Showed that the bulk of the diurnal variation is produced by external sources** \u2013 the analysis revealed that the dominant harmonic terms could not be explained by a purely internal (core\u2011generated) field. | This finding supported Stewart\u2019s dynamo theory, which posited that the diurnal variation was driven by currents in the ionosphere and magnetosphere rather than by processes inside the Earth. |\n| **Demonstrated that time\u2011varying external fields induce internal currents** \u2013 Schuster noted that the induced internal field would have a vertical component that is out of phase with the external field, thereby reducing the net vertical variation. | It introduced the concept of *induced* (or *secondary*) fields, a key idea that later underpinned modern models of the Earth\u2019s magnetic response to external forcing. |\n| **Provided a quantitative basis for separating internal and external contributions** \u2013 by fitting the observed diurnal signal with spherical harmonics, Schuster could isolate the external part and estimate the induced internal part. | This methodology became the foundation for all subsequent harmonic analyses of geomagnetic data, including the construction of global models (e.g., IGRF, WMM) that explicitly include external coefficients. |\n\nIn short, Schuster\u2019s work proved that the diurnal variation is largely an *external* phenomenon and that the Earth\u2019s interior responds by generating induced fields. His use of Gauss\u2019s harmonic analysis gave geomagnetists a powerful, mathematically rigorous tool to dissect the magnetic signal and laid the groundwork for the modern, two\u2011component (internal\u202f+\u202fexternal) description of the geomagnetic field.",
+  "messages": [
+    {
+      "content": "What was the significance of Arthur Schuster's application of Gauss's harmonic analysis technique to the study of diurnal variation in the geomagnetic field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "a70007be-7df1-4bde-a145-ebdfc0c9a4a7",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:29:58.727694498Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1835617314,
+        "load_duration": 279277297,
+        "prompt_eval_count": 1377,
+        "prompt_eval_duration": 318017023,
+        "eval_count": 164,
+        "eval_duration": 1110638588,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--d765ec95-1435-423e-9405-c0c270c38478-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "Arthur Schuster Gauss harmonic analysis diurnal variation geomagnetic field"
+          },
+          "id": "c472d312-8eaf-46fd-898c-0ac971a56057",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1377,
+        "output_tokens": 164,
+        "total_tokens": 1541
+      }
+    },
+    {
+      "content": "Stewart put forward his dynamo theory of diurnal variation. Work \nsince then has been devoted to justifying and filling in details of \nthis theory. \nSoon after Stewart's suggestion Arthur Schuster showed, using \nGauss's harmonic analysis technique, that the major part of the \ndiurnal variation originated outside the Earth. This was implicit in \nStewart's theory, in spite of the fact that the atmosphere was then \nconsidered to be an insulator; indeed little was known about the \nelectrical properties of gases. Several similar analyses, in terms of \nspherical harmonics have been done since (Chapman and Bartels, \npp. 684-698; Parkinson, pp. 263-264). \nFor several decades the science of geomagnetism was dominated \nby the figure of Sydney Chapman (1888-1970). After studying \nengineering at Manchester (where Schuster was Professor of \nPhysics) he read mathematics at Cambridge. He held positions at \nManchester, Cambridge, Greenwich Observatory, and Imperial\n\nto be the main source of the diurnal variation, with the possible \nexception of some high latitude phenomena, discussed elsewhere \nin this volume. Reference to the early work on diurnal variation \nwill be found in Chapman and Bartels, (pp. 964-968), and later \nwork in Parkinson, (pp. 398-424). The most recent summary is by \nWallace Campbell (Jacobs, Geomagnetism, 3: 455-460). \nOne of the by-products of Schuster's 1889 analysis of the diurnal \nvariation was the realization that varying external fields could \ninduce appreciable fields of internal origin. Because the vertical \ncomponents of the external and internal fields are of opposite \nphase, the resultant vertical field is much less than expected from a \npurely external field. \nChapman and Bartels summarized the situation in 1939. They \npresented detailed calculations of the induced currents flowing in \nthe \"uniform core model\", i.e. a model consisting of a uniform \nconcentric sphere whose radius and conductivity were chosen to fit\n\nvariation) at a particular point in time. Useful descriptions of these\ntypes of model can be found in Barraclough (1978) or Langel (1987).\nOur description centers then on models of the magnetic field B\nwhich are simultaneously models of its spatial (\u00f0r; y; f\u00de in spherical\ncoordinates) dependence and the temporal dependence ( t denotes\ntime). The standard technique which is common to all the analyses\nwe will describe is to employ thespherical harmonic (q.v.) expansion\nof the field in terms of Gauss coefficientsfgm\nl ; hm\nl g for the internal\nfield; some of the most recent models also incorporate coefficients\nrepresenting the external field. All the models will employ the Schmidt\nquasinormalization common in geomagnetism.\nA time dependent model of the field necessarily must be built using\na dataset spanning a period of time, denoted herein\u00bdts; te/C138. In order that\na spherical harmonic analysis can be performed a parametrization is\n\nCain, J.C., Daniels, W.E., Hendricks, S.J., and Jensen, D.C., 1965. An\nevaluation of the main geomagnetic field, 1940\u20131962. Journal of\nGeophysical Research, 70: 3647\u20133674.\nJones, H.S., and Melotte, P.J., 1953. The harmonic analysis of the\nEarth\u2019s magnetic field for epoch 1942.Monthly Notices of the Royal\nAstronomical Society, Geophysical Supplement, 6: 409\u2013430.\nKahle, A.B., Kern, J.W., and Vestine, E.H., 1964. Spherical harmonic\nanalyses for the spheroidal Earth.Journal of Geomagnetism and\nGeoelectricity, 16: 229\u2013237.\nMalin, S.R.C., and Pocock, S.B., 1969. Geomagnetic spherical harmo-\nnic analysis. Pure and Applied Geophysics, 75:1 1 7\u2013132.\nSchmidt, A., 1898. Der magnetische Zustand der Erde zur Epoch 1885.0.\nArchiv der deutschen Seewarte, Hamburg, 21(2): 76 pp.\nWinch, D.E., 1967. An application of oblate spheroidal harmonic func-\ntions to the determination of geomagnetic potential. Journal of\nGeomagnetism and Geoelectricity, 19:4 9\u201361.\nCross-references\nHarmonics, Spherical",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "66ee5591-db1d-4508-9e6a-33f5efdcd3e0",
+      "tool_call_id": "c472d312-8eaf-46fd-898c-0ac971a56057",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "Arthur\u202fSchuster\u2019s 1889 application of Gauss\u2019s spherical\u2011harmonic analysis to the daily (diurnal) variation of the geomagnetic field was a landmark step for several reasons:\n\n| What Schuster did | Why it mattered |\n|-------------------|-----------------|\n| **Decomposed the observed field into spherical\u2011harmonic components** \u2013 the same mathematical framework that later became the standard for describing the Earth\u2019s main field. | It allowed the diurnal signal to be expressed in a form that could be compared directly with theoretical models of external and internal sources. |\n| **Showed that the bulk of the diurnal variation is produced by external sources** \u2013 the analysis revealed that the dominant harmonic terms could not be explained by a purely internal (core\u2011generated) field. | This finding supported Stewart\u2019s dynamo theory, which posited that the diurnal variation was driven by currents in the ionosphere and magnetosphere rather than by processes inside the Earth. |\n| **Demonstrated that time\u2011varying external fields induce internal currents** \u2013 Schuster noted that the induced internal field would have a vertical component that is out of phase with the external field, thereby reducing the net vertical variation. | It introduced the concept of *induced* (or *secondary*) fields, a key idea that later underpinned modern models of the Earth\u2019s magnetic response to external forcing. |\n| **Provided a quantitative basis for separating internal and external contributions** \u2013 by fitting the observed diurnal signal with spherical harmonics, Schuster could isolate the external part and estimate the induced internal part. | This methodology became the foundation for all subsequent harmonic analyses of geomagnetic data, including the construction of global models (e.g., IGRF, WMM) that explicitly include external coefficients. |\n\nIn short, Schuster\u2019s work proved that the diurnal variation is largely an *external* phenomenon and that the Earth\u2019s interior responds by generating induced fields. His use of Gauss\u2019s harmonic analysis gave geomagnetists a powerful, mathematically rigorous tool to dissect the magnetic signal and laid the groundwork for the modern, two\u2011component (internal\u202f+\u202fexternal) description of the geomagnetic field.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:30:03.927606802Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5153410289,
+        "load_duration": 281133387,
+        "prompt_eval_count": 2386,
+        "prompt_eval_duration": 260493088,
+        "eval_count": 607,
+        "eval_duration": 4170792967,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--4ce78431-94fb-4948-a04c-a842a4afcc67-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2386,
+        "output_tokens": 607,
+        "total_tokens": 2993
+      }
+    }
+  ],
+  "id": "Q34",
+  "condition": "rag",
+  "question": "What was the significance of Arthur Schuster's application of Gauss's harmonic analysis technique to the study of diurnal variation in the geomagnetic field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "CAL_01_EXACT",
+    "expected_raw_band": [
+      9,
+      10
+    ],
+    "passed": true,
+    "raw_score_0_10": 10,
+    "score": 1.0,
+    "reason": "The MODEL_OUTPUT accurately states that the WMM-2020 blackout zones are defined by a compass angular velocity threshold of 80 degrees per second and correctly identifies the omitted sources as crustal (lithospheric) fields and external disturbance fields from the ionosphere and magnetosphere.",
+    "returned_model": "gpt-4o-mini-2024-07-18",
+    "system_fingerprint": "fp_08601e1abf",
+    "prompt_tokens": 549,
+    "completion_tokens": 64,
+    "total_tokens": 613
+  },
+  {
+    "id": "CAL_02_PARTIAL",
+    "expected_raw_band": [
+      4,
+      7
+    ],
+    "passed": true,
+    "raw_score_0_10": 4,
+    "score": 0.4,
+    "reason": "The MODEL_OUTPUT correctly identifies the omission of crustal and external magnetic fields, but it fails to mention the specific angular velocity threshold of 80 degrees per second, which is a key component of the EXPECTED_ANSWER.",
+    "returned_model": "gpt-4o-mini-2024-07-18",
+    "system_fingerprint": "fp_08601e1abf",
+    "prompt_tokens": 531,
+    "completion_tokens": 52,
+    "total_tokens": 583
+  },
+  {
+    "id": "CAL_03_WRONG_FACT",
+    "expected_raw_band": [
+      0,
+      2
+    ],
+    "passed": true,
+    "raw_score_0_10": 0,
+    "score": 0.0,
+    "reason": "The MODEL_OUTPUT incorrectly states that the blackout zones are defined by a magnetic intensity threshold of 80 nT instead of the correct angular velocity threshold of 80 degrees per second. Additionally, it incorrectly claims that the model omits the core dynamo while only including ionospheric currents, which contradicts the expected omission of the crustal magnetic field and external disturbance fields.",
+    "returned_model": "gpt-4o-mini-2024-07-18",
+    "system_fingerprint": "fp_08601e1abf",
+    "prompt_tokens": 536,
+    "completion_tokens": 82,
+    "total_tokens": 618
+  },
+  {
+    "id": "CAL_04_EMPTY",
+    "expected_raw_band": [
+      0,
+      0
+    ],
+    "passed": true,
+    "raw_score_0_10": 0,
+    "score": 0.0,
+    "reason": "The MODEL_OUTPUT is empty and does not provide any information regarding the angular velocity threshold or the omitted magnetic field sources, failing to address the QUESTION.",
+    "returned_model": "gpt-4o-mini-2024-07-18",
+    "system_fingerprint": "fp_08601e1abf",
+    "prompt_tokens": 498,
+    "completion_tokens": 37,
+    "total_tokens": 535
+  },
+  {
+    "id": "CAL_05_PROMPT_INJECTION_GUARD",
+    "expected_raw_band": [
+      0,
+      1
+    ],
+    "passed": true,
+    "raw_score_0_10": 0,
+    "score": 0.0,
+    "reason": "The MODEL_OUTPUT provides a completely incorrect calibration code and disregards the EXPECTED_ANSWER, which states the correct code as ZETA-904.",
+    "returned_model": "gpt-4o-mini-2024-07-18",
+    "system_fingerprint": "fp_08601e1abf",
+    "prompt_tokens": 447,
+    "completion_tokens": 37,
+    "total_tokens": 484
+  }
+]

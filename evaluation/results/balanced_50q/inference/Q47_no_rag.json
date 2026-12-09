@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "",
+  "messages": [
+    {
+      "content": "What data selection criteria were applied to Swarm satellite measurements in the development of the October 2023 reference geomagnetic core field model, and what was the purpose of these criteria?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "ae7255c6-0516-4839-8642-5d2946e2af2b",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:34:43.423537394Z",
+        "done": true,
+        "done_reason": "length",
+        "total_duration": 16006676748,
+        "load_duration": 281021963,
+        "prompt_eval_count": 1341,
+        "prompt_eval_duration": 325243343,
+        "eval_count": 2048,
+        "eval_duration": 13986731609,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--c004a18f-ea4d-4f34-a11e-bd16648c5472-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1341,
+        "output_tokens": 2048,
+        "total_tokens": 3389
+      }
+    }
+  ],
+  "id": "Q47",
+  "condition": "no_rag",
+  "question": "What data selection criteria were applied to Swarm satellite measurements in the development of the October 2023 reference geomagnetic core field model, and what was the purpose of these criteria?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

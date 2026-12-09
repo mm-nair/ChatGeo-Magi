@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "07efcd5a-a8b2-4ec1-9efa-76cabc08797b",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "directional drilling magnetic field orientation error HDGM"
+      },
+      "output": "RESOURCE EXPLORATION & \nDIRECTIONAL DRILLING\nDirectional drillers use the Earth\u2019s magnetic field \nas a natural reference frame to orient the drill \nbit kilometers underground. The azimuth of the \nbottom-hole assembly is inferred by comparing the \nmagnetic field measured while drilling (MWD) with \na geomagnetic reference field. Crustal magnetic \nanomalies constitute a significant source of error \nin directional drilling if not accounted for in the \ngeomagnetic reference field. To meet increasing \ndemand for accurate geomagnetic referencing, \nNCEI produces the High Definition Geomagnetic \nModel (HDGM) which accounts for long-\nwavelength crustal magnetic anomalies. HDGM \nsignificantly reduces geomagnetic referencing \nerrors. Scientists at NCEI use a combination of \nmarine and aeromagetic trackline geophysical \ndata, as well as data from satellites and ground \nobservatories to create an accurate model with \nglobal resolution.\nTHE WORLD MAGNETIC \nMODEL\n\ninvolves the directional drilling of well paths many kilometers from\na single wellhead in both the horizontal and vertical directions. Target\nreservoirs may only be a few tens to hundreds of meters across and\naccurate surveying by gyroscopic methods is expensive since it can\ninvolve the cessation of drilling for a number of hours. An alternative\nis to use magnetic referencing while drilling (Clark and Clarke, 2001).\nNear real-time magnetic data are used to correct the drilling direction\nand nearby magnetic observatories prove vital. There is no drilling\n\u201cdown-time\u201d during a magnetic storm and storm forecasts are not\nnormally seen as being important.\nSummary and outlook\nThe geomagnetic hazard to technology results from the strengthening\nof magnetospheric and ionospheric current systems by the solar wind\nand by CMEs. These electrical current enhancements cause rapid and\nhigh amplitude magnetic variations during geomagnetic storms. Pro-\n\nIS \u00bc arctan\u00f0f tan IH\u00de\nwhere f is a factor that is determined experimentally. The inclination\nerror has been ascribed to deposition of elongated grains with along-\naxis magnetizations tending to lie parallel to the sediment interface\nand deflecting the magnetization toward the horizontal plane. Labora-\ntory experiments have been conducted to evaluate effects of the inten-\nsity of the ambient magnetic field, size and shapes of the magnetic\ngrains, deposition on horizontal, inclined, and irregular surfaces, bottom\ncurrents, etc. (e.g., Johnsonet al., 1948; King, 1955; Rees, 1961). The\ninclination error has been observed in laboratory experiments, where\nthe angular difference can be as high as 20/C14(King, 1955), but it is smal-\nler (5\u201310/C14) or absent in natural sediments.\nBarton et al. (1980) studied the change with time in the DRM acqui-\nsition process of laboratory-deposited sediments and found that in less\nthan 2 days, there was no appreciable inclination error. In natural con-\n\noped a quantitative model for correcting inclination shallowing carried\nout by magnetite grains in sediments by measuring the ARM tensor,\nwhere ARM is assumed to activate the same coercivity spectrum\nresponsible for DRM acquisition. The model assumes that whatever\nprocesses lead to inclination shallowing (e.g., compaction) result in a\nhorizontally flattened distribution of long axis orientations of magnetic\nparticles. In general terms, theDRM vector is related to the applied\nfield vector (H) through the following equation:\nDRM \u00bc kd\u00f0\u00de H\nwhere kd is the anisotropic detrital remanence tensor. According to the\ntheory, the AARM tensor (ka) can be used as an approximation forkd\nand the deposition field vector can be obtained from\nH \u00bc kd\u00f0\u00de /C01DRM \ufb03 ka\u00f0\u00de /C01DRM\nFigure M103 shows results from controlled deposition experiments\nusing synthetic sediments composed of magnetite, silica, and kaolin\n(Jackson et al., 1991). Both inclination error (Figure M103a) and",
+      "success": true
+    }
+  ],
+  "final": "**How directional drillers use the Earth\u2019s magnetic field**\n\n1. **Magnetic\u2011bearing measurement** \u2013 While the drill string is being lowered, a *magnetic\u2011bearing* (MWD) system measures the direction of the local magnetic field vector (declination, inclination, and total intensity).  \n2. **Reference field comparison** \u2013 The measured field is compared to a *geomagnetic reference field* that represents the expected field at that location and depth.  \n3. **Azimuth determination** \u2013 The difference between the measured and reference vectors gives the drill\u2011bit azimuth (the \u201ctrue\u201d direction of the wellbore).  \n4. **Real\u2011time steering** \u2013 The azimuth is fed back to the drilling rig so that the bit can be steered toward the target reservoir without stopping the drill.\n\nThis method is attractive because it works continuously, does not require stopping the drill, and is inexpensive compared with gyroscopic or optical surveying.\n\n---\n\n**Major source of error that HDGM addresses**\n\nThe biggest error in this magnetic\u2011bearing approach comes from **crustal magnetic anomalies**\u2014local variations in the Earth\u2019s magnetic field caused by variations in the composition and magnetization of the crust.  \n- These anomalies can shift the apparent declination and inclination by several degrees, leading to mis\u2011steering of the wellbore.  \n- Traditional reference models (e.g., the World Magnetic Model) use a relatively coarse resolution and therefore cannot capture the long\u2011wavelength crustal variations that dominate the error.\n\nThe **High Definition Geomagnetic Model (HDGM)** was specifically developed to reduce this error by incorporating high\u2011resolution, long\u2011wavelength crustal magnetic data. By providing a more accurate reference field, HDGM improves the reliability of magnetic\u2011bearing navigation for directional drilling.\n\n*Source: \u201cDirectional drilling uses the Earth\u2019s magnetic field\u2026 Crustal magnetic anomalies constitute a significant source of error\u2026 HDGM\u2026 accounts for long\u2011wavelength crustal magnetic anomalies.\u201d*",
+  "messages": [
+    {
+      "content": "How do directional drillers use the Earth's magnetic field for underground orientation, and what is a major source of error in this process that the High Definition Geomagnetic Model (HDGM) is designed to address?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "983154f5-9a72-4cd6-a1df-d21502e52024",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:34:45.211906491Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1743694002,
+        "load_duration": 281066142,
+        "prompt_eval_count": 1389,
+        "prompt_eval_duration": 318264559,
+        "eval_count": 153,
+        "eval_duration": 1026621567,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--24d43805-dcf4-4e09-95a4-ea18128f58eb-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "directional drilling magnetic field orientation error HDGM"
+          },
+          "id": "07efcd5a-a8b2-4ec1-9efa-76cabc08797b",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1389,
+        "output_tokens": 153,
+        "total_tokens": 1542
+      }
+    },
+    {
+      "content": "RESOURCE EXPLORATION & \nDIRECTIONAL DRILLING\nDirectional drillers use the Earth\u2019s magnetic field \nas a natural reference frame to orient the drill \nbit kilometers underground. The azimuth of the \nbottom-hole assembly is inferred by comparing the \nmagnetic field measured while drilling (MWD) with \na geomagnetic reference field. Crustal magnetic \nanomalies constitute a significant source of error \nin directional drilling if not accounted for in the \ngeomagnetic reference field. To meet increasing \ndemand for accurate geomagnetic referencing, \nNCEI produces the High Definition Geomagnetic \nModel (HDGM) which accounts for long-\nwavelength crustal magnetic anomalies. HDGM \nsignificantly reduces geomagnetic referencing \nerrors. Scientists at NCEI use a combination of \nmarine and aeromagetic trackline geophysical \ndata, as well as data from satellites and ground \nobservatories to create an accurate model with \nglobal resolution.\nTHE WORLD MAGNETIC \nMODEL\n\ninvolves the directional drilling of well paths many kilometers from\na single wellhead in both the horizontal and vertical directions. Target\nreservoirs may only be a few tens to hundreds of meters across and\naccurate surveying by gyroscopic methods is expensive since it can\ninvolve the cessation of drilling for a number of hours. An alternative\nis to use magnetic referencing while drilling (Clark and Clarke, 2001).\nNear real-time magnetic data are used to correct the drilling direction\nand nearby magnetic observatories prove vital. There is no drilling\n\u201cdown-time\u201d during a magnetic storm and storm forecasts are not\nnormally seen as being important.\nSummary and outlook\nThe geomagnetic hazard to technology results from the strengthening\nof magnetospheric and ionospheric current systems by the solar wind\nand by CMEs. These electrical current enhancements cause rapid and\nhigh amplitude magnetic variations during geomagnetic storms. Pro-\n\nIS \u00bc arctan\u00f0f tan IH\u00de\nwhere f is a factor that is determined experimentally. The inclination\nerror has been ascribed to deposition of elongated grains with along-\naxis magnetizations tending to lie parallel to the sediment interface\nand deflecting the magnetization toward the horizontal plane. Labora-\ntory experiments have been conducted to evaluate effects of the inten-\nsity of the ambient magnetic field, size and shapes of the magnetic\ngrains, deposition on horizontal, inclined, and irregular surfaces, bottom\ncurrents, etc. (e.g., Johnsonet al., 1948; King, 1955; Rees, 1961). The\ninclination error has been observed in laboratory experiments, where\nthe angular difference can be as high as 20/C14(King, 1955), but it is smal-\nler (5\u201310/C14) or absent in natural sediments.\nBarton et al. (1980) studied the change with time in the DRM acqui-\nsition process of laboratory-deposited sediments and found that in less\nthan 2 days, there was no appreciable inclination error. In natural con-\n\noped a quantitative model for correcting inclination shallowing carried\nout by magnetite grains in sediments by measuring the ARM tensor,\nwhere ARM is assumed to activate the same coercivity spectrum\nresponsible for DRM acquisition. The model assumes that whatever\nprocesses lead to inclination shallowing (e.g., compaction) result in a\nhorizontally flattened distribution of long axis orientations of magnetic\nparticles. In general terms, theDRM vector is related to the applied\nfield vector (H) through the following equation:\nDRM \u00bc kd\u00f0\u00de H\nwhere kd is the anisotropic detrital remanence tensor. According to the\ntheory, the AARM tensor (ka) can be used as an approximation forkd\nand the deposition field vector can be obtained from\nH \u00bc kd\u00f0\u00de /C01DRM \ufb03 ka\u00f0\u00de /C01DRM\nFigure M103 shows results from controlled deposition experiments\nusing synthetic sediments composed of magnetite, silica, and kaolin\n(Jackson et al., 1991). Both inclination error (Figure M103a) and",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "287a534a-d592-4d0b-8077-c6d751298362",
+      "tool_call_id": "07efcd5a-a8b2-4ec1-9efa-76cabc08797b",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**How directional drillers use the Earth\u2019s magnetic field**\n\n1. **Magnetic\u2011bearing measurement** \u2013 While the drill string is being lowered, a *magnetic\u2011bearing* (MWD) system measures the direction of the local magnetic field vector (declination, inclination, and total intensity).  \n2. **Reference field comparison** \u2013 The measured field is compared to a *geomagnetic reference field* that represents the expected field at that location and depth.  \n3. **Azimuth determination** \u2013 The difference between the measured and reference vectors gives the drill\u2011bit azimuth (the \u201ctrue\u201d direction of the wellbore).  \n4. **Real\u2011time steering** \u2013 The azimuth is fed back to the drilling rig so that the bit can be steered toward the target reservoir without stopping the drill.\n\nThis method is attractive because it works continuously, does not require stopping the drill, and is inexpensive compared with gyroscopic or optical surveying.\n\n---\n\n**Major source of error that HDGM addresses**\n\nThe biggest error in this magnetic\u2011bearing approach comes from **crustal magnetic anomalies**\u2014local variations in the Earth\u2019s magnetic field caused by variations in the composition and magnetization of the crust.  \n- These anomalies can shift the apparent declination and inclination by several degrees, leading to mis\u2011steering of the wellbore.  \n- Traditional reference models (e.g., the World Magnetic Model) use a relatively coarse resolution and therefore cannot capture the long\u2011wavelength crustal variations that dominate the error.\n\nThe **High Definition Geomagnetic Model (HDGM)** was specifically developed to reduce this error by incorporating high\u2011resolution, long\u2011wavelength crustal magnetic data. By providing a more accurate reference field, HDGM improves the reliability of magnetic\u2011bearing navigation for directional drilling.\n\n*Source: \u201cDirectional drilling uses the Earth\u2019s magnetic field\u2026 Crustal magnetic anomalies constitute a significant source of error\u2026 HDGM\u2026 accounts for long\u2011wavelength crustal magnetic anomalies.\u201d*",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:34:49.948246571Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4690597032,
+        "load_duration": 295640065,
+        "prompt_eval_count": 2290,
+        "prompt_eval_duration": 238587281,
+        "eval_count": 549,
+        "eval_duration": 3744597079,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--7155bdb0-8b0b-4e4a-9ea9-1199ba631f8c-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2290,
+        "output_tokens": 549,
+        "total_tokens": 2839
+      }
+    }
+  ],
+  "id": "Q48",
+  "condition": "rag",
+  "question": "How do directional drillers use the Earth's magnetic field for underground orientation, and what is a major source of error in this process that the High Definition Geomagnetic Model (HDGM) is designed to address?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

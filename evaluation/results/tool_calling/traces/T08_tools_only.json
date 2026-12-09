@@ -1,0 +1,209 @@
+{
+  "calls": [
+    {
+      "id": "43852602-8e56-4134-917a-96128189060d",
+      "name": "noaa_mag_api",
+      "args": {
+        "data_name": "declination",
+        "location": "London",
+        "start_time": "2025-01-01",
+        "end_time": "2029-12-31"
+      },
+      "output": "{\"component\": \"declination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2025, \"value\": 0.90597, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2026, \"value\": 1.0767, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2027, \"value\": 1.24731, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2028, \"value\": 1.41781, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2029, \"value\": 1.58819, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2025-01-01\", \"requested_end\": \"2029-12-31\", \"latitude\": 51.5074456, \"longitude\": -0.1277653, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "success": true
+    },
+    {
+      "id": "0831dfb8-dc58-4851-a4b5-36750c5231bd",
+      "name": "plot",
+      "args": {
+        "figsize": [
+          8,
+          5
+        ],
+        "marker": "o",
+        "title": "Declination in London (2025-2029)",
+        "x": [
+          2025,
+          2026,
+          2027,
+          2028,
+          2029
+        ],
+        "xlabel": "Year",
+        "y": [
+          0.90597,
+          1.0767,
+          1.24731,
+          1.41781,
+          1.58819
+        ],
+        "ylabel": "Declination (degrees)"
+      },
+      "output": "revision_workspace/tool_evaluation/results/vm_run_01/images/ccf39abfe86c4b939eacc99478ec1a33.png",
+      "success": true
+    }
+  ],
+  "final": "**Declination in London (2025\u202f\u2013\u202f2029)**  \n*Units: degrees (\u00b0)*  \n*Model: WMM\u20112025 (predictive)*  \n\n| Year | Declination (\u00b0) | Uncertainty (\u00b0) |\n|------|-----------------|-----------------|\n| 2025 | 0.906 | \u00b10.38 |\n| 2026 | 1.077 | \u00b10.38 |\n| 2027 | 1.247 | \u00b10.38 |\n| 2028 | 1.418 | \u00b10.38 |\n| 2029 | 1.588 | \u00b10.38 |\n\nThe values are the magnetic declination (angle east of true north) predicted by the World Magnetic Model for the coordinates of London (51.5074\u202fN,\u202f0.1278\u202fW). The uncertainty reflects the model\u2019s estimated error for that epoch.\n\n**Plot**\n\n![Declination in London (2025\u20112029)](revision_workspace/tool_evaluation/results/vm_run_01/images/ccf39abfe86c4b939eacc99478ec1a33.png)\n\n*The plot shows a steady increase of about 0.18\u202f\u00b0 per year, consistent with the secular variation trend for the UK region.*",
+  "messages": [
+    {
+      "content": "Give declination in London from 2025 to 2029.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "e5169ce3-4468-4cb9-aae1-640d1f997845",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:51.040686576Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3578483986,
+        "load_duration": 292183461,
+        "prompt_eval_count": 1258,
+        "prompt_eval_duration": 66014662,
+        "eval_count": 432,
+        "eval_duration": 2921674651,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--a7951138-c971-413d-aa95-cc9667f53821-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "noaa_mag_api",
+          "args": {
+            "data_name": "declination",
+            "location": "London",
+            "start_time": "2025-01-01",
+            "end_time": "2029-12-31"
+          },
+          "id": "43852602-8e56-4134-917a-96128189060d",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1258,
+        "output_tokens": 432,
+        "total_tokens": 1690
+      }
+    },
+    {
+      "content": "{\"component\": \"declination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2025, \"value\": 0.90597, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2026, \"value\": 1.0767, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2027, \"value\": 1.24731, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2028, \"value\": 1.41781, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}, {\"date\": 2029, \"value\": 1.58819, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.38, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2025-01-01\", \"requested_end\": \"2029-12-31\", \"latitude\": 51.5074456, \"longitude\": -0.1277653, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "noaa_mag_api",
+      "id": "cbfe6385-5177-4139-9233-cd2e787b891e",
+      "tool_call_id": "43852602-8e56-4134-917a-96128189060d",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:52.792978961Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1589403842,
+        "load_duration": 271325100,
+        "prompt_eval_count": 2216,
+        "prompt_eval_duration": 237172046,
+        "eval_count": 140,
+        "eval_duration": 943988240,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--ef20cf83-ea55-4e88-8c23-55bbe8c8529e-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "plot",
+          "args": {
+            "figsize": [
+              8,
+              5
+            ],
+            "marker": "o",
+            "title": "Declination in London (2025-2029)",
+            "x": [
+              2025,
+              2026,
+              2027,
+              2028,
+              2029
+            ],
+            "xlabel": "Year",
+            "y": [
+              0.90597,
+              1.0767,
+              1.24731,
+              1.41781,
+              1.58819
+            ],
+            "ylabel": "Declination (degrees)"
+          },
+          "id": "0831dfb8-dc58-4851-a4b5-36750c5231bd",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2216,
+        "output_tokens": 140,
+        "total_tokens": 2356
+      }
+    },
+    {
+      "content": "revision_workspace/tool_evaluation/results/vm_run_01/images/ccf39abfe86c4b939eacc99478ec1a33.png",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "plot",
+      "id": "dc11fd71-7d33-482d-b21b-dd6551110d9f",
+      "tool_call_id": "0831dfb8-dc58-4851-a4b5-36750c5231bd",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Declination in London (2025\u202f\u2013\u202f2029)**  \n*Units: degrees (\u00b0)*  \n*Model: WMM\u20112025 (predictive)*  \n\n| Year | Declination (\u00b0) | Uncertainty (\u00b0) |\n|------|-----------------|-----------------|\n| 2025 | 0.906 | \u00b10.38 |\n| 2026 | 1.077 | \u00b10.38 |\n| 2027 | 1.247 | \u00b10.38 |\n| 2028 | 1.418 | \u00b10.38 |\n| 2029 | 1.588 | \u00b10.38 |\n\nThe values are the magnetic declination (angle east of true north) predicted by the World Magnetic Model for the coordinates of London (51.5074\u202fN,\u202f0.1278\u202fW). The uncertainty reflects the model\u2019s estimated error for that epoch.\n\n**Plot**\n\n![Declination in London (2025\u20112029)](revision_workspace/tool_evaluation/results/vm_run_01/images/ccf39abfe86c4b939eacc99478ec1a33.png)\n\n*The plot shows a steady increase of about 0.18\u202f\u00b0 per year, consistent with the secular variation trend for the UK region.*",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:55.647709674Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2753079241,
+        "load_duration": 277427334,
+        "prompt_eval_count": 2352,
+        "prompt_eval_duration": 65215029,
+        "eval_count": 316,
+        "eval_duration": 2146283151,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--b8bf789a-2b1d-487b-9b02-ed18b291aa13-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2352,
+        "output_tokens": 316,
+        "total_tokens": 2668
+      }
+    }
+  ],
+  "id": "T08",
+  "condition": "tools_only",
+  "question": "Give declination in London from 2025 to 2029."
+}

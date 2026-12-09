@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "A **Virtual Geomagnetic Pole (VGP)** is a point on the Earth\u2019s surface that represents the position of the geomagnetic dipole axis at the time a rock record was formed.  \nIn other words, it is the \u201cvirtual\u201d location of the magnetic pole that would produce the observed remanent magnetization direction in a sample if the Earth\u2019s magnetic field were a perfect dipole at that epoch.\n\n---\n\n### Why use a VGP?\n\n- **Paleomagnetic studies** measure the direction of remanent magnetization in rocks that have been magnetized when the Earth\u2019s magnetic field was present.  \n- The direction recorded in a rock is a *local* measurement (latitude, longitude, and inclination at the rock\u2019s location).  \n- To compare data from many sites worldwide, we convert each local direction into a single point on the globe \u2013 the VGP.  \n- The VGPs of many samples from the same geological time interval can be plotted to reveal the apparent motion of the magnetic pole, which in turn reflects plate tectonics and core\u2011mantle dynamics.\n\n---\n\n### How a VGP is calculated\n\n1. **Measure the remanent direction**  \n   - Obtain the *declination* (D) and *inclination* (I) of the remanent magnetization in the sample.  \n   - These are usually expressed in degrees relative to geographic north and the horizontal plane.\n\n2. **Know the sample\u2019s geographic location**  \n   - Latitude (\u03c6\u2080) and longitude (\u03bb\u2080) of the site where the rock was collected.\n\n3. **Assume a dipole field**  \n   - The Earth\u2019s magnetic field is approximated as a dipole centered at the Earth\u2019s center.  \n   - The dipole axis is the line connecting the magnetic north and south poles.\n\n4. **Compute the VGP latitude (\u03c6\u209a) and longitude (\u03bb\u209a)**  \n   The standard formulas (derived from spherical trigonometry) are:\n\n   \\[\n   \\tan(\\phi_p) = \\frac{\\tan(I)}{\\cos(D)} \\quad \\text{(latitude of the VGP)}\n   \\]\n\n   \\[\n   \\lambda_p = \\lambda_0 + \\arctan\\!\\left( \\frac{\\sin(D)}{\\tan(I)\\cos(\\phi_0) - \\sin(\\phi_0)\\cos(D)} \\right)\n   \\]\n\n   - **\u03c6\u209a** is the VGP latitude (positive northward).  \n   - **\u03bb\u209a** is the VGP longitude (eastward from Greenwich).  \n   - The arctangent function must be taken with the correct quadrant (use `atan2` in programming).\n\n5. **Apply corrections if needed**  \n   - **Secular variation**: If the sample is very old, the dipole axis may have moved; some studies apply a secular\u2011variation correction.  \n   - **Non\u2011dipole components**: For very old samples, higher\u2011order field terms may be significant; advanced methods (e.g., *virtual geomagnetic pole with non\u2011dipole corrections*) can be used.\n\n6. **Plot or analyze**  \n   - The resulting VGPs can be plotted on a world map or used to calculate the *apparent polar wander path* (APWP) for a tectonic plate.\n\n---\n\n### Quick example\n\n| Sample | Site (\u03c6\u2080, \u03bb\u2080) | D (\u00b0) | I (\u00b0) | VGP (\u03c6\u209a, \u03bb\u209a) |\n|--------|--------------|-------|-------|--------------|\n| A | 30\u00b0\u202fN, 120\u00b0\u202fE | 45 | 60 | 55\u00b0\u202fN, 110\u00b0\u202fE |\n| B | 15\u00b0\u202fS, 80\u00b0\u202fW | 120 | -30 | 10\u00b0\u202fS, 70\u00b0\u202fW |\n\n*(Numbers are illustrative; actual calculations use the formulas above.)*\n\n---\n\n### Take\u2011away\n\n- A VGP is a *virtual* point that represents the position of the geomagnetic dipole axis at the time a rock acquired its remanent magnetization.  \n- It is derived from the measured remanent direction (declination and inclination) and the geographic coordinates of the sample, assuming a dipole field.  \n- VGPs are the building blocks of paleomagnetic reconstructions and help us understand plate motions, core dynamics, and the history of Earth\u2019s magnetic field.",
+  "messages": [
+    {
+      "content": "What is a virtual geomagnetic pole (VGP), and how is it determined from paleomagnetic data?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "57dbb23a-deaa-45ee-b028-6eaff2fa2243",
+      "example": false
+    },
+    {
+      "content": "A **Virtual Geomagnetic Pole (VGP)** is a point on the Earth\u2019s surface that represents the position of the geomagnetic dipole axis at the time a rock record was formed.  \nIn other words, it is the \u201cvirtual\u201d location of the magnetic pole that would produce the observed remanent magnetization direction in a sample if the Earth\u2019s magnetic field were a perfect dipole at that epoch.\n\n---\n\n### Why use a VGP?\n\n- **Paleomagnetic studies** measure the direction of remanent magnetization in rocks that have been magnetized when the Earth\u2019s magnetic field was present.  \n- The direction recorded in a rock is a *local* measurement (latitude, longitude, and inclination at the rock\u2019s location).  \n- To compare data from many sites worldwide, we convert each local direction into a single point on the globe \u2013 the VGP.  \n- The VGPs of many samples from the same geological time interval can be plotted to reveal the apparent motion of the magnetic pole, which in turn reflects plate tectonics and core\u2011mantle dynamics.\n\n---\n\n### How a VGP is calculated\n\n1. **Measure the remanent direction**  \n   - Obtain the *declination* (D) and *inclination* (I) of the remanent magnetization in the sample.  \n   - These are usually expressed in degrees relative to geographic north and the horizontal plane.\n\n2. **Know the sample\u2019s geographic location**  \n   - Latitude (\u03c6\u2080) and longitude (\u03bb\u2080) of the site where the rock was collected.\n\n3. **Assume a dipole field**  \n   - The Earth\u2019s magnetic field is approximated as a dipole centered at the Earth\u2019s center.  \n   - The dipole axis is the line connecting the magnetic north and south poles.\n\n4. **Compute the VGP latitude (\u03c6\u209a) and longitude (\u03bb\u209a)**  \n   The standard formulas (derived from spherical trigonometry) are:\n\n   \\[\n   \\tan(\\phi_p) = \\frac{\\tan(I)}{\\cos(D)} \\quad \\text{(latitude of the VGP)}\n   \\]\n\n   \\[\n   \\lambda_p = \\lambda_0 + \\arctan\\!\\left( \\frac{\\sin(D)}{\\tan(I)\\cos(\\phi_0) - \\sin(\\phi_0)\\cos(D)} \\right)\n   \\]\n\n   - **\u03c6\u209a** is the VGP latitude (positive northward).  \n   - **\u03bb\u209a** is the VGP longitude (eastward from Greenwich).  \n   - The arctangent function must be taken with the correct quadrant (use `atan2` in programming).\n\n5. **Apply corrections if needed**  \n   - **Secular variation**: If the sample is very old, the dipole axis may have moved; some studies apply a secular\u2011variation correction.  \n   - **Non\u2011dipole components**: For very old samples, higher\u2011order field terms may be significant; advanced methods (e.g., *virtual geomagnetic pole with non\u2011dipole corrections*) can be used.\n\n6. **Plot or analyze**  \n   - The resulting VGPs can be plotted on a world map or used to calculate the *apparent polar wander path* (APWP) for a tectonic plate.\n\n---\n\n### Quick example\n\n| Sample | Site (\u03c6\u2080, \u03bb\u2080) | D (\u00b0) | I (\u00b0) | VGP (\u03c6\u209a, \u03bb\u209a) |\n|--------|--------------|-------|-------|--------------|\n| A | 30\u00b0\u202fN, 120\u00b0\u202fE | 45 | 60 | 55\u00b0\u202fN, 110\u00b0\u202fE |\n| B | 15\u00b0\u202fS, 80\u00b0\u202fW | 120 | -30 | 10\u00b0\u202fS, 70\u00b0\u202fW |\n\n*(Numbers are illustrative; actual calculations use the formulas above.)*\n\n---\n\n### Take\u2011away\n\n- A VGP is a *virtual* point that represents the position of the geomagnetic dipole axis at the time a rock acquired its remanent magnetization.  \n- It is derived from the measured remanent direction (declination and inclination) and the geographic coordinates of the sample, assuming a dipole field.  \n- VGPs are the building blocks of paleomagnetic reconstructions and help us understand plate motions, core dynamics, and the history of Earth\u2019s magnetic field.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:32:47.795720469Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7885765923,
+        "load_duration": 273766888,
+        "prompt_eval_count": 1327,
+        "prompt_eval_duration": 318815998,
+        "eval_count": 974,
+        "eval_duration": 6617254881,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--f425df1a-f693-4ff2-b2b5-57be1a67094b-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1327,
+        "output_tokens": 974,
+        "total_tokens": 2301
+      }
+    }
+  ],
+  "id": "Q42",
+  "condition": "no_rag",
+  "question": "What is a virtual geomagnetic pole (VGP), and how is it determined from paleomagnetic data?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

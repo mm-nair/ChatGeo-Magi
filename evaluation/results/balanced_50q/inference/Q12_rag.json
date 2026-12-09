@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Alfv\u00e9n\u2019s Theorem (the \u201cfrozen\u2011in\u201d condition)**  \n\nIn an ideal magnetohydrodynamic (MHD) fluid\u2014i.e., a perfectly conducting plasma with zero electrical resistivity\u2014the magnetic flux through any material surface that moves with the fluid remains constant in time. Mathematically this follows from the induction equation\n\n\\[\n\\frac{\\partial \\mathbf{B}}{\\partial t}= \\nabla \\times (\\mathbf{v}\\times \\mathbf{B}) ,\n\\]\n\nwhich, together with \\(\\nabla\\!\\cdot\\!\\mathbf{B}=0\\), implies that the magnetic field lines are carried along by the fluid motion.  \n\n**Key consequences**\n\n| Statement | Meaning |\n|-----------|---------|\n| **Flux conservation** | The magnetic flux \\(\\Phi = \\int_S \\mathbf{B}\\!\\cdot\\! d\\mathbf{S}\\) through any surface \\(S\\) that is comoving with the fluid is invariant: \\(d\\Phi/dt = 0\\). |\n| **Frozen\u2011in field lines** | Field lines cannot slip through the fluid; they are \u201cattached\u201d to the fluid elements. |\n| **Comoving motion** | The velocity of a fluid element is tangent to the magnetic field line that passes through it; the field line is advected with the fluid. |\n| **Topology preservation** | The connectivity (linking, knotting) of field lines cannot change in an ideal MHD flow; reconnection requires finite resistivity or other non\u2011ideal effects. |\n\n**Implication for fluid\u2013magnetic field coupling**\n\nBecause the field lines are frozen into the fluid, any motion of the fluid automatically drags the magnetic field with it. Conversely, the magnetic field exerts forces (magnetic pressure and tension) that influence the fluid\u2019s motion. This tight coupling underlies many astrophysical and laboratory plasma phenomena:\n\n* Solar and stellar coronae: plasma flows stretch and braid magnetic field lines, storing magnetic energy that can be released in flares.\n* Magnetospheric dynamics: the solar wind \u201cpushes\u201d on Earth\u2019s magnetosphere, deforming its field lines.\n* Fusion devices: plasma confinement relies on the fact that the magnetic field lines move with the plasma, maintaining stability.\n\nIn short, Alfv\u00e9n\u2019s theorem tells us that in a perfectly conducting fluid the magnetic field lines are comoving with the fluid; the fluid\u2019s motion and the magnetic field are inseparably linked through the frozen\u2011in condition.",
+  "messages": [
+    {
+      "content": "What does Alfv\u00e9n's Theorem state about the behavior of magnetic field lines in a perfectly conducting fluid, and what is the implication for the relationship between the motion of the fluid and the magnetic field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "ccb6c40d-57d9-4ebe-b9f4-ad2031897547",
+      "example": false
+    },
+    {
+      "content": "**Alfv\u00e9n\u2019s Theorem (the \u201cfrozen\u2011in\u201d condition)**  \n\nIn an ideal magnetohydrodynamic (MHD) fluid\u2014i.e., a perfectly conducting plasma with zero electrical resistivity\u2014the magnetic flux through any material surface that moves with the fluid remains constant in time. Mathematically this follows from the induction equation\n\n\\[\n\\frac{\\partial \\mathbf{B}}{\\partial t}= \\nabla \\times (\\mathbf{v}\\times \\mathbf{B}) ,\n\\]\n\nwhich, together with \\(\\nabla\\!\\cdot\\!\\mathbf{B}=0\\), implies that the magnetic field lines are carried along by the fluid motion.  \n\n**Key consequences**\n\n| Statement | Meaning |\n|-----------|---------|\n| **Flux conservation** | The magnetic flux \\(\\Phi = \\int_S \\mathbf{B}\\!\\cdot\\! d\\mathbf{S}\\) through any surface \\(S\\) that is comoving with the fluid is invariant: \\(d\\Phi/dt = 0\\). |\n| **Frozen\u2011in field lines** | Field lines cannot slip through the fluid; they are \u201cattached\u201d to the fluid elements. |\n| **Comoving motion** | The velocity of a fluid element is tangent to the magnetic field line that passes through it; the field line is advected with the fluid. |\n| **Topology preservation** | The connectivity (linking, knotting) of field lines cannot change in an ideal MHD flow; reconnection requires finite resistivity or other non\u2011ideal effects. |\n\n**Implication for fluid\u2013magnetic field coupling**\n\nBecause the field lines are frozen into the fluid, any motion of the fluid automatically drags the magnetic field with it. Conversely, the magnetic field exerts forces (magnetic pressure and tension) that influence the fluid\u2019s motion. This tight coupling underlies many astrophysical and laboratory plasma phenomena:\n\n* Solar and stellar coronae: plasma flows stretch and braid magnetic field lines, storing magnetic energy that can be released in flares.\n* Magnetospheric dynamics: the solar wind \u201cpushes\u201d on Earth\u2019s magnetosphere, deforming its field lines.\n* Fusion devices: plasma confinement relies on the fact that the magnetic field lines move with the plasma, maintaining stability.\n\nIn short, Alfv\u00e9n\u2019s theorem tells us that in a perfectly conducting fluid the magnetic field lines are comoving with the fluid; the fluid\u2019s motion and the magnetic field are inseparably linked through the frozen\u2011in condition.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:22:58.904070537Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 12556033440,
+        "load_duration": 274587160,
+        "prompt_eval_count": 1388,
+        "prompt_eval_duration": 320414576,
+        "eval_count": 1595,
+        "eval_duration": 10867742260,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--3c9fd807-4303-4223-8518-5a11147060cd-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1388,
+        "output_tokens": 1595,
+        "total_tokens": 2983
+      }
+    }
+  ],
+  "id": "Q12",
+  "condition": "rag",
+  "question": "What does Alfv\u00e9n's Theorem state about the behavior of magnetic field lines in a perfectly conducting fluid, and what is the implication for the relationship between the motion of the fluid and the magnetic field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

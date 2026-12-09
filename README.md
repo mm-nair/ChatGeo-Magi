@@ -2,67 +2,49 @@
 
 <a href="https://doi.org/10.5281/zenodo.21535623"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.21535623.svg" alt="DOI"></a>
 
-This repository contains all the code of ChatGeo-Magi, including the agentic approach, two-LLM approach, evaluation, plotting, and the testing website.
+ChatGeo-Magi is an AI agent for natural-language access to NOAA/CIRES geomagnetic data, models, and resources. It combines RAG with structured tool calling to answer questions, run API calculations, and generate visualizations. This repository contains the agentic and two-LLM implementations, the evaluation, and the testing website.
 
-ChatGeo-Magi is an AI agent for natural-language access to NOAA/CIRES geomagnetic data, models, and resources. It combines RAG with structured tool calling to answer questions, run API calculations, and generate visualizations.
+## Running ChatGeo-Magi
 
-## Requirements
+Requires Python 3.11+, [Ollama](https://ollama.com), and the documents listed in the [corpus manifest](evaluation/benchmarks/public_corpus_manifest.json), placed in `agentic/data/`. Some documents need publisher access. Settings are in [`agentic/config.py`](agentic/config.py). On first run, the Stella embedding model is downloaded and the retrieval index is built.
 
-- Python 3.11+
-- [Ollama](https://ollama.com) for the local models (`llama3.3:70b`, `mistral-nemo:12b`, `gpt-oss:20b`)
-- An OpenAI API key for the Opik judge (only needed for evaluation)
-- Data (such as PDFs or text files) added to agentic/data/ to form the knowledge base
-
-## Inferencing
-
-To get the system running, simply install the dependencies and start it up:
-```
+```bash
+ollama pull gpt-oss:20b
+pip install -r agentic/requirements.txt
 cd agentic
-
-# add API keys in .env AND within agentic/apis/noaa_apis.py
-# choose model settings in config.py
-# populate data/
-
-# it is highly recommended to create a virtual environment to avoid package conflicts
-# python -m venv venv
-# source venv/bin/activate
-
-pip install -r requirements.txt
-python cgmterm.py # for a simple terminal interface
-streamlit run cgmwebsite.py # for a website interface
+python cgmterm.py
 ```
 
-## Reproducing Evaluation
+Set `CALC_API_KEY` for NOAA calculations and `GEOCODE_API_KEY` for place-name lookup, as environment variables or in an untracked `.env` file. `MAPBOX_API_KEY` is optional and adds base maps to contour plots.
 
-Evaluation is done in 4 steps.
-1. Generate goldens
-2. Run inference in all conditions needed
-3. Run the Opik evaluation on the inference results, and the "golden" answers
-4. Download from Opik (or if done locally, move files) and run plotting scripts
-```
-mv evaluation/goldens.py agentic/goldens.py
-cd agentic
-python goldens.py
+### Web interface
 
-cd ..
+The web interface uses Streamlit's Google sign-in. Create a Google OAuth client with the redirect URI `http://localhost:8501/oauth2callback`, and put its credentials in `agentic/.streamlit/secrets.toml`, which git ignores:
 
-mv evaulation/eval_inference.py agentic/eval_inference.py
-cd agentic
-python eval_inference.py
+```toml
+[auth]
+redirect_uri = "http://localhost:8501/oauth2callback"
+cookie_secret = "a long random string"
 
-# move the output CSVs to evaluation/inference_results/
-
-cd ..
-cd evaluation
-python eval_opik.py
-
-# download or move results to evaluation/opik_evaluation_results/
-
-python plots_1.py
-python plots_2.py
-
-# resulting plots are now in evaluation/plot_outputs/
+[auth.google]
+client_id = "your Google OAuth client ID"
+client_secret = "your Google OAuth client secret"
+server_metadata_url = "https://accounts.google.com/.well-known/openid-configuration"
 ```
 
-## Notes
-- The hallucination metric is included in the plotting and evaluation, but insignificant and thus omitted from the paper.
+Then, from `agentic/`:
+
+```bash
+streamlit run cgmwebsite.py
+```
+
+The login page says access is limited to `colorado.edu` and `noaa.gov` accounts. The app does not check the email domain itself, so any such restriction has to come from the Google OAuth client configuration. This was done during demos, but you can easily remove this restriction from the code if testing yourself.
+
+## Evaluation
+
+See [`evaluation/README.md`](evaluation/README.md) for the benchmarks, saved results, and reproduction instructions. To regenerate the publication figures from saved results:
+
+```bash
+pip install -r evaluation/requirements.txt
+python evaluation/plots.py
+```

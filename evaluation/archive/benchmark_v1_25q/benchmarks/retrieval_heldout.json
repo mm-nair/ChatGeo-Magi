@@ -1,0 +1,385 @@
+[
+  {
+    "id": "H01",
+    "question": "How did the Chinese emperor Hoang-Ti navigate through the dense fog raised by Tchi-Yeou in 2634 B.C.?",
+    "expected_answer": "Hoang-Ti constructed a chariot carrying a small figure of a man with an outstretched arm that revolved on a vertical axis and always pointed south, allowing him to locate the direction of the enemy's retreat.",
+    "source_document": "01-03-Potemra_Geomag.pdf",
+    "source_url": "https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V01-N03/01-03-Potemra_Geomag.pdf",
+    "supporting_passage": "stood the small figure of a man with his arm outstretched\nalways pointed to the south, allowing the emperor to locate the direction of his enemy's retreat",
+    "relevant_chunk_ids": [
+      "74e598b8890f24988522b5a80015e91803d93e220e98c773a3ed5b39fe84b1ae",
+      "9cec727aef240fd8eb2eed030235aafebd65d24908afc5d6f6ab18ff577e1e4b"
+    ],
+    "support_facts": [
+      {
+        "passage": "stood the small figure of a man with his arm outstretched",
+        "page_1based": 1,
+        "chunk_ids": [
+          "74e598b8890f24988522b5a80015e91803d93e220e98c773a3ed5b39fe84b1ae",
+          "9cec727aef240fd8eb2eed030235aafebd65d24908afc5d6f6ab18ff577e1e4b"
+        ]
+      },
+      {
+        "passage": "always pointed to the south, allowing the emperor to locate the direction of his enemy's retreat",
+        "page_1based": 1,
+        "chunk_ids": [
+          "9cec727aef240fd8eb2eed030235aafebd65d24908afc5d6f6ab18ff577e1e4b"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H02",
+    "question": "Which earlier APL-built satellite launched in 1975 served as the design basis for Magsat, and what was the maximum spacecraft weight the Scout rocket could launch into Magsat's orbit?",
+    "expected_answer": "The Small Astronomical Satellite (SAS-3), designed and built by APL and launched in 1975, served as the basis for Magsat, and the maximum spacecraft weight the Scout rocket could place into the chosen orbit was 182 kg.",
+    "source_document": "01-03-Potemra_Geomag.pdf",
+    "source_url": "https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V01-N03/01-03-Potemra_Geomag.pdf",
+    "supporting_passage": "The Small Astronomical Satellite (SAS-3) had been designed and built by APL\nkeep the weight down to 1 8 2 kg, the maximum that the Scout rocket",
+    "relevant_chunk_ids": [
+      "4140efa37e799a4c1db629fd8b9c3438cd811c43b30c18c9aae68b81c4f3816c",
+      "b3b60e87f1e76e06e8d02ab379f013766a359622c64bc57e865ae49feee77163"
+    ],
+    "support_facts": [
+      {
+        "passage": "The Small Astronomical Satellite (SAS-3) had been designed and built by APL",
+        "page_1based": 4,
+        "chunk_ids": [
+          "b3b60e87f1e76e06e8d02ab379f013766a359622c64bc57e865ae49feee77163"
+        ]
+      },
+      {
+        "passage": "keep the weight down to 1 8 2 kg, the maximum that the Scout rocket",
+        "page_1based": 5,
+        "chunk_ids": [
+          "4140efa37e799a4c1db629fd8b9c3438cd811c43b30c18c9aae68b81c4f3816c"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H03",
+    "question": "How was the Magsat magnetometer boom constructed, and how far did it deploy the sensor platform from the instrument module?",
+    "expected_answer": "The magnetometer boom was a collapsible structural element composed of seven pairs of links in a scissors or 'lazy-tongs' arrangement that deployed the sensor platform 6 meters away from the instrument module.",
+    "source_document": "01-03-Potemra_Geomag.pdf",
+    "source_url": "https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V01-N03/01-03-Potemra_Geomag.pdf",
+    "supporting_passage": "Magnetometer Boom - A collapsible structural element composed of seven pairs of links\n6 meters away from the instrument module",
+    "relevant_chunk_ids": [
+      "f0657fd8956929339daceba200fd6dd01e5b1e508b601d62203e5305bf2aa97f",
+      "e68382efce686afcfdbed77d5f1375cae1d1673bd29aec54bf70141175c3262d"
+    ],
+    "support_facts": [
+      {
+        "passage": "Magnetometer Boom - A collapsible structural element composed of seven pairs of links",
+        "page_1based": 7,
+        "chunk_ids": [
+          "f0657fd8956929339daceba200fd6dd01e5b1e508b601d62203e5305bf2aa97f",
+          "e68382efce686afcfdbed77d5f1375cae1d1673bd29aec54bf70141175c3262d"
+        ]
+      },
+      {
+        "passage": "6 meters away from the instrument module",
+        "page_1based": 7,
+        "chunk_ids": [
+          "e68382efce686afcfdbed77d5f1375cae1d1673bd29aec54bf70141175c3262d"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H04",
+    "question": "What output frequency did Magsat's ultrastable quartz crystal oscillator generate, and how was its high thermal stability achieved?",
+    "expected_answer": "Magsat's ultrastable quartz crystal oscillator produced a 5 MHz output (used for the 162 and 324 MHz Doppler signals and synchronizing DC-DC converters), and its thermal stability was achieved by placing the crystal inside a double-oven arrangement with its turnover temperature matched to the oven temperature.",
+    "source_document": "01-03-Potemra_Geomag.pdf",
+    "source_url": "https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V01-N03/01-03-Potemra_Geomag.pdf",
+    "supporting_passage": "Oscillator - An ultrastable quartz crystal oscillator producing a 5 MHz output\nproviding a high degree of thermal isolation",
+    "relevant_chunk_ids": [
+      "b31650efaae2ff33e9296a68db2e00bcab6e2d8a2f7ea19fad971a46897e1d9e",
+      "24345e7b82e89d708b7267e39b059e1c105c7a769bb3d2920f963f19939d3f99"
+    ],
+    "support_facts": [
+      {
+        "passage": "Oscillator - An ultrastable quartz crystal oscillator producing a 5 MHz output",
+        "page_1based": 8,
+        "chunk_ids": [
+          "b31650efaae2ff33e9296a68db2e00bcab6e2d8a2f7ea19fad971a46897e1d9e"
+        ]
+      },
+      {
+        "passage": "providing a high degree of thermal isolation",
+        "page_1based": 8,
+        "chunk_ids": [
+          "b31650efaae2ff33e9296a68db2e00bcab6e2d8a2f7ea19fad971a46897e1d9e",
+          "24345e7b82e89d708b7267e39b059e1c105c7a769bb3d2920f963f19939d3f99"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H05",
+    "question": "What were the four main elements of Magsat's power supply system?",
+    "expected_answer": "Magsat's power supply system consisted of solar cell arrays to generate electricity, a battery in the base module for shadowed orbit portions and peak power demands, battery voltage limiter devices to control charging, and DC-DC converter regulators to condition power.",
+    "source_document": "01-03-Potemra_Geomag.pdf",
+    "source_url": "https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V01-N03/01-03-Potemra_Geomag.pdf",
+    "supporting_passage": "Power Supply - The system",
+    "relevant_chunk_ids": [
+      "24345e7b82e89d708b7267e39b059e1c105c7a769bb3d2920f963f19939d3f99"
+    ],
+    "support_facts": [
+      {
+        "passage": "Power Supply - The system",
+        "page_1based": 8,
+        "chunk_ids": [
+          "24345e7b82e89d708b7267e39b059e1c105c7a769bb3d2920f963f19939d3f99"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H06",
+    "question": "How did Magsat's star cameras detect starlight, and what angular accuracy did the precision solar aspect sensor achieve?",
+    "expected_answer": "Each of the two star cameras used a 4-inch lens to focus starlight onto an image-dissector electronic tube that emitted electrons into an electron multiplier scanned and locked by magnetic coils; the precision solar aspect sensor measured angles to the sun with an accuracy of 5 to 10 arc-seconds.",
+    "source_document": "01-03-Potemra_Geomag.pdf",
+    "source_url": "https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V01-N03/01-03-Potemra_Geomag.pdf",
+    "supporting_passage": "measured the angles to the sun with an accuracy of 5 to 10 arc-seconds\nStar Cameras - Two star cameras were mounted rigidly on the optical bench",
+    "relevant_chunk_ids": [
+      "55001f6aa612d80e7f2e0a7686701b00868f3113d7c6e468d2a052e36d1cfd57"
+    ],
+    "support_facts": [
+      {
+        "passage": "measured the angles to the sun with an accuracy of 5 to 10 arc-seconds",
+        "page_1based": 9,
+        "chunk_ids": [
+          "55001f6aa612d80e7f2e0a7686701b00868f3113d7c6e468d2a052e36d1cfd57"
+        ]
+      },
+      {
+        "passage": "Star Cameras - Two star cameras were mounted rigidly on the optical bench",
+        "page_1based": 9,
+        "chunk_ids": [
+          "55001f6aa612d80e7f2e0a7686701b00868f3113d7c6e468d2a052e36d1cfd57"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H07",
+    "question": "How was Magsat clamped to the fourth-stage rocket by the vehicle adapter, and how was spacecraft separation executed?",
+    "expected_answer": "Magsat was clamped to the conically-shaped vehicle adapter on the fourth-stage rocket by a two-half clamp fastened with bolts passing through pyrotechnically operated cutters; separation was achieved by actuating the bolt cutters from the spacecraft battery via the despin/separation timers so small springs forced the spacecraft away.",
+    "source_document": "01-03-Potemra_Geomag.pdf",
+    "source_url": "https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V01-N03/01-03-Potemra_Geomag.pdf",
+    "supporting_passage": "Vehicle Adapter - The\nactuating the bolt cutters by a stimulus from the spacecraft battery",
+    "relevant_chunk_ids": [
+      "d743c9a683f774244c67f4c3c2ac1c65478598722cd2e2b2280f4875d79504a3",
+      "e71bc87deb7d9b4d780391f04f154e9b536890cf9a02f9478e574381a8161619"
+    ],
+    "support_facts": [
+      {
+        "passage": "Vehicle Adapter - The",
+        "page_1based": 9,
+        "chunk_ids": [
+          "d743c9a683f774244c67f4c3c2ac1c65478598722cd2e2b2280f4875d79504a3"
+        ]
+      },
+      {
+        "passage": "actuating the bolt cutters by a stimulus from the spacecraft battery",
+        "page_1based": 9,
+        "chunk_ids": [
+          "d743c9a683f774244c67f4c3c2ac1c65478598722cd2e2b2280f4875d79504a3",
+          "e71bc87deb7d9b4d780391f04f154e9b536890cf9a02f9478e574381a8161619"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H08",
+    "question": "What is the vertical validity range of the World Magnetic Model (WMM2020) relative to the WGS 84 ellipsoid surface?",
+    "expected_answer": "WMM2020 is valid from 1 km below the World Geodetic System (WGS 84) ellipsoid surface to approximately 850 km above it.",
+    "source_document": "WMM2020_Report.pdf",
+    "source_url": "https://repository.library.noaa.gov/view/noaa/24390",
+    "supporting_passage": "from 1 km below the World Geodetic System (WGS 84) ellipsoid surface to approximately 850 km above it / from 1 km below the WGS 84 ellipsoid surface to approximately 850 km above it / from 1 km below the WGS 84 ellipsoid surface to approximately 850 km above it",
+    "relevant_chunk_ids": [
+      "f3fe1c082918bf56d742d2ed958bebb10fba82cbd114a7e32b02c79ffc1648ee",
+      "d72a9b551af5a72bbb86a5326becf36734f0cbd56a0e7a7999e2f2b1c4f2e407",
+      "3261ed8ba44a796f7e24589fc0ced2e8ed7b51e59b99ccf29dfa0e91d02fdca0"
+    ],
+    "support_facts": [
+      {
+        "passage": "from 1 km below the World Geodetic System (WGS 84) ellipsoid surface to approximately 850 km above it / from 1 km below the WGS 84 ellipsoid surface to approximately 850 km above it / from 1 km below the WGS 84 ellipsoid surface to approximately 850 km above it",
+        "page_1based": 9,
+        "chunk_ids": [
+          "f3fe1c082918bf56d742d2ed958bebb10fba82cbd114a7e32b02c79ffc1648ee",
+          "d72a9b551af5a72bbb86a5326becf36734f0cbd56a0e7a7999e2f2b1c4f2e407",
+          "3261ed8ba44a796f7e24589fc0ced2e8ed7b51e59b99ccf29dfa0e91d02fdca0"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H09",
+    "question": "What are 'disturbance fields' in the context of the World Magnetic Model, and how are they treated in WMM2020?",
+    "expected_answer": "Disturbance fields are time-varying external magnetic fields arising from electric currents in the upper atmosphere and near-Earth space (along with the secondary internal magnetic fields they induce in the Earth and oceans); they are deliberately excluded from the WMM through data selection and model co-estimation.",
+    "source_document": "WMM2020_Report.pdf",
+    "source_url": "https://repository.library.noaa.gov/view/noaa/24390",
+    "supporting_passage": "Deliberately excluded from the WMM by the data selection process and by other means",
+    "relevant_chunk_ids": [
+      "b8e1219176021e1cef3294bcc5ae3b09e166150a012150c4e6ab27fd3f11ffc6"
+    ],
+    "support_facts": [
+      {
+        "passage": "Deliberately excluded from the WMM by the data selection process and by other means",
+        "page_1based": 9,
+        "chunk_ids": [
+          "b8e1219176021e1cef3294bcc5ae3b09e166150a012150c4e6ab27fd3f11ffc6"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H10",
+    "question": "According to WMM2020 at epoch 2020.0, what are the positions and predicted five-year average drift rates of the north and south magnetic dip poles?",
+    "expected_answer": "In 2020.0, the north dip pole is at 164.04\u00b0E, 86.50\u00b0N with a predicted drift of about 41 km/year, and the south dip pole is at 135.88\u00b0E, 64.07\u00b0S with a predicted average drift of about 9 km/year.",
+    "source_document": "WMM2020_Report.pdf",
+    "source_url": "https://repository.library.noaa.gov/view/noaa/24390",
+    "supporting_passage": "In 2020.0 the north dip pole computed from WMM2020 is located at longitude 164.04\u00b0E and geodetic latitude 86.50\u00b0N",
+    "relevant_chunk_ids": [
+      "14541270c9767339a6a9e19d81663eda9487e8cbfde574d774556ec31420eb91"
+    ],
+    "support_facts": [
+      {
+        "passage": "In 2020.0 the north dip pole computed from WMM2020 is located at longitude 164.04\u00b0E and geodetic latitude 86.50\u00b0N",
+        "page_1based": 25,
+        "chunk_ids": [
+          "14541270c9767339a6a9e19d81663eda9487e8cbfde574d774556ec31420eb91"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H11",
+    "question": "What horizontal magnetic intensity (H) thresholds define the WMM2020 Blackout Zone (BoZ) and Caution Zone around the magnetic poles?",
+    "expected_answer": "The Blackout Zone (BoZ) is defined as the region where horizontal magnetic intensity H is less than 2000 nT, and the surrounding Caution Zone is where H is between 2000 nT and 6000 nT (less than 6000 nT).",
+    "source_document": "WMM2020_Report.pdf",
+    "source_url": "https://repository.library.noaa.gov/view/noaa/24390",
+    "supporting_passage": "where the horizontal intensity (H) is less than 2000 nT. Each BoZ is surrounded by a Caution Zone where the horizontal intensity is less than 6000 nT / location is in the blackout zone around the magnetic pole as defined by the WMM military specification",
+    "relevant_chunk_ids": [
+      "52f9ea9e9a807e2dbaeaee3848794bec26d998d948c632474306fe1ff335a85d",
+      "63ade9da77f7af00ff42708f18eae0d3a9192a736f3ee00780386b54851a6786"
+    ],
+    "support_facts": [
+      {
+        "passage": "where the horizontal intensity (H) is less than 2000 nT. Each BoZ is surrounded by a Caution Zone where the horizontal intensity is less than 6000 nT / location is in the blackout zone around the magnetic pole as defined by the WMM military specification",
+        "page_1based": 26,
+        "chunk_ids": [
+          "52f9ea9e9a807e2dbaeaee3848794bec26d998d948c632474306fe1ff335a85d",
+          "63ade9da77f7af00ff42708f18eae0d3a9192a736f3ee00780386b54851a6786"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H12",
+    "question": "Which earlier models does WMM2020 supersede, and what is its valid date range?",
+    "expected_answer": "WMM2020 supersedes WMM2015 and WMM2015v2, and is valid for use from 1 January 2020 to 31 December 2024.",
+    "source_document": "WMM2020_Report.pdf",
+    "source_url": "https://repository.library.noaa.gov/view/noaa/24390",
+    "supporting_passage": "supersedes WMM2015 (Chulliat et al., 2015) and WMM2015v2 (Chulliat et al., 2019)\nWMM2020 is to be used from 1 January 2020, to 31 December 2024",
+    "relevant_chunk_ids": [
+      "6a4c5af816ddcb1bdbf15f4c2dc065777b1c8e609c451b3251787c062ee967f7",
+      "8199aa4d791c0d8d8ad595ef325f96a163a01a98617eab342fbfe649987338fc"
+    ],
+    "support_facts": [
+      {
+        "passage": "supersedes WMM2015 (Chulliat et al., 2015) and WMM2015v2 (Chulliat et al., 2019)",
+        "page_1based": 29,
+        "chunk_ids": [
+          "8199aa4d791c0d8d8ad595ef325f96a163a01a98617eab342fbfe649987338fc"
+        ]
+      },
+      {
+        "passage": "WMM2020 is to be used from 1 January 2020, to 31 December 2024",
+        "page_1based": 29,
+        "chunk_ids": [
+          "6a4c5af816ddcb1bdbf15f4c2dc065777b1c8e609c451b3251787c062ee967f7"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H13",
+    "question": "What are the three categories of instruments at a geomagnetic observatory, and which absolute instruments are most commonly used to measure D, I, and F?",
+    "expected_answer": "The three categories are variometers (commonly tri-axial fluxgate magnetometers), absolute instruments, and semi-absolute instruments; the most common absolute instruments are the fluxgate theodolite for measuring declination (D) and inclination (I) and the proton precession magnetometer for measuring total intensity (F).",
+    "source_document": "WMM2020_Report.pdf",
+    "source_url": "https://repository.library.noaa.gov/view/noaa/24390",
+    "supporting_passage": "common types of absolute instrument are the fluxgate theodolite, for measuring D and I, and the proton precession magnetometer for measuring F\nThe third category comprises semi-absolute instruments",
+    "relevant_chunk_ids": [
+      "4e182652d7bb4091c96d7a4c5439c5c58cafbf8a719d6ffe39681552b3e35a4e",
+      "8a2d75a65118efe25c0ec716643e4e0f896b563e0c012d4260ed9c358e729bd1",
+      "db7cc3212b1f85abc01778bba55ab92b91c46a1adcc805aba21740d8c81bc41c"
+    ],
+    "support_facts": [
+      {
+        "passage": "common types of absolute instrument are the fluxgate theodolite, for measuring D and I, and the proton precession magnetometer for measuring F",
+        "page_1based": 40,
+        "chunk_ids": [
+          "4e182652d7bb4091c96d7a4c5439c5c58cafbf8a719d6ffe39681552b3e35a4e",
+          "db7cc3212b1f85abc01778bba55ab92b91c46a1adcc805aba21740d8c81bc41c"
+        ]
+      },
+      {
+        "passage": "The third category comprises semi-absolute instruments",
+        "page_1based": 41,
+        "chunk_ids": [
+          "8a2d75a65118efe25c0ec716643e4e0f896b563e0c012d4260ed9c358e729bd1"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  },
+  {
+    "id": "H14",
+    "question": "What is the distinction between commission error and omission error in the WMM2020 uncertainty model?",
+    "expected_answer": "Commission error arises from inaccuracies in the model's main-field and predictive secular-variation coefficients, whereas omission error arises because the WMM does not account for all contributions to the observed magnetic field (such as unmodeled crustal and disturbance fields).",
+    "source_document": "WMM2020_Report.pdf",
+    "source_url": "https://repository.library.noaa.gov/view/noaa/24390",
+    "supporting_passage": "inaccuracies in the model coefficients and is often referred to as the commission error",
+    "relevant_chunk_ids": [
+      "ad781318519ffafce4ffc21c340c1606499a17efee8b782d88e74c7612c204c5"
+    ],
+    "support_facts": [
+      {
+        "passage": "inaccuracies in the model coefficients and is often referred to as the commission error",
+        "page_1based": 57,
+        "chunk_ids": [
+          "ad781318519ffafce4ffc21c340c1606499a17efee8b782d88e74c7612c204c5"
+        ]
+      }
+    ],
+    "verification_status": "source_verified",
+    "annotation_note": "Independently source-checked held-out evaluation question created before running retrieval configurations; not human verified."
+  }
+]

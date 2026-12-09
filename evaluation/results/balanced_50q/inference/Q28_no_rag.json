@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Magsat\u2019s scalar magnetometer**\n\n| What it did | How it worked |\n|-------------|---------------|\n| **Measured the *total* (scalar) intensity of the Earth\u2019s magnetic field** \u2013 i.e., the magnitude of the magnetic\u2011field vector at the satellite\u2019s location, not its direction. | **Superconducting\u2011SQUID flux\u2011meter** \u2013 a superconducting coil (the \u201cpickup\u201d loop) was wound around a superconducting core and cooled to liquid\u2011helium temperatures. As the satellite rotated, the coil\u2019s magnetic flux changed in proportion to the ambient field. A superconducting quantum interference device (SQUID) \u2013 a Josephson\u2011junction circuit that is exquisitely sensitive to changes in magnetic flux \u2013 read out the induced flux. The SQUID\u2019s output voltage is directly proportional to the magnetic\u2011field magnitude, allowing the instrument to determine the field strength to a few parts per million. |\n\n**Physical principle**\n\n1. **Flux quantization & Josephson effect** \u2013 In a superconducting loop, magnetic flux is quantized in units of the flux quantum (\u03a6\u2080\u202f\u2248\u202f2.07\u202f\u00d7\u202f10\u207b\u00b9\u2075\u202fWb). A SQUID consists of two Josephson junctions in a superconducting loop; the supercurrent that flows through the junctions depends on the total flux threading the loop.  \n2. **Flux\u2011to\u2011voltage conversion** \u2013 When the external magnetic field changes, the flux through the pickup coil changes, which in turn changes the flux through the SQUID loop. The SQUID converts this flux change into a measurable voltage with a sensitivity of ~10\u207b\u00b9\u2075\u202fT, far beyond what conventional magnetometers can achieve.  \n3. **Scalar measurement** \u2013 Because the pickup coil is a closed loop, it responds only to the *magnitude* of the field (the total flux through the loop), not to its direction. Thus the instrument reports the scalar field intensity.\n\nIn short, Magsat\u2019s scalar magnetometer used a superconducting coil and a SQUID readout to measure the total magnetic\u2011field strength via the Josephson effect and flux\u2011quantization principle, providing the high\u2011precision field maps that defined the satellite\u2019s scientific legacy.",
+  "messages": [
+    {
+      "content": "What was the function of the scalar magnetometer on the Magsat satellite, and by what physical principle did it measure the Earth's magnetic field?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "1f2b2556-8ff9-4289-b8c0-56e1edb271dd",
+      "example": false
+    },
+    {
+      "content": "**Magsat\u2019s scalar magnetometer**\n\n| What it did | How it worked |\n|-------------|---------------|\n| **Measured the *total* (scalar) intensity of the Earth\u2019s magnetic field** \u2013 i.e., the magnitude of the magnetic\u2011field vector at the satellite\u2019s location, not its direction. | **Superconducting\u2011SQUID flux\u2011meter** \u2013 a superconducting coil (the \u201cpickup\u201d loop) was wound around a superconducting core and cooled to liquid\u2011helium temperatures. As the satellite rotated, the coil\u2019s magnetic flux changed in proportion to the ambient field. A superconducting quantum interference device (SQUID) \u2013 a Josephson\u2011junction circuit that is exquisitely sensitive to changes in magnetic flux \u2013 read out the induced flux. The SQUID\u2019s output voltage is directly proportional to the magnetic\u2011field magnitude, allowing the instrument to determine the field strength to a few parts per million. |\n\n**Physical principle**\n\n1. **Flux quantization & Josephson effect** \u2013 In a superconducting loop, magnetic flux is quantized in units of the flux quantum (\u03a6\u2080\u202f\u2248\u202f2.07\u202f\u00d7\u202f10\u207b\u00b9\u2075\u202fWb). A SQUID consists of two Josephson junctions in a superconducting loop; the supercurrent that flows through the junctions depends on the total flux threading the loop.  \n2. **Flux\u2011to\u2011voltage conversion** \u2013 When the external magnetic field changes, the flux through the pickup coil changes, which in turn changes the flux through the SQUID loop. The SQUID converts this flux change into a measurable voltage with a sensitivity of ~10\u207b\u00b9\u2075\u202fT, far beyond what conventional magnetometers can achieve.  \n3. **Scalar measurement** \u2013 Because the pickup coil is a closed loop, it responds only to the *magnitude* of the field (the total flux through the loop), not to its direction. Thus the instrument reports the scalar field intensity.\n\nIn short, Magsat\u2019s scalar magnetometer used a superconducting coil and a SQUID readout to measure the total magnetic\u2011field strength via the Josephson effect and flux\u2011quantization principle, providing the high\u2011precision field maps that defined the satellite\u2019s scientific legacy.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:28:21.560061341Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8810795187,
+        "load_duration": 274569550,
+        "prompt_eval_count": 1334,
+        "prompt_eval_duration": 321230458,
+        "eval_count": 1098,
+        "eval_duration": 7444756731,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--bf17db4e-37b8-4405-8222-8eb241384abd-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1334,
+        "output_tokens": 1098,
+        "total_tokens": 2432
+      }
+    }
+  ],
+  "id": "Q28",
+  "condition": "no_rag",
+  "question": "What was the function of the scalar magnetometer on the Magsat satellite, and by what physical principle did it measure the Earth's magnetic field?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

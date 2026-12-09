@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "190bba89-5071-44e9-9f62-d7d40fd6e5f5",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "spherical harmonic method geomagnetic field analysis introduced by Pierre-Simon Laplace 18th century"
+      },
+      "output": "Cain, J.C., Daniels, W.E., Hendricks, S.J., and Jensen, D.C., 1965. An\nevaluation of the main geomagnetic field, 1940\u20131962. Journal of\nGeophysical Research, 70: 3647\u20133674.\nJones, H.S., and Melotte, P.J., 1953. The harmonic analysis of the\nEarth\u2019s magnetic field for epoch 1942.Monthly Notices of the Royal\nAstronomical Society, Geophysical Supplement, 6: 409\u2013430.\nKahle, A.B., Kern, J.W., and Vestine, E.H., 1964. Spherical harmonic\nanalyses for the spheroidal Earth.Journal of Geomagnetism and\nGeoelectricity, 16: 229\u2013237.\nMalin, S.R.C., and Pocock, S.B., 1969. Geomagnetic spherical harmo-\nnic analysis. Pure and Applied Geophysics, 75:1 1 7\u2013132.\nSchmidt, A., 1898. Der magnetische Zustand der Erde zur Epoch 1885.0.\nArchiv der deutschen Seewarte, Hamburg, 21(2): 76 pp.\nWinch, D.E., 1967. An application of oblate spheroidal harmonic func-\ntions to the determination of geomagnetic potential. Journal of\nGeomagnetism and Geoelectricity, 19:4 9\u201361.\nCross-references\nHarmonics, Spherical\n\nMathematical models: spherical harmonic analysis\nThe Earth\u2019s magnetic field is continuously changing, in such a way\nthat it is impossible to predict accurately what the field will be at\nany point in the very distant future (for example, declination is accu-\nrately described by geomagnetic models to within 1/C14for 5 years).\nBy measuring the magnetic field, its spatial variation and changes over\na period of years, can be observed. This structure and variation can\nmost conveniently be expressed in terms of spherical harmonics (see\nHarmonics, spherical). A review of the technique\u2019s development can\nbe also found in Langel (1987) or Merrillet al. (1996).\nThe two Maxwell equations relating to the magnetic field are:\nr/C2~H \u00bc ~J \u00fe ]~D\n]t (Eq. 1)\nr/C1~B \u00bc 0 (Eq. 2)\nwhere ~H is the magnetic field,~B is the magnetic induction,~J is the\ncurrent density, and]~D=]t is the electric displacement current density.\nIn a region that does not contain sources of magnetic field (from the\n\n(1777\u20131855) (q.v.), who not only invented the first absolute magnet-\nometer (1832) but, moreover, developed for geomagnetic application\nthe mathematical techniques of spherical harmonic expansion (1839)\nand least-squares analysis (independently discovered by Adrien-Marie\nLegendre, 1752\u20131833). Furthermore, around the same time occurred a\nshift in the realm of data acquisition, up till then performed mostly by\nnavigational practitioners and hydrographers, thereafter predominantly\nby professional astronomers and physicists. This article will therefore\napply the same temporal caesura in discussing geomagnetic data pro-\ncessing and theory formation before, and after Gauss\u2019s contributions.\nThe era of polar attraction\nAlthough the phenomenon of magnetic attraction had been known\nsince antiquity, it was in the Middle Ages that the notions of polarity\nand orientation were first discovered, and several cultures recorded\nits potential (or actual) utility. The Chinese record goes back furthest\n\nWhaler, K.A., and Gubbins, D., 1981. Spherical harmonic analysis of\nthe geomagnetic field: An example of a linear inverse problem.Geo-\nphysical Journal of the Royal Astronomical Society, 65:6 4 5\u2013693.\nCross-references\nCore Motions\nCore-Mantle Boundary, Heat Flow Across\nGauss, Carl Fiedrich (1777\u20131855)\nHalley, Edmond (1656\u20131742)\nHarmonics, Spherical\nIGRF, International Geomagnetic Reference Field\nLaplace\u2019s Equation, Uniqueness of Solutions\nLength of Day Variations, Decadal\nMain Field Maps\nMain Field Modeling\nUpward and Downward Continuation\nCORE-MANTLE BOUNDARY TOPOGRAPHY,\nIMPLICATIONS FOR DYNAMICS\nEver since it was suggested (Hide and Malin, 1970) that the observed\ncorrelation between the variable parts of the Earth\u2019s surface gravita-\ntional and geomagnetic fields may be explained by the influence of\ntopography (or surface bumps) on the core-mantle interface, there\nhas been considerable interest in the resulting electromagnetic induc-",
+      "success": true
+    }
+  ],
+  "final": "The spherical\u2011harmonic technique for representing the Earth\u2019s magnetic field was first introduced by **Carl\u202fFriedrich Gauss**.  Gauss applied the method to geomagnetism in **1839**, placing the advance squarely in the **19th\u202fcentury**\u30101\u3011.",
+  "messages": [
+    {
+      "content": "Who introduced the spherical harmonic method for geomagnetic field analysis, and in which century did this advancement occur?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "2a68ca5c-3877-45dd-a8c1-0133ccc62bcb",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:30:36.907591342Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3201573689,
+        "load_duration": 281902840,
+        "prompt_eval_count": 1368,
+        "prompt_eval_duration": 317672472,
+        "eval_count": 346,
+        "eval_duration": 2350275794,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--407889b5-1cff-4015-89a5-26c3726cba0e-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "spherical harmonic method geomagnetic field analysis introduced by Pierre-Simon Laplace 18th century"
+          },
+          "id": "190bba89-5071-44e9-9f62-d7d40fd6e5f5",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1368,
+        "output_tokens": 346,
+        "total_tokens": 1714
+      }
+    },
+    {
+      "content": "Cain, J.C., Daniels, W.E., Hendricks, S.J., and Jensen, D.C., 1965. An\nevaluation of the main geomagnetic field, 1940\u20131962. Journal of\nGeophysical Research, 70: 3647\u20133674.\nJones, H.S., and Melotte, P.J., 1953. The harmonic analysis of the\nEarth\u2019s magnetic field for epoch 1942.Monthly Notices of the Royal\nAstronomical Society, Geophysical Supplement, 6: 409\u2013430.\nKahle, A.B., Kern, J.W., and Vestine, E.H., 1964. Spherical harmonic\nanalyses for the spheroidal Earth.Journal of Geomagnetism and\nGeoelectricity, 16: 229\u2013237.\nMalin, S.R.C., and Pocock, S.B., 1969. Geomagnetic spherical harmo-\nnic analysis. Pure and Applied Geophysics, 75:1 1 7\u2013132.\nSchmidt, A., 1898. Der magnetische Zustand der Erde zur Epoch 1885.0.\nArchiv der deutschen Seewarte, Hamburg, 21(2): 76 pp.\nWinch, D.E., 1967. An application of oblate spheroidal harmonic func-\ntions to the determination of geomagnetic potential. Journal of\nGeomagnetism and Geoelectricity, 19:4 9\u201361.\nCross-references\nHarmonics, Spherical\n\nMathematical models: spherical harmonic analysis\nThe Earth\u2019s magnetic field is continuously changing, in such a way\nthat it is impossible to predict accurately what the field will be at\nany point in the very distant future (for example, declination is accu-\nrately described by geomagnetic models to within 1/C14for 5 years).\nBy measuring the magnetic field, its spatial variation and changes over\na period of years, can be observed. This structure and variation can\nmost conveniently be expressed in terms of spherical harmonics (see\nHarmonics, spherical). A review of the technique\u2019s development can\nbe also found in Langel (1987) or Merrillet al. (1996).\nThe two Maxwell equations relating to the magnetic field are:\nr/C2~H \u00bc ~J \u00fe ]~D\n]t (Eq. 1)\nr/C1~B \u00bc 0 (Eq. 2)\nwhere ~H is the magnetic field,~B is the magnetic induction,~J is the\ncurrent density, and]~D=]t is the electric displacement current density.\nIn a region that does not contain sources of magnetic field (from the\n\n(1777\u20131855) (q.v.), who not only invented the first absolute magnet-\nometer (1832) but, moreover, developed for geomagnetic application\nthe mathematical techniques of spherical harmonic expansion (1839)\nand least-squares analysis (independently discovered by Adrien-Marie\nLegendre, 1752\u20131833). Furthermore, around the same time occurred a\nshift in the realm of data acquisition, up till then performed mostly by\nnavigational practitioners and hydrographers, thereafter predominantly\nby professional astronomers and physicists. This article will therefore\napply the same temporal caesura in discussing geomagnetic data pro-\ncessing and theory formation before, and after Gauss\u2019s contributions.\nThe era of polar attraction\nAlthough the phenomenon of magnetic attraction had been known\nsince antiquity, it was in the Middle Ages that the notions of polarity\nand orientation were first discovered, and several cultures recorded\nits potential (or actual) utility. The Chinese record goes back furthest\n\nWhaler, K.A., and Gubbins, D., 1981. Spherical harmonic analysis of\nthe geomagnetic field: An example of a linear inverse problem.Geo-\nphysical Journal of the Royal Astronomical Society, 65:6 4 5\u2013693.\nCross-references\nCore Motions\nCore-Mantle Boundary, Heat Flow Across\nGauss, Carl Fiedrich (1777\u20131855)\nHalley, Edmond (1656\u20131742)\nHarmonics, Spherical\nIGRF, International Geomagnetic Reference Field\nLaplace\u2019s Equation, Uniqueness of Solutions\nLength of Day Variations, Decadal\nMain Field Maps\nMain Field Modeling\nUpward and Downward Continuation\nCORE-MANTLE BOUNDARY TOPOGRAPHY,\nIMPLICATIONS FOR DYNAMICS\nEver since it was suggested (Hide and Malin, 1970) that the observed\ncorrelation between the variable parts of the Earth\u2019s surface gravita-\ntional and geomagnetic fields may be explained by the influence of\ntopography (or surface bumps) on the core-mantle interface, there\nhas been considerable interest in the resulting electromagnetic induc-",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "e5d7e66e-5179-4c32-95cd-5a11965c90d3",
+      "tool_call_id": "190bba89-5071-44e9-9f62-d7d40fd6e5f5",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "The spherical\u2011harmonic technique for representing the Earth\u2019s magnetic field was first introduced by **Carl\u202fFriedrich Gauss**.  Gauss applied the method to geomagnetism in **1839**, placing the advance squarely in the **19th\u202fcentury**\u30101\u3011.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:30:39.780228807Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2825676973,
+        "load_duration": 278164204,
+        "prompt_eval_count": 2439,
+        "prompt_eval_duration": 301902098,
+        "eval_count": 293,
+        "eval_duration": 2005227811,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--714437cf-a7f3-488d-a929-01cae6b77625-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2439,
+        "output_tokens": 293,
+        "total_tokens": 2732
+      }
+    }
+  ],
+  "id": "Q36",
+  "condition": "rag",
+  "question": "Who introduced the spherical harmonic method for geomagnetic field analysis, and in which century did this advancement occur?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "National geomagnetic programs\u2014such as those run by NOAA, the USGS, and equivalent agencies worldwide\u2014use ship\u2011towed magnetometers to map the magnetic field over large swaths of ocean.  The **primary objective** is to produce high\u2011resolution, global\u2011scale magnetic anomaly maps that reveal the pattern of magnetic \u201cstripes\u201d left behind by seafloor spreading at mid\u2011ocean ridges.  \n\n### How the surveys achieve this\n\n| Step | What is measured | Why it matters |\n|------|-----------------|----------------|\n| **Ship\u2011towed magnetometer** | The total magnetic field (or its components) at a fixed height above the seafloor, typically 10\u201320\u202fm. | Provides a continuous record of the magnetic field as the vessel moves along a track. |\n| **Calibration & correction** | Removal of Earth\u2019s core field, diurnal variations, and ship\u2011induced noise. | Leaves only the lithospheric (seafloor) contribution. |\n| **Data gridding & interpolation** | Creation of a 2\u2011D map of magnetic anomalies. | Enables comparison with geological models and other geophysical datasets. |\n\n### Contributions to seafloor structure and evolution\n\n1. **Mapping magnetic anomaly stripes**  \n   - Each stripe corresponds to a reversal of the Earth\u2019s magnetic field recorded in the basaltic crust as it cools.  \n   - By measuring the spacing and orientation of these stripes, scientists can infer the rate of seafloor spreading and the geometry of spreading centers.\n\n2. **Age dating of the oceanic crust**  \n   - The geomagnetic polarity timescale (GMT) is a well\u2011constrained record of past magnetic reversals.  \n   - Matching observed anomalies to the GMT allows precise age estimates for sections of the seafloor, which is essential for tectonic reconstructions.\n\n3. **Plate tectonic reconstructions**  \n   - Magnetic anomaly maps provide the \u201cfingerprint\u201d of how plates have moved relative to each other.  \n   - They help constrain plate boundary locations, transform fault offsets, and the history of plate motions over the past 200\u202fMa.\n\n4. **Seafloor morphology and basin evolution**  \n   - Combined with bathymetry, magnetic data reveal the relationship between tectonic activity and seafloor topography (e.g., ridge crest heights, trench depths).  \n   - They also help identify features such as volcanic ridges, fracture zones, and ancient spreading centers that are not obvious from bathymetry alone.\n\n5. **Resource exploration and hazard assessment**  \n   - Magnetic anomalies can indicate the presence of mineral deposits (e.g., ferrous ore bodies) or hydrothermal vent fields.  \n   - They also aid in mapping submarine fault zones that may be associated with seismic hazards.\n\n6. **Validation of geodynamic models**  \n   - Numerical models of mantle convection and plate dynamics predict magnetic field patterns at the surface.  \n   - Observed anomaly maps serve as a benchmark to test and refine these models.\n\n### Bottom line\n\nShip\u2011towed magnetic surveys provide the most detailed, global record of the magnetic field over the ocean floor.  By translating these magnetic signatures into a map of past geomagnetic reversals, scientists can reconstruct the history of seafloor spreading, plate motions, and the tectonic evolution of the Earth\u2019s lithosphere.  This knowledge underpins everything from fundamental Earth\u2011science research to practical applications such as mineral exploration and seismic hazard assessment.",
+  "messages": [
+    {
+      "content": "What is the primary objective of national geomagnetic programs conducting ship-towed magnetic surveys, and how do these surveys contribute to understanding the structure and evolution of the sea floor?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "15f8bb38-706e-42ff-a655-fcbd77ef0018",
+      "example": false
+    },
+    {
+      "content": "National geomagnetic programs\u2014such as those run by NOAA, the USGS, and equivalent agencies worldwide\u2014use ship\u2011towed magnetometers to map the magnetic field over large swaths of ocean.  The **primary objective** is to produce high\u2011resolution, global\u2011scale magnetic anomaly maps that reveal the pattern of magnetic \u201cstripes\u201d left behind by seafloor spreading at mid\u2011ocean ridges.  \n\n### How the surveys achieve this\n\n| Step | What is measured | Why it matters |\n|------|-----------------|----------------|\n| **Ship\u2011towed magnetometer** | The total magnetic field (or its components) at a fixed height above the seafloor, typically 10\u201320\u202fm. | Provides a continuous record of the magnetic field as the vessel moves along a track. |\n| **Calibration & correction** | Removal of Earth\u2019s core field, diurnal variations, and ship\u2011induced noise. | Leaves only the lithospheric (seafloor) contribution. |\n| **Data gridding & interpolation** | Creation of a 2\u2011D map of magnetic anomalies. | Enables comparison with geological models and other geophysical datasets. |\n\n### Contributions to seafloor structure and evolution\n\n1. **Mapping magnetic anomaly stripes**  \n   - Each stripe corresponds to a reversal of the Earth\u2019s magnetic field recorded in the basaltic crust as it cools.  \n   - By measuring the spacing and orientation of these stripes, scientists can infer the rate of seafloor spreading and the geometry of spreading centers.\n\n2. **Age dating of the oceanic crust**  \n   - The geomagnetic polarity timescale (GMT) is a well\u2011constrained record of past magnetic reversals.  \n   - Matching observed anomalies to the GMT allows precise age estimates for sections of the seafloor, which is essential for tectonic reconstructions.\n\n3. **Plate tectonic reconstructions**  \n   - Magnetic anomaly maps provide the \u201cfingerprint\u201d of how plates have moved relative to each other.  \n   - They help constrain plate boundary locations, transform fault offsets, and the history of plate motions over the past 200\u202fMa.\n\n4. **Seafloor morphology and basin evolution**  \n   - Combined with bathymetry, magnetic data reveal the relationship between tectonic activity and seafloor topography (e.g., ridge crest heights, trench depths).  \n   - They also help identify features such as volcanic ridges, fracture zones, and ancient spreading centers that are not obvious from bathymetry alone.\n\n5. **Resource exploration and hazard assessment**  \n   - Magnetic anomalies can indicate the presence of mineral deposits (e.g., ferrous ore bodies) or hydrothermal vent fields.  \n   - They also aid in mapping submarine fault zones that may be associated with seismic hazards.\n\n6. **Validation of geodynamic models**  \n   - Numerical models of mantle convection and plate dynamics predict magnetic field patterns at the surface.  \n   - Observed anomaly maps serve as a benchmark to test and refine these models.\n\n### Bottom line\n\nShip\u2011towed magnetic surveys provide the most detailed, global record of the magnetic field over the ocean floor.  By translating these magnetic signatures into a map of past geomagnetic reversals, scientists can reconstruct the history of seafloor spreading, plate motions, and the tectonic evolution of the Earth\u2019s lithosphere.  This knowledge underpins everything from fundamental Earth\u2011science research to practical applications such as mineral exploration and seismic hazard assessment.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:25:01.746309322Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6733112828,
+        "load_duration": 282063451,
+        "prompt_eval_count": 1339,
+        "prompt_eval_duration": 325265564,
+        "eval_count": 817,
+        "eval_duration": 5552908880,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--03281639-8f84-4b99-b5d4-cbba518888e1-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1339,
+        "output_tokens": 817,
+        "total_tokens": 2156
+      }
+    }
+  ],
+  "id": "Q18",
+  "condition": "no_rag",
+  "question": "What is the primary objective of national geomagnetic programs conducting ship-towed magnetic surveys, and how do these surveys contribute to understanding the structure and evolution of the sea floor?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

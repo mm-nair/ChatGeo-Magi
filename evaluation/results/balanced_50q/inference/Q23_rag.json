@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Short answer**\n\nBecause an elongated grain has a larger demagnetizing factor \\(N_{\\text{short}}\\) along its short axis than along its long axis \\(N_{\\text{long}}\\), the magnetostatic (shape\u2011anisotropy) energy is lower when the magnetization points along the long axis. Consequently, the grain\u2019s easy axis of magnetization is the long axis, and the hard axis is the short axis.\n\n---\n\n## 1.  Demagnetizing factors and shape anisotropy\n\n| Axis | Demagnetizing factor \\(N\\) | Physical meaning |\n|------|---------------------------|-------------------|\n| Long (major) | \\(N_{\\text{long}}\\) (small) | Field produced by the grain opposes magnetization less strongly |\n| Short (minor) | \\(N_{\\text{short}}\\) (large) | Field produced by the grain opposes magnetization more strongly |\n\nFor a uniformly magnetized ellipsoid the demagnetizing factors satisfy \\(N_x+N_y+N_z=1\\).  \nAn elongated (prolate) ellipsoid has \\(N_{\\text{long}}\\ll N_{\\text{short}}\\).  \nTypical values for a needle\u2011shaped grain (aspect ratio \\(a/b\\approx 10\\)) are \\(N_{\\text{long}}\\approx 0.02\\) and \\(N_{\\text{short}}\\approx 0.49\\).\n\n---\n\n## 2.  Magnetostatic (shape\u2011anisotropy) energy\n\nThe magnetostatic energy density for a uniformly magnetized body is\n\n\\[\nE_{\\text{mag}} = \\frac{1}{2}\\,\\mu_0\\,M_s^2\\,N_{\\text{eff}},\n\\]\n\nwhere \\(M_s\\) is the saturation magnetization and \\(N_{\\text{eff}}\\) is the demagnetizing factor along the direction of magnetization.\n\n- **If the magnetization points along the long axis**:  \n  \\(N_{\\text{eff}} = N_{\\text{long}}\\) \u2192 \\(E_{\\text{mag}}\\) is *small*.\n\n- **If the magnetization points along the short axis**:  \n  \\(N_{\\text{eff}} = N_{\\text{short}}\\) \u2192 \\(E_{\\text{mag}}\\) is *large*.\n\nBecause the grain is single\u2011domain, the magnetization is essentially uniform, so the shape\u2011anisotropy energy dominates over other anisotropies (e.g., magnetocrystalline). The grain will orient its magnetization to minimize \\(E_{\\text{mag}}\\).\n\n---\n\n## 3.  Preferred direction of magnetization\n\n- **Easy axis**: the direction that gives the lowest magnetostatic energy \u2192 the *long* axis of the grain.  \n- **Hard axis**: the direction that gives the highest magnetostatic energy \u2192 the *short* axis.\n\nThus, an elongated SD grain will spontaneously magnetize along its long axis. If an external field is applied perpendicular to this axis, a larger field is required to rotate the magnetization because it must overcome the shape\u2011anisotropy energy barrier.\n\n---\n\n## 4.  Practical implications\n\n| Context | Effect |\n|---------|--------|\n| **Paleomagnetism** | Elongated grains record the Earth\u2019s magnetic field along their long axis; the shape anisotropy ensures a stable remanent magnetization. |\n| **Magnetic recording media** | Nanoparticles are engineered to be elongated so that their easy axis aligns with the recording direction, maximizing data stability. |\n| **Magnetic sensors** | Shape\u2011anisotropic elements can be used to create well\u2011defined magnetic reference directions. |\n\n---\n\n### Key take\u2011away\n\nThe larger demagnetizing factor along the short axis raises the magnetostatic energy for magnetization in that direction, making the long axis the energetically favored (easy) axis for magnetization in an elongated single\u2011domain ferromagnetic grain. This shape\u2011anisotropy is a fundamental driver of magnetic behavior in many natural and engineered systems.",
+  "messages": [
+    {
+      "content": "How does the difference in internal demagnetizing factors between the long and short axes of an elongated single-domain (SD) ferromagnetic grain influence its magnetostatic energy and preferred direction of magnetization?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "a5463a81-8713-44b5-aacb-9a21a2808d97",
+      "example": false
+    },
+    {
+      "content": "**Short answer**\n\nBecause an elongated grain has a larger demagnetizing factor \\(N_{\\text{short}}\\) along its short axis than along its long axis \\(N_{\\text{long}}\\), the magnetostatic (shape\u2011anisotropy) energy is lower when the magnetization points along the long axis. Consequently, the grain\u2019s easy axis of magnetization is the long axis, and the hard axis is the short axis.\n\n---\n\n## 1.  Demagnetizing factors and shape anisotropy\n\n| Axis | Demagnetizing factor \\(N\\) | Physical meaning |\n|------|---------------------------|-------------------|\n| Long (major) | \\(N_{\\text{long}}\\) (small) | Field produced by the grain opposes magnetization less strongly |\n| Short (minor) | \\(N_{\\text{short}}\\) (large) | Field produced by the grain opposes magnetization more strongly |\n\nFor a uniformly magnetized ellipsoid the demagnetizing factors satisfy \\(N_x+N_y+N_z=1\\).  \nAn elongated (prolate) ellipsoid has \\(N_{\\text{long}}\\ll N_{\\text{short}}\\).  \nTypical values for a needle\u2011shaped grain (aspect ratio \\(a/b\\approx 10\\)) are \\(N_{\\text{long}}\\approx 0.02\\) and \\(N_{\\text{short}}\\approx 0.49\\).\n\n---\n\n## 2.  Magnetostatic (shape\u2011anisotropy) energy\n\nThe magnetostatic energy density for a uniformly magnetized body is\n\n\\[\nE_{\\text{mag}} = \\frac{1}{2}\\,\\mu_0\\,M_s^2\\,N_{\\text{eff}},\n\\]\n\nwhere \\(M_s\\) is the saturation magnetization and \\(N_{\\text{eff}}\\) is the demagnetizing factor along the direction of magnetization.\n\n- **If the magnetization points along the long axis**:  \n  \\(N_{\\text{eff}} = N_{\\text{long}}\\) \u2192 \\(E_{\\text{mag}}\\) is *small*.\n\n- **If the magnetization points along the short axis**:  \n  \\(N_{\\text{eff}} = N_{\\text{short}}\\) \u2192 \\(E_{\\text{mag}}\\) is *large*.\n\nBecause the grain is single\u2011domain, the magnetization is essentially uniform, so the shape\u2011anisotropy energy dominates over other anisotropies (e.g., magnetocrystalline). The grain will orient its magnetization to minimize \\(E_{\\text{mag}}\\).\n\n---\n\n## 3.  Preferred direction of magnetization\n\n- **Easy axis**: the direction that gives the lowest magnetostatic energy \u2192 the *long* axis of the grain.  \n- **Hard axis**: the direction that gives the highest magnetostatic energy \u2192 the *short* axis.\n\nThus, an elongated SD grain will spontaneously magnetize along its long axis. If an external field is applied perpendicular to this axis, a larger field is required to rotate the magnetization because it must overcome the shape\u2011anisotropy energy barrier.\n\n---\n\n## 4.  Practical implications\n\n| Context | Effect |\n|---------|--------|\n| **Paleomagnetism** | Elongated grains record the Earth\u2019s magnetic field along their long axis; the shape anisotropy ensures a stable remanent magnetization. |\n| **Magnetic recording media** | Nanoparticles are engineered to be elongated so that their easy axis aligns with the recording direction, maximizing data stability. |\n| **Magnetic sensors** | Shape\u2011anisotropic elements can be used to create well\u2011defined magnetic reference directions. |\n\n---\n\n### Key take\u2011away\n\nThe larger demagnetizing factor along the short axis raises the magnetostatic energy for magnetization in that direction, making the long axis the energetically favored (easy) axis for magnetization in an elongated single\u2011domain ferromagnetic grain. This shape\u2011anisotropy is a fundamental driver of magnetic behavior in many natural and engineered systems.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:26:43.134772199Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7553132249,
+        "load_duration": 279303209,
+        "prompt_eval_count": 1388,
+        "prompt_eval_duration": 318663041,
+        "eval_count": 930,
+        "eval_duration": 6313678215,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--64a13d96-3603-4696-ae71-53d850238736-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1388,
+        "output_tokens": 930,
+        "total_tokens": 2318
+      }
+    }
+  ],
+  "id": "Q23",
+  "condition": "rag",
+  "question": "How does the difference in internal demagnetizing factors between the long and short axes of an elongated single-domain (SD) ferromagnetic grain influence its magnetostatic energy and preferred direction of magnetization?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

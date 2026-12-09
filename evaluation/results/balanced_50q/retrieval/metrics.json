@@ -1,0 +1,502 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the difference between chemical convection and thermal convection in the context of fluid dynamics within the Earth?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q02",
+    "question": "What are two major ways in which the geomagnetic field is utilized to study processes in the Earth and its environment, as highlighted by IAGA science?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q03",
+    "question": "What are two key research directions proposed to improve the understanding and interpretation of chemical remanent magnetization (CRM) in paleomagnetic studies?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q04",
+    "question": "What is the characteristic relationship between geomagnetic excursions and field intensity as observed in sedimentary records over the past 800,000 years, and how are these excursions reflected in cosmogenic radionuclide production rates?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q05",
+    "question": "What is the primary value of low field anisotropy of magnetic susceptibility (AMS) measurements in geological studies, and what is a key aspect of interpreting these measurements?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q06",
+    "question": "What physical property of the Sun enables the magnetic fields to be carried along with the convective motions, and how does this relate to the presence of electric fields in the moving gas?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q07",
+    "question": "According to the WMM2020 report, what are the two sets of Gauss coefficients provided by the World Magnetic Model, what do they represent, and in what units are they expressed?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q08",
+    "question": "What is the purpose of the matrix R in the linear instrument model used for Swarm satellite magnetometer calibration, and how are its calibration parameters determined?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q09",
+    "question": "In the context of geomagnetic field analysis, what does a positive annual change in the north component (X) indicate, and how is this represented on a North Polar Stereographic Projection map?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q10",
+    "question": "How does the BGS parent model parameterize the core field and what regularization is applied to its time dependence?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q11",
+    "question": "In the context of geomagnetic field modeling, what is the physical interpretation of the penalty functional E = \u222b_{r>a} |B|^2 d^3r, and how does it relate to the energy stored in the magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q12",
+    "question": "What does Alfv\u00e9n's Theorem state about the behavior of magnetic field lines in a perfectly conducting fluid, and what is the implication for the relationship between the motion of the fluid and the magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q13",
+    "question": "What are the conventional field elements used to describe the Earth's magnetic field at a point on its surface, and how are declination and inclination defined in this context?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.5,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q14",
+    "question": "What is the Backus effect in geomagnetic field modeling, and how does it impact the accuracy of models based solely on total field intensity measurements?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q15",
+    "question": "What is the primary reason that the IGRF and DGRF geomagnetic reference field models are typically tabulated only up to spherical harmonic degree and order 12, and what is the significance of higher-degree terms?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q16",
+    "question": "What is the role of the ratio of internal to external spherical harmonic coefficients in determining the Earth's upper mantle conductivity, and how is this ratio used in the analysis?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.6666666666666666,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q17",
+    "question": "What is the primary objective of present-day magnetic observatories regarding the measurement of the Earth's magnetic field, and what are the typical resolution and sampling rates achieved?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q18",
+    "question": "What is the primary objective of national geomagnetic programs conducting ship-towed magnetic surveys, and how do these surveys contribute to understanding the structure and evolution of the sea floor?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q19",
+    "question": "What is the physical mechanism by which moving seawater during events such as tsunamis generates secondary magnetic fields, and what factors determine the strength of this motional induction effect?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.3333333333333333,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q20",
+    "question": "How is the planetary A-index (Ap-index) derived from the K-index, and why is it not a simple average of K-indices?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q21",
+    "question": "What are two major deleterious effects of geomagnetic storms on technological systems, and what is the underlying physical mechanism responsible for these effects?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q22",
+    "question": "What are the two fundamental magnetic quantities from which all other magnetic quantities are derived, and how are they physically interpreted in terms of their measurement or effect?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q23",
+    "question": "How does the difference in internal demagnetizing factors between the long and short axes of an elongated single-domain (SD) ferromagnetic grain influence its magnetostatic energy and preferred direction of magnetization?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q24",
+    "question": "What is the physical significance of the blocking temperature (T_B) in the context of thermoremanent magnetization (TRM) acquisition by single-domain ferromagnetic grains?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q25",
+    "question": "What is the characteristic alignment time (t\u2080) for a spherical ferromagnetic grain aligning with the geomagnetic field in water, and on which physical parameters does it depend according to the classic model of depositional detrital remanent magnetism?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q26",
+    "question": "What is the physical reason that the formation of magnetic domains in a ferromagnetic grain reduces its magnetostatic energy, and how does this affect the net magnetization of the grain?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q27",
+    "question": "What was the purpose of the Attitude Transfer System (ATS) on the Magsat satellite, and what optical technique did it employ to achieve this purpose?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.75,
+    "precision_at_4": 0.75,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q28",
+    "question": "What was the function of the scalar magnetometer on the Magsat satellite, and by what physical principle did it measure the Earth's magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q29",
+    "question": "What was the significance of the discovery made from the Orbiting Geophysical Observatory satellites in 1972 regarding the use of satellite data for studying the Earth's crust, and how did this influence subsequent satellite missions?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q30",
+    "question": "What is the physical mechanism by which geomagnetic storms cause a decrease in the Earth's magnetic field as observed by geomagnetic observatories, and what are two major technological systems affected by this process?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q31",
+    "question": "Who first distinguished between geomagnetic quiet (calm) and magnetic disturbance (activity), and what term did Humboldt later coin for intense magnetic disturbances?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q32",
+    "question": "What was the significance of the magnetic observatory established by Gauss in G\u00f6ttingen for the measurement of the Earth's magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q33",
+    "question": "What are the omega and alpha effects in the context of the alpha-omega dynamo model for the Earth's core, and how do they contribute to the generation of a self-sustaining dynamo?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q34",
+    "question": "What was the significance of Arthur Schuster's application of Gauss's harmonic analysis technique to the study of diurnal variation in the geomagnetic field?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q35",
+    "question": "What is the significance of the ratio of vertical to horizontal magnetic field components in magnetotelluric studies, and what does it reveal about subsurface conductivity structure?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q36",
+    "question": "Who introduced the spherical harmonic method for geomagnetic field analysis, and in which century did this advancement occur?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q37",
+    "question": "What is the physical origin of the magnetic properties of atoms, and under what condition do atoms tend to form domains with unique field direction?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q38",
+    "question": "How can the inclination (I) of the Earth's magnetic field be used to determine geomagnetic latitude, and what is the mathematical relationship between inclination and colatitude for a dipole field?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.5,
+    "precision_at_4": 0.5,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q39",
+    "question": "What is the nondipole field in geomagnetism, how is it determined, and what does its presence indicate about the structure of the Earth's magnetic field?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q40",
+    "question": "How are the fundamental units of the magnetic quantities B, H, J, and M_v defined in the SI system, and what is the relationship between these quantities and magnetic susceptibility?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q41",
+    "question": "How is the magnetic moment of a current loop defined, and what rule determines its direction?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q42",
+    "question": "What is a virtual geomagnetic pole (VGP), and how is it determined from paleomagnetic data?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.6666666666666666,
+    "precision_at_4": 1.0,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q43",
+    "question": "What does it indicate if the observed virtual geomagnetic pole (VGP) dispersion in a paleomagnetic data set is substantially larger than predicted from global secular variation, and what are possible causes for this increased dispersion?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.5,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q44",
+    "question": "How does the dispersion of virtual geomagnetic poles (VGPs) vary with site latitude for rocks aged 0 to 5 million years, and what implication does this have for assessing the adequacy of paleomagnetic sampling of geomagnetic secular variation?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q45",
+    "question": "What are the two main sources of error considered in the calculation of the global root-mean-square error (RMSE) for each component of the World Magnetic Model (WMM), and how are they combined?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 0,
+    "recall_at_4": 0.0,
+    "precision_at_4": 0.0,
+    "support_coverage": 0.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q46",
+    "question": "According to the State of the Geomagnetic Field report for December 2023, how do the drift speeds of the northern and southern magnetic dip poles compare between 2020 and 2024, and how did the actual drift speed of the northern pole relate to the WMM2020 forecast during this period?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q47",
+    "question": "What data selection criteria were applied to Swarm satellite measurements in the development of the October 2023 reference geomagnetic core field model, and what was the purpose of these criteria?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q48",
+    "question": "How do directional drillers use the Earth's magnetic field for underground orientation, and what is a major source of error in this process that the High Definition Geomagnetic Model (HDGM) is designed to address?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q49",
+    "question": "What are the three main sources contributing to the Earth's magnetic field as measured by a sensor on or above the surface, and how do these sources interact?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 0.6666666666666666,
+    "precision_at_4": 0.5,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  },
+  {
+    "id": "Q50",
+    "question": "What is the main reason that the WMMHR coefficient file format requires more digits of precision and longer lines compared to the standard WMM coefficient file, and how is this reflected in the structure of the WMMHR.COF file?",
+    "preset": "stella_s2p_cosine",
+    "hit_at_4": 1,
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.25,
+    "support_coverage": 1.0,
+    "status": "source_verified"
+  }
+]

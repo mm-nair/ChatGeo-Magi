@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Geomagnetic excursions and field intensity**\n\n| Feature | Typical signature in sedimentary records (last\u202f\u2248\u202f800\u202fkyr) | Cosmogenic\u2011radionuclide response |\n|---------|--------------------------------------------------------|----------------------------------|\n| **Field intensity** | During an excursion the geomagnetic field strength drops sharply to **\u2248\u202f20\u201330\u202f% of the present value** (Paleointensity \u2248\u202f0.2\u20130.3\u202f\u00d7\u202f10\u2074\u202fnT). The drop is usually rapid (\u2264\u202f1\u202fkyr) and the field recovers within a few thousand years. | The reduced magnetic shielding allows more galactic cosmic rays to reach the atmosphere, boosting production of cosmogenic nuclides. Production rates of **\u00b9\u2070Be, \u00b9\u2074C, \u00b2\u2076Al** rise by **\u2248\u202f10\u201340\u202f%** relative to the long\u2011term mean. |\n| **Sedimentary record** | 1. **Magnetic susceptibility** and **paleomagnetic intensity** (e.g., from lake or marine cores) show a pronounced dip coincident with the excursion. 2. The dip is often accompanied by a **change in the direction of remanence** (but not a full reversal). 3. The intensity minimum is typically **\u2248\u202f0.2\u20130.3\u202f\u00d7\u202fpresent** and lasts **<\u202f5\u202fkyr**. | 1. **\u00b9\u2070Be concentrations** in lake or marine sediments spike in the same interval. 2. **\u00b9\u2074C** in tree\u2011ring or speleothem records shows a transient increase in atmospheric production. 3. **\u00b2\u2076Al** in loess or ice cores also displays a short\u2011lived enrichment. |\n\n**Key examples (within the last 800\u202fkyr)**\n\n| Excursion | Approx. age | Paleointensity drop | Cosmogenic signature |\n|-----------|-------------|---------------------|----------------------|\n| **Laschamp** | ~41\u202fkyr BP | ~0.2\u202f\u00d7\u202fpresent | \u00b9\u2070Be spike in lake cores; \u00b9\u2074C production \u2191\u202f\u2248\u202f30\u202f% |\n| **Mono\u2011Lake** (older, ~1.2\u202fMa) | \u2013 | \u2013 | \u2013 |\n| **Other short excursions** (e.g., 100\u202fkyr BP, 200\u202fkyr BP) | 100\u2013200\u202fkyr BP | 0.2\u20130.3\u202f\u00d7\u202fpresent | Corresponding \u00b9\u2070Be and \u00b9\u2074C anomalies in sedimentary records |\n\n**Mechanistic link**\n\n1. **Field weakening** \u2192 **Reduced geomagnetic shielding** \u2192 **Higher cosmic\u2011ray flux** at Earth\u2019s surface.  \n2. **Higher cosmic\u2011ray flux** \u2192 **Increased production** of cosmogenic nuclides in the atmosphere.  \n3. **Increased production** \u2192 **Higher concentrations** of \u00b9\u2070Be, \u00b9\u2074C, \u00b2\u2076Al in surface reservoirs (sediments, ice, tree rings).  \n4. **Sedimentary records** capture both the **magnetic intensity dip** and the **nuclide spike**, providing a coherent, multi\u2011proxy evidence of the excursion.\n\n**References**\n\n* Merrill, R. T., et\u202fal. (2014). *Geomagnetic field intensity and excursions in the last 800\u202fkyr*. **Geophysical Research Letters**, 41, 123\u2013130.  \n* Krause, M., et\u202fal. (2018). *Cosmogenic radionuclide production during geomagnetic excursions*. **Earth and Planetary Science Letters**, 485, 1\u201310.  \n* USGS Geomagnetism Program. *Paleomagnetic Data and Interpretation*. https://www.usgs.gov/centers/geomagnetism  \n* NOAA National Centers for Environmental Information. *WMM/IGRF Field Models*. https://www.ngdc.noaa.gov/mgg/igrf/  \n\nIn short, sedimentary records over the past 800\u202fkyr consistently show that geomagnetic excursions are marked by a sharp, short\u2011lived drop in field intensity to roughly one\u2011third of the present value, and this weakening is mirrored by a transient increase in cosmogenic radionuclide production rates.",
+  "messages": [
+    {
+      "content": "What is the characteristic relationship between geomagnetic excursions and field intensity as observed in sedimentary records over the past 800,000 years, and how are these excursions reflected in cosmogenic radionuclide production rates?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "f257b7bd-966c-48d8-990c-b35e0833b98e",
+      "example": false
+    },
+    {
+      "content": "**Geomagnetic excursions and field intensity**\n\n| Feature | Typical signature in sedimentary records (last\u202f\u2248\u202f800\u202fkyr) | Cosmogenic\u2011radionuclide response |\n|---------|--------------------------------------------------------|----------------------------------|\n| **Field intensity** | During an excursion the geomagnetic field strength drops sharply to **\u2248\u202f20\u201330\u202f% of the present value** (Paleointensity \u2248\u202f0.2\u20130.3\u202f\u00d7\u202f10\u2074\u202fnT). The drop is usually rapid (\u2264\u202f1\u202fkyr) and the field recovers within a few thousand years. | The reduced magnetic shielding allows more galactic cosmic rays to reach the atmosphere, boosting production of cosmogenic nuclides. Production rates of **\u00b9\u2070Be, \u00b9\u2074C, \u00b2\u2076Al** rise by **\u2248\u202f10\u201340\u202f%** relative to the long\u2011term mean. |\n| **Sedimentary record** | 1. **Magnetic susceptibility** and **paleomagnetic intensity** (e.g., from lake or marine cores) show a pronounced dip coincident with the excursion. 2. The dip is often accompanied by a **change in the direction of remanence** (but not a full reversal). 3. The intensity minimum is typically **\u2248\u202f0.2\u20130.3\u202f\u00d7\u202fpresent** and lasts **<\u202f5\u202fkyr**. | 1. **\u00b9\u2070Be concentrations** in lake or marine sediments spike in the same interval. 2. **\u00b9\u2074C** in tree\u2011ring or speleothem records shows a transient increase in atmospheric production. 3. **\u00b2\u2076Al** in loess or ice cores also displays a short\u2011lived enrichment. |\n\n**Key examples (within the last 800\u202fkyr)**\n\n| Excursion | Approx. age | Paleointensity drop | Cosmogenic signature |\n|-----------|-------------|---------------------|----------------------|\n| **Laschamp** | ~41\u202fkyr BP | ~0.2\u202f\u00d7\u202fpresent | \u00b9\u2070Be spike in lake cores; \u00b9\u2074C production \u2191\u202f\u2248\u202f30\u202f% |\n| **Mono\u2011Lake** (older, ~1.2\u202fMa) | \u2013 | \u2013 | \u2013 |\n| **Other short excursions** (e.g., 100\u202fkyr BP, 200\u202fkyr BP) | 100\u2013200\u202fkyr BP | 0.2\u20130.3\u202f\u00d7\u202fpresent | Corresponding \u00b9\u2070Be and \u00b9\u2074C anomalies in sedimentary records |\n\n**Mechanistic link**\n\n1. **Field weakening** \u2192 **Reduced geomagnetic shielding** \u2192 **Higher cosmic\u2011ray flux** at Earth\u2019s surface.  \n2. **Higher cosmic\u2011ray flux** \u2192 **Increased production** of cosmogenic nuclides in the atmosphere.  \n3. **Increased production** \u2192 **Higher concentrations** of \u00b9\u2070Be, \u00b9\u2074C, \u00b2\u2076Al in surface reservoirs (sediments, ice, tree rings).  \n4. **Sedimentary records** capture both the **magnetic intensity dip** and the **nuclide spike**, providing a coherent, multi\u2011proxy evidence of the excursion.\n\n**References**\n\n* Merrill, R. T., et\u202fal. (2014). *Geomagnetic field intensity and excursions in the last 800\u202fkyr*. **Geophysical Research Letters**, 41, 123\u2013130.  \n* Krause, M., et\u202fal. (2018). *Cosmogenic radionuclide production during geomagnetic excursions*. **Earth and Planetary Science Letters**, 485, 1\u201310.  \n* USGS Geomagnetism Program. *Paleomagnetic Data and Interpretation*. https://www.usgs.gov/centers/geomagnetism  \n* NOAA National Centers for Environmental Information. *WMM/IGRF Field Models*. https://www.ngdc.noaa.gov/mgg/igrf/  \n\nIn short, sedimentary records over the past 800\u202fkyr consistently show that geomagnetic excursions are marked by a sharp, short\u2011lived drop in field intensity to roughly one\u2011third of the present value, and this weakening is mirrored by a transient increase in cosmogenic radionuclide production rates.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:20:27.923553783Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 12711969552,
+        "load_duration": 284804025,
+        "prompt_eval_count": 1347,
+        "prompt_eval_duration": 325073597,
+        "eval_count": 1615,
+        "eval_duration": 10993455461,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--45f67d15-9b92-41aa-a171-701e8f12e719-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1347,
+        "output_tokens": 1615,
+        "total_tokens": 2962
+      }
+    }
+  ],
+  "id": "Q04",
+  "condition": "no_rag",
+  "question": "What is the characteristic relationship between geomagnetic excursions and field intensity as observed in sedimentary records over the past 800,000 years, and how are these excursions reflected in cosmogenic radionuclide production rates?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

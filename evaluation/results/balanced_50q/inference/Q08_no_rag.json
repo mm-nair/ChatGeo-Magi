@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Purpose of the matrix\u202fR**\n\nIn the Swarm magnetometer linear\u2011instrument model the measured magnetic\u2011field vector **B**\u2098 is related to the true geomagnetic field **B**\u209c by\n\n\\[\n\\mathbf{B}_{\\text{m}} = \\mathbf{R}\\,\\mathbf{B}_{\\text{t}} + \\mathbf{b}_{0} + \\boldsymbol{\\varepsilon},\n\\]\n\nwhere  \n\n* **R** is a 3\u202f\u00d7\u202f3 \u201cinstrument\u2011response\u201d matrix,  \n* **b**\u2080 is a constant offset vector, and  \n* **\u03b5** represents random noise.\n\nThe matrix **R** serves three key functions:\n\n1. **Scale\u2011factor correction** \u2013 the diagonal elements correct for the fact that each sensor axis may have a slightly different sensitivity (e.g., 1.02\u202f\u00d7 the true field on the X\u2011axis).\n2. **Cross\u2011coupling (off\u2011diagonal) correction** \u2013 the off\u2011diagonal elements account for the fact that a field component along one axis can produce a signal on another axis (e.g",
+  "messages": [
+    {
+      "content": "What is the purpose of the matrix R in the linear instrument model used for Swarm satellite magnetometer calibration, and how are its calibration parameters determined?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "04f5dd16-94f6-4b27-9234-c868fe20374d",
+      "example": false
+    },
+    {
+      "content": "**Purpose of the matrix\u202fR**\n\nIn the Swarm magnetometer linear\u2011instrument model the measured magnetic\u2011field vector **B**\u2098 is related to the true geomagnetic field **B**\u209c by\n\n\\[\n\\mathbf{B}_{\\text{m}} = \\mathbf{R}\\,\\mathbf{B}_{\\text{t}} + \\mathbf{b}_{0} + \\boldsymbol{\\varepsilon},\n\\]\n\nwhere  \n\n* **R** is a 3\u202f\u00d7\u202f3 \u201cinstrument\u2011response\u201d matrix,  \n* **b**\u2080 is a constant offset vector, and  \n* **\u03b5** represents random noise.\n\nThe matrix **R** serves three key functions:\n\n1. **Scale\u2011factor correction** \u2013 the diagonal elements correct for the fact that each sensor axis may have a slightly different sensitivity (e.g., 1.02\u202f\u00d7 the true field on the X\u2011axis).\n2. **Cross\u2011coupling (off\u2011diagonal) correction** \u2013 the off\u2011diagonal elements account for the fact that a field component along one axis can produce a signal on another axis (e.g",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:21:27.927059543Z",
+        "done": true,
+        "done_reason": "length",
+        "total_duration": 15941317020,
+        "load_duration": 270694823,
+        "prompt_eval_count": 1335,
+        "prompt_eval_duration": 320057393,
+        "eval_count": 2048,
+        "eval_duration": 13956543844,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--ec708042-bf72-4c66-910d-e3d8325baf66-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1335,
+        "output_tokens": 2048,
+        "total_tokens": 3383
+      }
+    }
+  ],
+  "id": "Q08",
+  "condition": "no_rag",
+  "question": "What is the purpose of the matrix R in the linear instrument model used for Swarm satellite magnetometer calibration, and how are its calibration parameters determined?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

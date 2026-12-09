@@ -1,0 +1,2 @@
+run_id,corpus,benchmark,preset,k,scored_questions,hits_at_4,hit_at_4,recall_at_4,precision_at_4,unique_chunks_scored,max_chunk_frequency_scored
+expanded_stella_s2p_cosine_50q,expanded_15_doc_8863_chunks,balanced_50q,stella_s2p_cosine,4,50,40,0.8,0.7317,0.28,191,2

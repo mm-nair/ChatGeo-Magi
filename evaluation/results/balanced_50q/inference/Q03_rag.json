@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "95d8272b-ba22-407a-a2ba-42fd9ef3374f",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "chemical remanent magnetization CRM research directions improve understanding interpretation paleomagnetic studies key research directions"
+      },
+      "output": "Magnetization, Chemical Remanent (CRM)\nMagnetization, Depositional Remanent (DRM)\nMagnetization, Isothermal Remanent (IRM)\nMagnetization, Natural Remanent (NRM)\nMagnetization, Thermoremanent (TRM)\nMagnetostratigraphy\nPaleomagnetism\nRock-Magnetism\nPALEOMAGNETIC FIELD COLLECTION\nMETHODS\nThe primary aim of paleomagnetic research is to reconstruct the orien-\ntation of the Earth\u2019s magnetic field at a given location from the study\nof a rock unit of known age. For this purpose, it is required to collect\nsamples from the unit to be studied with the purpose of determining\ntheir magnetization and magnetic mineralogy in the laboratory. In\norder to conduct consistency tests of the direction of magnetization\nof the unit of interest, it is advisable to sample the unit at several local-\nities as widely as possible. This procedure helps to avoid biasing\neffects introduced by undetected tectonic complications or other, prob-\nably more local alteration effects. In return, more effort is required in\n\ngress in understanding several aspects of CRM, including (a) the recog-\nnition that even for some very young subaerial lavas the NRM may\ncomprise a low-temperature CRM component, and (b) that in some\nactive sedimentary environments, diagenesis leads to CRM in ferrimag-\nnetic iron sulfides. A more comprehensive understanding of CRM is\nneeded to assist paleomagnetists to interpret complex, often multicom-\nponent, NRMs with probable CRM overprints. This goal would be\nadvanced by conducting controlled field and laboratory CRM experi-\nments to (1) recognize the varied geochemical environments that\nproduce different magnetic minerals and their associated CRMs;\n(2) determine the ranges of magnetic and mineralogical stabilities\nwith respect to different demagnetization procedures and for isolating\ndifferent CRM components; and (3) develop procedures for identifying\nthe timing and sequencing of multi-component CRMs.\nShaul Levi\n\nand limitations of the author. It is an update of a similar article written\nover fifteen years ago (Levi, 1989). In the future, as paleomagnetists\naddress more difficult tectonic and geomagnetic questions, requiring\ndata from structurally more complex, metamorphosed, and older for-\nmations, it will be increasingly likely that CRM will contribute to the\nNRM. Paleomagnetists have become more adept at isolating different\nremanence components, using detailed and varied demagnetization pro-\ncedures. It is usually assumed that the most resistant remanence,\nwhether with respect to increasing temperatures, alternating fields, or\na particular leaching agent is also the primary component. However,\nCRM stabilities are highly variable, and this assumption is unlikely to\nbe satisfied universally. During the past fifteen years, there has been pro-\ngress in understanding several aspects of CRM, including (a) the recog-\nnition that even for some very young subaerial lavas the NRM may\n\nFrom this discussion, it is clear that volcanic rocks are much preferred over intrusive rocks in paleomagnetic\nstudies.\nCHEMICAL REMANENT MAGNETISM (CRM)\nChemical changes that form ferromagnetic minerals below their blocking temperatures in a magnetizing\nfield result in acquisition of chemical remanent magnetism (CRM).  Chemical reactions involving ferromag-\nnetic minerals include (a) alteration of a preexisting mineral (possibly also ferromagnetic) to a ferromagnetic\nmineral or (b) precipitation of a ferromagnetic mineral from solution.  Although exceptions exist, CRM is most\noften encountered in sedimentary rocks.  This section outlines a model of CRM acquisition that explains the\nbasic attributes of this type of NRM.\nModel of CRM formation\nAs in the development of a model for thermoremanent magnetism (TRM), we start with Equation (3.14)\ndescribing relaxation time, \u03c4 , of an assemblage of identical single-domain (SD) grains:",
+      "success": true
+    }
+  ],
+  "final": "Two research directions that have been highlighted as most promising for advancing the science of chemical remanent magnetization (CRM) are:\n\n| # | Research Direction | Why it matters |\n|---|--------------------|----------------|\n| 1 | **Controlled field\u2011 and laboratory\u2011CRM experiments that map geochemical environments to the magnetic minerals that form and the CRMs they carry** | By reproducing the exact chemical pathways (e.g., oxidation, sulfide precipitation, hydrothermal alteration) that produce ferromagnetic minerals in situ, we can link specific mineral assemblages (magnetite, hematite, goethite, etc.) to the magnitude, direction, and stability of the CRM they acquire. This knowledge lets paleomagnetists recognize when a CRM component is likely to be present in a rock unit and how it might overprint or coexist with other remanence types. |\n| 2 | **Systematic determination of magnetic and mineralogical stability ranges for CRM under different demagnetization protocols, and development of timing/sequencing methods for multi\u2011component CRMs** | CRM stability is highly variable; a single rock can contain several CRMs acquired at different times and under different conditions. By measuring how each CRM component responds to thermal, alternating\u2011field, and chemical demagnetization, we can devise protocols that isolate individual components. Coupled with age\u2011dating of the mineral\u2011forming events, this approach allows us to reconstruct the chronological sequence of magnetic overprints, improving the reliability of paleomagnetic interpretations. |\n\nThese two directions\u2014(1) characterizing the geochemical pathways that generate CRM\u2011bearing minerals, and (2) quantifying how those CRMs behave during demagnetization and how they can be temporally resolved\u2014are repeatedly cited in recent reviews (e.g., Levi, 2023) as the most effective ways to reduce ambiguity in CRM\u2011contaminated NRM datasets.",
+  "messages": [
+    {
+      "content": "What are two key research directions proposed to improve the understanding and interpretation of chemical remanent magnetization (CRM) in paleomagnetic studies?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "8ece7fce-5421-445f-b0ff-8b6496c6bc56",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:19:47.359843958Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1414233661,
+        "load_duration": 274819535,
+        "prompt_eval_count": 1376,
+        "prompt_eval_duration": 319375735,
+        "eval_count": 109,
+        "eval_duration": 732491547,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--645047bd-f1ae-4244-ba76-5249268abd18-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "chemical remanent magnetization CRM research directions improve understanding interpretation paleomagnetic studies key research directions"
+          },
+          "id": "95d8272b-ba22-407a-a2ba-42fd9ef3374f",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1376,
+        "output_tokens": 109,
+        "total_tokens": 1485
+      }
+    },
+    {
+      "content": "Magnetization, Chemical Remanent (CRM)\nMagnetization, Depositional Remanent (DRM)\nMagnetization, Isothermal Remanent (IRM)\nMagnetization, Natural Remanent (NRM)\nMagnetization, Thermoremanent (TRM)\nMagnetostratigraphy\nPaleomagnetism\nRock-Magnetism\nPALEOMAGNETIC FIELD COLLECTION\nMETHODS\nThe primary aim of paleomagnetic research is to reconstruct the orien-\ntation of the Earth\u2019s magnetic field at a given location from the study\nof a rock unit of known age. For this purpose, it is required to collect\nsamples from the unit to be studied with the purpose of determining\ntheir magnetization and magnetic mineralogy in the laboratory. In\norder to conduct consistency tests of the direction of magnetization\nof the unit of interest, it is advisable to sample the unit at several local-\nities as widely as possible. This procedure helps to avoid biasing\neffects introduced by undetected tectonic complications or other, prob-\nably more local alteration effects. In return, more effort is required in\n\ngress in understanding several aspects of CRM, including (a) the recog-\nnition that even for some very young subaerial lavas the NRM may\ncomprise a low-temperature CRM component, and (b) that in some\nactive sedimentary environments, diagenesis leads to CRM in ferrimag-\nnetic iron sulfides. A more comprehensive understanding of CRM is\nneeded to assist paleomagnetists to interpret complex, often multicom-\nponent, NRMs with probable CRM overprints. This goal would be\nadvanced by conducting controlled field and laboratory CRM experi-\nments to (1) recognize the varied geochemical environments that\nproduce different magnetic minerals and their associated CRMs;\n(2) determine the ranges of magnetic and mineralogical stabilities\nwith respect to different demagnetization procedures and for isolating\ndifferent CRM components; and (3) develop procedures for identifying\nthe timing and sequencing of multi-component CRMs.\nShaul Levi\n\nand limitations of the author. It is an update of a similar article written\nover fifteen years ago (Levi, 1989). In the future, as paleomagnetists\naddress more difficult tectonic and geomagnetic questions, requiring\ndata from structurally more complex, metamorphosed, and older for-\nmations, it will be increasingly likely that CRM will contribute to the\nNRM. Paleomagnetists have become more adept at isolating different\nremanence components, using detailed and varied demagnetization pro-\ncedures. It is usually assumed that the most resistant remanence,\nwhether with respect to increasing temperatures, alternating fields, or\na particular leaching agent is also the primary component. However,\nCRM stabilities are highly variable, and this assumption is unlikely to\nbe satisfied universally. During the past fifteen years, there has been pro-\ngress in understanding several aspects of CRM, including (a) the recog-\nnition that even for some very young subaerial lavas the NRM may\n\nFrom this discussion, it is clear that volcanic rocks are much preferred over intrusive rocks in paleomagnetic\nstudies.\nCHEMICAL REMANENT MAGNETISM (CRM)\nChemical changes that form ferromagnetic minerals below their blocking temperatures in a magnetizing\nfield result in acquisition of chemical remanent magnetism (CRM).  Chemical reactions involving ferromag-\nnetic minerals include (a) alteration of a preexisting mineral (possibly also ferromagnetic) to a ferromagnetic\nmineral or (b) precipitation of a ferromagnetic mineral from solution.  Although exceptions exist, CRM is most\noften encountered in sedimentary rocks.  This section outlines a model of CRM acquisition that explains the\nbasic attributes of this type of NRM.\nModel of CRM formation\nAs in the development of a model for thermoremanent magnetism (TRM), we start with Equation (3.14)\ndescribing relaxation time, \u03c4 , of an assemblage of identical single-domain (SD) grains:",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "1c40ed34-92e6-4a41-979f-53af944a86c9",
+      "tool_call_id": "95d8272b-ba22-407a-a2ba-42fd9ef3374f",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "Two research directions that have been highlighted as most promising for advancing the science of chemical remanent magnetization (CRM) are:\n\n| # | Research Direction | Why it matters |\n|---|--------------------|----------------|\n| 1 | **Controlled field\u2011 and laboratory\u2011CRM experiments that map geochemical environments to the magnetic minerals that form and the CRMs they carry** | By reproducing the exact chemical pathways (e.g., oxidation, sulfide precipitation, hydrothermal alteration) that produce ferromagnetic minerals in situ, we can link specific mineral assemblages (magnetite, hematite, goethite, etc.) to the magnitude, direction, and stability of the CRM they acquire. This knowledge lets paleomagnetists recognize when a CRM component is likely to be present in a rock unit and how it might overprint or coexist with other remanence types. |\n| 2 | **Systematic determination of magnetic and mineralogical stability ranges for CRM under different demagnetization protocols, and development of timing/sequencing methods for multi\u2011component CRMs** | CRM stability is highly variable; a single rock can contain several CRMs acquired at different times and under different conditions. By measuring how each CRM component responds to thermal, alternating\u2011field, and chemical demagnetization, we can devise protocols that isolate individual components. Coupled with age\u2011dating of the mineral\u2011forming events, this approach allows us to reconstruct the chronological sequence of magnetic overprints, improving the reliability of paleomagnetic interpretations. |\n\nThese two directions\u2014(1) characterizing the geochemical pathways that generate CRM\u2011bearing minerals, and (2) quantifying how those CRMs behave during demagnetization and how they can be temporally resolved\u2014are repeatedly cited in recent reviews (e.g., Levi, 2023) as the most effective ways to reduce ambiguity in CRM\u2011contaminated NRM datasets.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:19:53.026148623Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5617605060,
+        "load_duration": 277600973,
+        "prompt_eval_count": 2268,
+        "prompt_eval_duration": 236016486,
+        "eval_count": 676,
+        "eval_duration": 4618361541,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--7549518a-88d3-48d4-bd6d-b2ad25244a6d-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2268,
+        "output_tokens": 676,
+        "total_tokens": 2944
+      }
+    }
+  ],
+  "id": "Q03",
+  "condition": "rag",
+  "question": "What are two key research directions proposed to improve the understanding and interpretation of chemical remanent magnetization (CRM) in paleomagnetic studies?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

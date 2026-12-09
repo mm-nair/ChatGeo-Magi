@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**Blocking temperature (T<sub>B</sub>) \u2013 the \u201cswitch\u2011on\u201d point for thermoremanent magnetization**\n\nIn a single\u2011domain (SD) ferromagnetic grain the magnetic moment is confined to a single orientation (the \u201ceasy axis\u201d) and is separated from the opposite orientation by an energy barrier\n\n\\[\nE_{\\text{barrier}} = K V ,\n\\]\n\nwhere \\(K\\) is the magnetic anisotropy constant and \\(V\\) is the grain volume.  \nThe grain\u2019s magnetic moment can thermally hop over this barrier with a characteristic relaxation time\n\n\\[\n\\tau = \\tau_{0}\\,\\exp\\!\\left(\\frac{K V}{k_{\\text{B}} T}\\right),\n\\]\n\nwhere \\(\\tau_{0}\\) is a microscopic attempt time (~10\u207b\u2079\u201310\u207b\u00b9\u2070\u202fs) and \\(k_{\\text{B}}\\) is Boltzmann\u2019s constant.\n\n---\n\n### What the blocking temperature actually is\n\nThe **blocking temperature** \\(T_{\\text{B}}\\) is defined as the temperature at which the relaxation time \\(\\tau\\) equals the timescale of the experiment (or the cooling rate). In practice, for a given cooling rate \\(R = dT/dt\\), the grain is \u201cblocked\u201d when\n\n\\[\n\\tau(T_{\\text{B}}) \\approx \\frac{T_{\\text{B}}}{R}.\n\\]\n\nBelow \\(T_{\\text{B}}\\) the grain\u2019s magnetic moment is frozen in a particular orientation; above \\(T_{\\text{B}}\\) it can flip freely (superparamagnetic behavior).\n\n---\n\n### Physical significance for TRM acquisition\n\n1. **Onset of permanent magnetization**  \n   - As a rock cools through the Curie temperature \\(T_{\\text{C}}\\), the grain\u2019s magnetic moment aligns with the ambient magnetic field.  \n   - The moment becomes *thermoremanent* only once the grain\u2019s temperature drops below \\(T_{\\text{B}}\\).  \n   - Thus, \\(T_{\\text{B}}\\) marks the temperature below which the grain\u2019s magnetization is \u201clocked in\u201d and will not relax back to random orientations.\n\n2. **Recordable magnetic signal**  \n   - Only grains with \\(T_{\\text{B}}\\) above the temperature at which the rock cools (i.e., the cooling path) will contribute to the TRM.  \n   - Grains that never reach \\(T_{\\text{B}}\\) during cooling remain superparamagnetic and do not record a stable TRM.\n\n3. **Size and composition dependence**  \n   - Because \\(T_{\\text{B}}\\) scales with \\(K V\\), larger grains (or grains with higher anisotropy) have higher \\(T_{\\text{B}}\\).  \n   - This explains why the TRM of a rock is dominated by the largest single\u2011domain grains.\n\n4. **Thermal stability of the remanence**  \n   - After the rock has cooled, the TRM will remain stable as long as the ambient temperature stays below \\(T_{\\text{B}}\\).  \n   - If the rock is reheated above \\(T_{\\text{B}}\\), the TRM can be partially or fully lost (a process called \u201cthermal demagnetization\u201d).\n\n---\n\n### Bottom line\n\nThe blocking temperature is the critical temperature that separates *magnetically stable* (frozen) from *magnetically unstable* (superparamagnetic) behavior in single\u2011domain grains. In the context of TRM acquisition, it is the temperature below which the grain\u2019s magnetic moment becomes permanently locked in the direction of the ambient field, thereby recording a durable remanent magnetization. Grains with higher \\(T_{\\text{B}}\\) (larger size or higher anisotropy) are the primary contributors to the TRM that we measure in paleomagnetic studies.",
+  "messages": [
+    {
+      "content": "What is the physical significance of the blocking temperature (T_B) in the context of thermoremanent magnetization (TRM) acquisition by single-domain ferromagnetic grains?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "2a0bb558-9b27-4e20-87b8-af5089f2380c",
+      "example": false
+    },
+    {
+      "content": "**Blocking temperature (T<sub>B</sub>) \u2013 the \u201cswitch\u2011on\u201d point for thermoremanent magnetization**\n\nIn a single\u2011domain (SD) ferromagnetic grain the magnetic moment is confined to a single orientation (the \u201ceasy axis\u201d) and is separated from the opposite orientation by an energy barrier\n\n\\[\nE_{\\text{barrier}} = K V ,\n\\]\n\nwhere \\(K\\) is the magnetic anisotropy constant and \\(V\\) is the grain volume.  \nThe grain\u2019s magnetic moment can thermally hop over this barrier with a characteristic relaxation time\n\n\\[\n\\tau = \\tau_{0}\\,\\exp\\!\\left(\\frac{K V}{k_{\\text{B}} T}\\right),\n\\]\n\nwhere \\(\\tau_{0}\\) is a microscopic attempt time (~10\u207b\u2079\u201310\u207b\u00b9\u2070\u202fs) and \\(k_{\\text{B}}\\) is Boltzmann\u2019s constant.\n\n---\n\n### What the blocking temperature actually is\n\nThe **blocking temperature** \\(T_{\\text{B}}\\) is defined as the temperature at which the relaxation time \\(\\tau\\) equals the timescale of the experiment (or the cooling rate). In practice, for a given cooling rate \\(R = dT/dt\\), the grain is \u201cblocked\u201d when\n\n\\[\n\\tau(T_{\\text{B}}) \\approx \\frac{T_{\\text{B}}}{R}.\n\\]\n\nBelow \\(T_{\\text{B}}\\) the grain\u2019s magnetic moment is frozen in a particular orientation; above \\(T_{\\text{B}}\\) it can flip freely (superparamagnetic behavior).\n\n---\n\n### Physical significance for TRM acquisition\n\n1. **Onset of permanent magnetization**  \n   - As a rock cools through the Curie temperature \\(T_{\\text{C}}\\), the grain\u2019s magnetic moment aligns with the ambient magnetic field.  \n   - The moment becomes *thermoremanent* only once the grain\u2019s temperature drops below \\(T_{\\text{B}}\\).  \n   - Thus, \\(T_{\\text{B}}\\) marks the temperature below which the grain\u2019s magnetization is \u201clocked in\u201d and will not relax back to random orientations.\n\n2. **Recordable magnetic signal**  \n   - Only grains with \\(T_{\\text{B}}\\) above the temperature at which the rock cools (i.e., the cooling path) will contribute to the TRM.  \n   - Grains that never reach \\(T_{\\text{B}}\\) during cooling remain superparamagnetic and do not record a stable TRM.\n\n3. **Size and composition dependence**  \n   - Because \\(T_{\\text{B}}\\) scales with \\(K V\\), larger grains (or grains with higher anisotropy) have higher \\(T_{\\text{B}}\\).  \n   - This explains why the TRM of a rock is dominated by the largest single\u2011domain grains.\n\n4. **Thermal stability of the remanence**  \n   - After the rock has cooled, the TRM will remain stable as long as the ambient temperature stays below \\(T_{\\text{B}}\\).  \n   - If the rock is reheated above \\(T_{\\text{B}}\\), the TRM can be partially or fully lost (a process called \u201cthermal demagnetization\u201d).\n\n---\n\n### Bottom line\n\nThe blocking temperature is the critical temperature that separates *magnetically stable* (frozen) from *magnetically unstable* (superparamagnetic) behavior in single\u2011domain grains. In the context of TRM acquisition, it is the temperature below which the grain\u2019s magnetic moment becomes permanently locked in the direction of the ambient field, thereby recording a durable remanent magnetization. Grains with higher \\(T_{\\text{B}}\\) (larger size or higher anisotropy) are the primary contributors to the TRM that we measure in paleomagnetic studies.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:27:15.406743471Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7101300473,
+        "load_duration": 291077537,
+        "prompt_eval_count": 1340,
+        "prompt_eval_duration": 326177888,
+        "eval_count": 865,
+        "eval_duration": 5875085952,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--b7a48b9a-4fa9-4ddc-9908-c3aeafec2162-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1340,
+        "output_tokens": 865,
+        "total_tokens": 2205
+      }
+    }
+  ],
+  "id": "Q24",
+  "condition": "no_rag",
+  "question": "What is the physical significance of the blocking temperature (T_B) in the context of thermoremanent magnetization (TRM) acquisition by single-domain ferromagnetic grains?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

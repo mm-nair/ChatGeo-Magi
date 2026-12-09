@@ -1,0 +1,106 @@
+{
+  "calls": [
+    {
+      "id": "7993123d-7977-4aa0-89a9-f32ca4001c97",
+      "name": "retrieve_geomag_docs",
+      "args": {
+        "query": "physical origin of magnetic properties of atoms domain formation conditions"
+      },
+      "output": "tion of magnetization which minimizes its total energy.\nMagnetic domains\nThe first step is to introduce concepts and observations of magnetic domains.  Consider the spherical\nparticle of ferromagnetic material with uniform magnetization shown in Figure 3.1a.  Atomic magnetic mo-\nments can be modeled as pairs of magnetic charges (as in Figure 1.1a).  Magnetic charges of adjacent\natoms cancel internal to the particle but produce a magnetic charge distribution at the surface of the particle.\nFor a spherical particle, one hemisphere has positive charge and the other has negative charge.  There is\nenergy stored in this charge distribution because of repulsion between adjacent charges.  This is magneto-\nstatic energy , e m .\nWe will soon develop an equation to determine the magnetostatic energy for a uniformly magnetized\ngrain.  At this point, all we need to know is that, for a grain with uniform magnetization j, e m  is proportional to j 2 .\n\nFormation of magnetic domains  as shown in Figure 3.1b decreases magnetostatic energy because the\npercent of surface covered by magnetic charges is reduced and charges of opposite sign are adjacent\nrather than separated.  Internal to any individual domain, the magnetization is js , but the entire grain has net\nmagnetization, j << js .  Magnetite grains of diameter d >1 0 \u00b5 m contain scores of domains and are referred\nto as multidomain  (MD) grains.  The region separating domains is the domain wall (Figure 3.1c).  Because\nof exchange energy between adjacent atoms, atomic magnetic moments gradually spiral through the do-\nmain wall, which has both finite energy and finite width (~1000 \u00c5 for magnetite).\nSingle-domain grains\nWith decreasing grain size, the number of magnetic domains decreases.  Eventually, the grain becomes so\nsmall that the energy required to make a domain wall is larger than the decrease in magnetostatic energy\n\nclassical theories, the first two energies produce the surface energy of\nthe domain wall. Magnetostatic energy, the third energy, is the poten-\ntial energy required to assemble an array of \u201cmagnetic free poles\u201d\nwhere magnetic spins terminate at the domains\u2019 surfaces. Magneto-\nstatic energy is the fundamental reason why particles subdivide into\ntwo or more domains because, in so doing, magnetostatic energy is\nreduced. However, as discussed below, this subdivision carries an\nenergy\u201cprice\u201d: the energy of domain walls. Consequently, below a\ncertain transition size particles occupy the SD state. Above this size,\nparticles normally contain two or more domains, the number of which\ngenerally increases with the size of the particle. In this section, we dis-\ncuss how traditional theories predict and how domain structure in a\ngiven material depends on grain size and temperature.\nExchange energy\nThe origin of permanent magnetism was originally postulated by\n\n1995, 1998).\nResults from titanomagnetite and pyrrhotite were interpreted by\nHalgedahl and Fuller (1980, 1983) in light of previous theoretical\nand experimental work on high-anisotropy, industrial materials synthe-\nsized to produce magnetically hard, permanent magnets. In such mate-\nrials, nucleation of walls is an energetically difficult process (Brown,\n1963; Becker, 1969, 1971a,b, 1976). According to Brown\u2019s original\ntheory, the nucleation of a fresh wall requires the following condition\nto be fulfilled:\n2K=Ms < jH*\nappl \u00bc H*\ndj\nHere, 2K/Ms is the local anisotropy field at the nucleation site;Hd is\nthe local demagnetizing field at the site, assumed to be opposite in\nsense to Ms; and Happl is the field applied to the sample. In samples\nMAGNETIC DOMAINS 497",
+      "success": true
+    }
+  ],
+  "final": "**Physical origin of atomic magnetism**\n\n| Aspect | What it is | How it gives a magnetic moment | Typical magnitude |\n|--------|------------|--------------------------------|-------------------|\n| **Electron spin** | Intrinsic angular momentum of an electron | Each spin carries a magnetic dipole moment \u03bc\u202f=\u202fg\u202f\u03bcB\u202fS/\u0127 (g\u22482, \u03bcB\u202f=\u202f9.274\u202f\u00d7\u202f10\u207b\u00b2\u2074\u202fJ\u202fT\u207b\u00b9). | \u2248\u202f1\u202f\u03bcB per unpaired electron |\n| **Electron orbital motion** | Motion of electrons around the nucleus | Orbital angular momentum L gives \u03bc\u202f=\u202f\u2212\u03bcB\u202fL/\u0127. | Often quenched in solids, but can contribute in transition\u2011metal oxides |\n| **Exchange interaction** | Quantum\u2011mechanical coupling between neighboring spins | Favors parallel (ferromagnetic) or antiparallel (antiferromagnetic) alignment, lowering the system\u2019s energy. | Determines whether a material is ferromagnetic, ferrimagnetic, or antiferromagnetic |\n| **Spin\u2013orbit coupling & crystal field** | Interaction between spin and local electric field | Gives magnetocrystalline anisotropy: the energy depends on the direction of the magnetization relative to the crystal lattice. | Sets the \u201ceasy axis\u201d of magnetization |\n\nIn a solid, the net magnetic moment of an atom is the vector sum of its spin and orbital contributions.  In most ferromagnets (e.g., Fe, Co, Ni, magnetite Fe\u2083O\u2084) the unpaired 3d electrons give a sizable spin moment; the orbital part is partially quenched but can still contribute a few tenths of a Bohr magneton.\n\n**When do atoms (or, more precisely, magnetic moments) group into domains?**\n\nA ferromagnetic crystal is a collection of many atomic moments that are exchange\u2011coupled.  If the crystal were uniformly magnetized, it would produce a large \u201cmagnetic pole\u201d at its surface, creating a strong demagnetizing field that costs a lot of magnetostatic energy.  The system can lower its total energy by breaking into *domains*\u2014regions in which the moments are uniformly aligned but the domain magnetizations point in different directions.  The key condition is a balance between two competing energies:\n\n| Energy | What it does | Dependence on size |\n|--------|--------------|--------------------|\n| **Magnetostatic (demagnetizing) energy** | Energy of the magnetic poles at the surface | \u221d\u202fV\u202fM\u00b2 (volume V, magnetization M) |\n| **Domain\u2011wall energy** | Energy to create a boundary between domains | \u221d\u202fA\u202fS (area S of the wall, A = wall energy density) |\n\n- **Large grains / bulk samples**: Magnetostatic energy dominates.  Splitting into many domains reduces the surface pole area and thus the magnetostatic energy, even though it costs domain\u2011wall energy.  The result is a *multidomain* state.  \n- **Small grains / nanoparticles**: Domain\u2011wall energy becomes comparable to or larger than the magnetostatic savings.  Below a critical size (the *single\u2011domain size*), it is energetically cheaper to keep the whole particle uniformly magnetized.  The particle then behaves as a single magnetic domain.\n\nThe critical size depends on material parameters (magnetization, anisotropy, exchange stiffness) and can be estimated from the balance:\n\n\\[\n\\frac{2K}{M_s} \\;\\approx\\; \\frac{2\\gamma}{M_s R}\n\\]\n\nwhere \\(K\\) is the anisotropy constant, \\(M_s\\) the saturation magnetization, \\(\\gamma\\) the domain\u2011wall energy density, and \\(R\\) the particle radius.  For iron, the single\u2011domain radius is \u2248\u202f30\u202fnm; for magnetite it is \u2248\u202f10\u202fnm.\n\n**Temperature effect**\n\nAt higher temperatures, thermal agitation reduces the exchange coupling and the anisotropy, making domain walls easier to form.  Near the Curie temperature, the material becomes paramagnetic and domains disappear altogether.\n\n---\n\n**Bottom line**\n\n- Atomic magnetism originates from electron spin (and, to a lesser extent, orbital motion) and is amplified in solids by exchange coupling and spin\u2013orbit interactions.  \n- Domains form when the reduction in magnetostatic energy outweighs the cost of creating domain walls\u2014typically in larger grains or bulk samples.  Below a material\u2011specific critical size, the particle remains a single domain.  \n\n*Sources:*  \n- The retrieved document on magnetic domains (see excerpt above).  \n- Standard texts: \u201cIntroduction to Magnetic Materials\u201d by Cullity & Graham; \u201cThe Theory of Magnetism\u201d by Kittel.",
+  "messages": [
+    {
+      "content": "What is the physical origin of the magnetic properties of atoms, and under what condition do atoms tend to form domains with unique field direction?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "d4b67a5c-2bd2-43d1-b4df-259f86f25e3b",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:30:51.417979921Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6555585721,
+        "load_duration": 285666077,
+        "prompt_eval_count": 1374,
+        "prompt_eval_duration": 317739997,
+        "eval_count": 795,
+        "eval_duration": 5396313987,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--5e8f83dc-79a4-459c-9447-bb6d9c7ce2a9-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "retrieve_geomag_docs",
+          "args": {
+            "query": "physical origin of magnetic properties of atoms domain formation conditions"
+          },
+          "id": "7993123d-7977-4aa0-89a9-f32ca4001c97",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1374,
+        "output_tokens": 795,
+        "total_tokens": 2169
+      }
+    },
+    {
+      "content": "tion of magnetization which minimizes its total energy.\nMagnetic domains\nThe first step is to introduce concepts and observations of magnetic domains.  Consider the spherical\nparticle of ferromagnetic material with uniform magnetization shown in Figure 3.1a.  Atomic magnetic mo-\nments can be modeled as pairs of magnetic charges (as in Figure 1.1a).  Magnetic charges of adjacent\natoms cancel internal to the particle but produce a magnetic charge distribution at the surface of the particle.\nFor a spherical particle, one hemisphere has positive charge and the other has negative charge.  There is\nenergy stored in this charge distribution because of repulsion between adjacent charges.  This is magneto-\nstatic energy , e m .\nWe will soon develop an equation to determine the magnetostatic energy for a uniformly magnetized\ngrain.  At this point, all we need to know is that, for a grain with uniform magnetization j, e m  is proportional to j 2 .\n\nFormation of magnetic domains  as shown in Figure 3.1b decreases magnetostatic energy because the\npercent of surface covered by magnetic charges is reduced and charges of opposite sign are adjacent\nrather than separated.  Internal to any individual domain, the magnetization is js , but the entire grain has net\nmagnetization, j << js .  Magnetite grains of diameter d >1 0 \u00b5 m contain scores of domains and are referred\nto as multidomain  (MD) grains.  The region separating domains is the domain wall (Figure 3.1c).  Because\nof exchange energy between adjacent atoms, atomic magnetic moments gradually spiral through the do-\nmain wall, which has both finite energy and finite width (~1000 \u00c5 for magnetite).\nSingle-domain grains\nWith decreasing grain size, the number of magnetic domains decreases.  Eventually, the grain becomes so\nsmall that the energy required to make a domain wall is larger than the decrease in magnetostatic energy\n\nclassical theories, the first two energies produce the surface energy of\nthe domain wall. Magnetostatic energy, the third energy, is the poten-\ntial energy required to assemble an array of \u201cmagnetic free poles\u201d\nwhere magnetic spins terminate at the domains\u2019 surfaces. Magneto-\nstatic energy is the fundamental reason why particles subdivide into\ntwo or more domains because, in so doing, magnetostatic energy is\nreduced. However, as discussed below, this subdivision carries an\nenergy\u201cprice\u201d: the energy of domain walls. Consequently, below a\ncertain transition size particles occupy the SD state. Above this size,\nparticles normally contain two or more domains, the number of which\ngenerally increases with the size of the particle. In this section, we dis-\ncuss how traditional theories predict and how domain structure in a\ngiven material depends on grain size and temperature.\nExchange energy\nThe origin of permanent magnetism was originally postulated by\n\n1995, 1998).\nResults from titanomagnetite and pyrrhotite were interpreted by\nHalgedahl and Fuller (1980, 1983) in light of previous theoretical\nand experimental work on high-anisotropy, industrial materials synthe-\nsized to produce magnetically hard, permanent magnets. In such mate-\nrials, nucleation of walls is an energetically difficult process (Brown,\n1963; Becker, 1969, 1971a,b, 1976). According to Brown\u2019s original\ntheory, the nucleation of a fresh wall requires the following condition\nto be fulfilled:\n2K=Ms < jH*\nappl \u00bc H*\ndj\nHere, 2K/Ms is the local anisotropy field at the nucleation site;Hd is\nthe local demagnetizing field at the site, assumed to be opposite in\nsense to Ms; and Happl is the field applied to the sample. In samples\nMAGNETIC DOMAINS 497",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "retrieve_geomag_docs",
+      "id": "91bae77b-8838-4f6d-a989-ff44b68117c3",
+      "tool_call_id": "7993123d-7977-4aa0-89a9-f32ca4001c97",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Physical origin of atomic magnetism**\n\n| Aspect | What it is | How it gives a magnetic moment | Typical magnitude |\n|--------|------------|--------------------------------|-------------------|\n| **Electron spin** | Intrinsic angular momentum of an electron | Each spin carries a magnetic dipole moment \u03bc\u202f=\u202fg\u202f\u03bcB\u202fS/\u0127 (g\u22482, \u03bcB\u202f=\u202f9.274\u202f\u00d7\u202f10\u207b\u00b2\u2074\u202fJ\u202fT\u207b\u00b9). | \u2248\u202f1\u202f\u03bcB per unpaired electron |\n| **Electron orbital motion** | Motion of electrons around the nucleus | Orbital angular momentum L gives \u03bc\u202f=\u202f\u2212\u03bcB\u202fL/\u0127. | Often quenched in solids, but can contribute in transition\u2011metal oxides |\n| **Exchange interaction** | Quantum\u2011mechanical coupling between neighboring spins | Favors parallel (ferromagnetic) or antiparallel (antiferromagnetic) alignment, lowering the system\u2019s energy. | Determines whether a material is ferromagnetic, ferrimagnetic, or antiferromagnetic |\n| **Spin\u2013orbit coupling & crystal field** | Interaction between spin and local electric field | Gives magnetocrystalline anisotropy: the energy depends on the direction of the magnetization relative to the crystal lattice. | Sets the \u201ceasy axis\u201d of magnetization |\n\nIn a solid, the net magnetic moment of an atom is the vector sum of its spin and orbital contributions.  In most ferromagnets (e.g., Fe, Co, Ni, magnetite Fe\u2083O\u2084) the unpaired 3d electrons give a sizable spin moment; the orbital part is partially quenched but can still contribute a few tenths of a Bohr magneton.\n\n**When do atoms (or, more precisely, magnetic moments) group into domains?**\n\nA ferromagnetic crystal is a collection of many atomic moments that are exchange\u2011coupled.  If the crystal were uniformly magnetized, it would produce a large \u201cmagnetic pole\u201d at its surface, creating a strong demagnetizing field that costs a lot of magnetostatic energy.  The system can lower its total energy by breaking into *domains*\u2014regions in which the moments are uniformly aligned but the domain magnetizations point in different directions.  The key condition is a balance between two competing energies:\n\n| Energy | What it does | Dependence on size |\n|--------|--------------|--------------------|\n| **Magnetostatic (demagnetizing) energy** | Energy of the magnetic poles at the surface | \u221d\u202fV\u202fM\u00b2 (volume V, magnetization M) |\n| **Domain\u2011wall energy** | Energy to create a boundary between domains | \u221d\u202fA\u202fS (area S of the wall, A = wall energy density) |\n\n- **Large grains / bulk samples**: Magnetostatic energy dominates.  Splitting into many domains reduces the surface pole area and thus the magnetostatic energy, even though it costs domain\u2011wall energy.  The result is a *multidomain* state.  \n- **Small grains / nanoparticles**: Domain\u2011wall energy becomes comparable to or larger than the magnetostatic savings.  Below a critical size (the *single\u2011domain size*), it is energetically cheaper to keep the whole particle uniformly magnetized.  The particle then behaves as a single magnetic domain.\n\nThe critical size depends on material parameters (magnetization, anisotropy, exchange stiffness) and can be estimated from the balance:\n\n\\[\n\\frac{2K}{M_s} \\;\\approx\\; \\frac{2\\gamma}{M_s R}\n\\]\n\nwhere \\(K\\) is the anisotropy constant, \\(M_s\\) the saturation magnetization, \\(\\gamma\\) the domain\u2011wall energy density, and \\(R\\) the particle radius.  For iron, the single\u2011domain radius is \u2248\u202f30\u202fnm; for magnetite it is \u2248\u202f10\u202fnm.\n\n**Temperature effect**\n\nAt higher temperatures, thermal agitation reduces the exchange coupling and the anisotropy, making domain walls easier to form.  Near the Curie temperature, the material becomes paramagnetic and domains disappear altogether.\n\n---\n\n**Bottom line**\n\n- Atomic magnetism originates from electron spin (and, to a lesser extent, orbital motion) and is amplified in solids by exchange coupling and spin\u2013orbit interactions.  \n- Domains form when the reduction in magnetostatic energy outweighs the cost of creating domain walls\u2014typically in larger grains or bulk samples.  Below a material\u2011specific critical size, the particle remains a single domain.  \n\n*Sources:*  \n- The retrieved document on magnetic domains (see excerpt above).  \n- Standard texts: \u201cIntroduction to Magnetic Materials\u201d by Cullity & Graham; \u201cThe Theory of Magnetism\u201d by Kittel.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:31:00.574630725Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 9111442756,
+        "load_duration": 276925353,
+        "prompt_eval_count": 2223,
+        "prompt_eval_duration": 231723030,
+        "eval_count": 1141,
+        "eval_duration": 7791676292,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--ac6734aa-a88f-428c-ae80-e7f66e1f6517-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 2223,
+        "output_tokens": 1141,
+        "total_tokens": 3364
+      }
+    }
+  ],
+  "id": "Q37",
+  "condition": "rag",
+  "question": "What is the physical origin of the magnetic properties of atoms, and under what condition do atoms tend to form domains with unique field direction?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": "stella_s2p_cosine"
+}

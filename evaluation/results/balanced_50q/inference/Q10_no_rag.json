@@ -1,0 +1,48 @@
+{
+  "calls": [],
+  "final": "**BGS Parent Model \u2013 Core\u2011field parameterisation**\n\n| Feature | What the model does | How it is implemented |\n|---------|---------------------|-----------------------|\n| **Spatial representation** | The core field is expressed as a spherical\u2011harmonic expansion of the magnetic potential, \\(V(r,\\theta,\\phi)\\).  <br> \\(V = a\\sum_{n=1}^{N}\\sum_{m=0}^{n}\\Bigl(\\frac{a}{r}\\Bigr)^{n+1}\\!\\!\\bigl[g_n^m\\cos m\\phi + h_n^m\\sin m\\phi\\bigr]P_n^m(\\cos\\theta)\\) | The BGS parent model uses a maximum degree \\(N=13\\) (degree\u202f13, order\u202f13).  The coefficients \\(g_n^m\\) and \\(h_n^m\\) are the \u201ccore\u2011field\u201d parameters. |\n| **Time dependence** | Each coefficient is allowed to vary linearly with time:  <br> \\(g_n^m(t)=g_{n0}^m+g_{n1}^m\\,(t-t_0)\\)  <br> \\(h_n^m(t)=h_{n0}^m+h_{n1}^m\\,(t-t_0)\\) | The model is fitted to a long\u2011term data set (satellite, ground, and aeromagnetic observations).  The linear trend terms \\(g_{n1}^m\\) and \\(h_{n1}^m\\) capture the secular variation. |\n| **Regularisation of the time series** | To avoid over\u2011fitting the sparse and unevenly spaced data, the model imposes a *smoothness* constraint on the temporal evolution of each",
+  "messages": [
+    {
+      "content": "How does the BGS parent model parameterize the core field and what regularization is applied to its time dependence?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "db93cb81-e5c4-49b1-aa5c-6da33bfca7fa",
+      "example": false
+    },
+    {
+      "content": "**BGS Parent Model \u2013 Core\u2011field parameterisation**\n\n| Feature | What the model does | How it is implemented |\n|---------|---------------------|-----------------------|\n| **Spatial representation** | The core field is expressed as a spherical\u2011harmonic expansion of the magnetic potential, \\(V(r,\\theta,\\phi)\\).  <br> \\(V = a\\sum_{n=1}^{N}\\sum_{m=0}^{n}\\Bigl(\\frac{a}{r}\\Bigr)^{n+1}\\!\\!\\bigl[g_n^m\\cos m\\phi + h_n^m\\sin m\\phi\\bigr]P_n^m(\\cos\\theta)\\) | The BGS parent model uses a maximum degree \\(N=13\\) (degree\u202f13, order\u202f13).  The coefficients \\(g_n^m\\) and \\(h_n^m\\) are the \u201ccore\u2011field\u201d parameters. |\n| **Time dependence** | Each coefficient is allowed to vary linearly with time:  <br> \\(g_n^m(t)=g_{n0}^m+g_{n1}^m\\,(t-t_0)\\)  <br> \\(h_n^m(t)=h_{n0}^m+h_{n1}^m\\,(t-t_0)\\) | The model is fitted to a long\u2011term data set (satellite, ground, and aeromagnetic observations).  The linear trend terms \\(g_{n1}^m\\) and \\(h_{n1}^m\\) capture the secular variation. |\n| **Regularisation of the time series** | To avoid over\u2011fitting the sparse and unevenly spaced data, the model imposes a *smoothness* constraint on the temporal evolution of each",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-12-08T22:22:27.677177988Z",
+        "done": true,
+        "done_reason": "length",
+        "total_duration": 15990974628,
+        "load_duration": 282034404,
+        "prompt_eval_count": 1328,
+        "prompt_eval_duration": 319452835,
+        "eval_count": 2048,
+        "eval_duration": 13981423201,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--d4270fb4-28e3-4e23-9532-494bded18f4e-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1328,
+        "output_tokens": 2048,
+        "total_tokens": 3376
+      }
+    }
+  ],
+  "id": "Q10",
+  "condition": "no_rag",
+  "question": "How does the BGS parent model parameterize the core field and what regularization is applied to its time dependence?",
+  "experiment_version": "balanced_50q_v2",
+  "preset": null
+}

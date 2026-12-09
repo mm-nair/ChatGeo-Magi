@@ -1,0 +1,110 @@
+{
+  "calls": [
+    {
+      "id": "03e254ff-0aef-49cf-8642-6d1eb876f740",
+      "name": "noaa_mag_api",
+      "args": {
+        "data_name": "xcomponent",
+        "location": "40,-105",
+        "start_time": "2026-01-01",
+        "end_time": "2026-01-01"
+      },
+      "output": "{\"component\": \"xcomponent\", \"units\": \"nanoTesla (nT)\", \"reported_units\": \"nanoTesla (nT)\", \"values\": [{\"date\": 2026, \"value\": 20588.6, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.37, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 40.0, \"longitude\": -105.0, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "success": true
+    }
+  ],
+  "final": "**North (X) component of the Earth\u2019s magnetic field at 40\u202f\u00b0\u202fN,\u202f105\u202f\u00b0\u202fW in 2026**\n\n| Date | Latitude | Longitude | North component (X) |\n|------|----------|-----------|---------------------|\n| 2026\u201101\u201101 | 40.0\u202f\u00b0\u202fN | 105.0\u202f\u00b0\u202fW | **20\u202f588.6\u202fnT** |\n\n*Units:* nanoTesla (nT)  \n*Model:* WMM\u20112025 (World Magnetic Model, 2025\u20112029)  \n*Source:* NOAA National Centers for Environmental Information (NGDC) \u2013 IGRF/WMM calculator.  \n\n**Interpretation**\n\n- The X\u2011component represents the magnetic field\u2019s northward component in the Earth\u2011fixed geographic coordinate system.  \n- A positive value indicates a field pointing toward geographic north.  \n- For navigation or compass correction, this value is used together with the Y\u2011component (eastward) and Z\u2011component (vertical) to compute declination, inclination, and total intensity.  \n\n**Citations**\n\n- NOAA NGDC, \u201cIGRF/WMM Calculator,\u201d 2026\u201101\u201101, latitude\u202f40\u202fN, longitude\u202f105\u202fW, WMM\u20112025 model. (Data retrieved via the `noaa_mag_api` tool.)",
+  "messages": [
+    {
+      "content": "Give the north component at 40,-105 in 2026.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "814b8dae-5345-4f9c-97c5-bc1c1ba6426f",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:53:04.396927973Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2048017483,
+        "load_duration": 282607822,
+        "prompt_eval_count": 1258,
+        "prompt_eval_duration": 30187062,
+        "eval_count": 233,
+        "eval_duration": 1565757289,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--2c529f8b-a3a7-426a-ae53-10219c70e493-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "noaa_mag_api",
+          "args": {
+            "data_name": "xcomponent",
+            "location": "40,-105",
+            "start_time": "2026-01-01",
+            "end_time": "2026-01-01"
+          },
+          "id": "03e254ff-0aef-49cf-8642-6d1eb876f740",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1258,
+        "output_tokens": 233,
+        "total_tokens": 1491
+      }
+    },
+    {
+      "content": "{\"component\": \"xcomponent\", \"units\": \"nanoTesla (nT)\", \"reported_units\": \"nanoTesla (nT)\", \"values\": [{\"date\": 2026, \"value\": 20588.6, \"model\": \"WMM-2025\", \"uncertainty_metadata\": {\"totalintensity_uncertainty\": 138, \"horintensity_uncertainty\": 133, \"ycomponent_uncertainty\": 89, \"inclination_uncertainty\": 0.2, \"declination_uncertainty\": 0.37, \"xcomponent_uncertainty\": 137, \"zcomponent_uncertainty\": 141}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"WMM\", \"returned_model\": \"WMM-2025\", \"returned_model_metadata\": {\"model\": \"WMM-2025\"}, \"policy_validity\": [\"2025-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"see row-level uncertainty metadata\", \"requested_start\": \"2026-01-01\", \"requested_end\": \"2026-01-01\", \"latitude\": 40.0, \"longitude\": -105.0, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {\"totalintensity_uncertainty\": \"nanoTesla (nT)\", \"declination_uncertainty\": \"degrees\", \"horintensity_uncertainty\": \"nanoTesla (nT)\", \"xcomponent_uncertainty\": \"nanoTesla (nT)\", \"ycomponent_uncertainty\": \"nanoTesla (nT)\", \"inclination_uncertainty\": \"degrees\", \"zcomponent_uncertainty\": \"nanoTesla (nT)\"}}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "noaa_mag_api",
+      "id": "81d32ccc-85ef-402c-b46c-b31459c5a166",
+      "tool_call_id": "03e254ff-0aef-49cf-8642-6d1eb876f740",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**North (X) component of the Earth\u2019s magnetic field at 40\u202f\u00b0\u202fN,\u202f105\u202f\u00b0\u202fW in 2026**\n\n| Date | Latitude | Longitude | North component (X) |\n|------|----------|-----------|---------------------|\n| 2026\u201101\u201101 | 40.0\u202f\u00b0\u202fN | 105.0\u202f\u00b0\u202fW | **20\u202f588.6\u202fnT** |\n\n*Units:* nanoTesla (nT)  \n*Model:* WMM\u20112025 (World Magnetic Model, 2025\u20112029)  \n*Source:* NOAA National Centers for Environmental Information (NGDC) \u2013 IGRF/WMM calculator.  \n\n**Interpretation**\n\n- The X\u2011component represents the magnetic field\u2019s northward component in the Earth\u2011fixed geographic coordinate system.  \n- A positive value indicates a field pointing toward geographic north.  \n- For navigation or compass correction, this value is used together with the Y\u2011component (eastward) and Z\u2011component (vertical) to compute declination, inclination, and total intensity.  \n\n**Citations**\n\n- NOAA NGDC, \u201cIGRF/WMM Calculator,\u201d 2026\u201101\u201101, latitude\u202f40\u202fN, longitude\u202f105\u202fW, WMM\u20112025 model. (Data retrieved via the `noaa_mag_api` tool.)",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:53:07.490628259Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3039015688,
+        "load_duration": 283403364,
+        "prompt_eval_count": 1790,
+        "prompt_eval_duration": 161507030,
+        "eval_count": 345,
+        "eval_duration": 2329895606,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--e3513920-b248-4390-a986-925acc4a7e49-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1790,
+        "output_tokens": 345,
+        "total_tokens": 2135
+      }
+    }
+  ],
+  "id": "T10",
+  "condition": "tools_only",
+  "question": "Give the north component at 40,-105 in 2026."
+}

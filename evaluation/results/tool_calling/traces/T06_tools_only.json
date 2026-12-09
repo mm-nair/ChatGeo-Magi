@@ -1,0 +1,110 @@
+{
+  "calls": [
+    {
+      "id": "6d97c941-843a-4fc7-a492-08e7414f3f36",
+      "name": "noaa_mag_api",
+      "args": {
+        "data_name": "inclination",
+        "location": "-33.9,151.2",
+        "start_time": "2024-02-29",
+        "end_time": "2024-02-29"
+      },
+      "output": "{\"component\": \"inclination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2024.1612, \"value\": -64.39969, \"model\": \"DGRF2020\", \"uncertainty_metadata\": {}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"IGRF\", \"returned_model\": \"DGRF2020\", \"returned_model_metadata\": {\"model\": \"DGRF2020\"}, \"policy_validity\": [\"1900-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"not supplied; no uncertainty inferred\", \"requested_start\": \"2024-02-29\", \"requested_end\": \"2024-02-29\", \"latitude\": -33.9, \"longitude\": 151.2, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {}}",
+      "success": true
+    }
+  ],
+  "final": "**Magnetic inclination at\u202f\u201333.9\u202f\u00b0,\u202f151.2\u202f\u00b0 on\u202f2024\u201102\u201129**\n\n| Date | Latitude | Longitude | Inclination |\n|------|----------|-----------|-------------|\n| 2024\u201102\u201129 | \u201333.9\u202f\u00b0\u202fS | 151.2\u202f\u00b0\u202fE | **\u201364.40\u202f\u00b0** |\n\n- **Units:** degrees (positive downwards, i.e., into the Earth).  \n- **Coordinate system:** WGS\u202f84 geographic coordinates (geodetic latitude/longitude).  \n- **Model:** DGRF\u202f2020 (the latest IGRF\u2011derived model available for that date).  \n- **Source:** NOAA National Centers for Environmental Information (NCEI) \u2013 IGRF/WMM calculator.  \n\n**Interpretation**\n\n- A negative inclination of \u201364.4\u202f\u00b0 means the magnetic field vector points **downward** into the Earth at this location.  \n- For navigation, the magnetic inclination is used in determining the magnetic dip angle for compass corrections and in calculating the magnetic field\u2019s vertical component.\n\nIf you need the inclination for a different date or location, let me know!",
+  "messages": [
+    {
+      "content": "Give inclination at -33.9,151.2 on 2024-02-29.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "5563116d-df51-45be-b920-e2b3ae7d88dd",
+      "example": false
+    },
+    {
+      "content": "",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:32.567255378Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1337499826,
+        "load_duration": 280202285,
+        "prompt_eval_count": 1264,
+        "prompt_eval_duration": 33727215,
+        "eval_count": 135,
+        "eval_duration": 914843350,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--49340691-952b-4f31-85d4-81c4b7fba257-0",
+      "example": false,
+      "tool_calls": [
+        {
+          "name": "noaa_mag_api",
+          "args": {
+            "data_name": "inclination",
+            "location": "-33.9,151.2",
+            "start_time": "2024-02-29",
+            "end_time": "2024-02-29"
+          },
+          "id": "6d97c941-843a-4fc7-a492-08e7414f3f36",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1264,
+        "output_tokens": 135,
+        "total_tokens": 1399
+      }
+    },
+    {
+      "content": "{\"component\": \"inclination\", \"units\": \"degrees\", \"reported_units\": \"degrees\", \"values\": [{\"date\": 2024.1612, \"value\": -64.39969, \"model\": \"DGRF2020\", \"uncertainty_metadata\": {}}], \"provenance\": {\"source\": \"https://www.ngdc.noaa.gov/geomag/calculators/help/igrfwmmHelp.html\", \"requested_model\": \"IGRF\", \"returned_model\": \"DGRF2020\", \"returned_model_metadata\": {\"model\": \"DGRF2020\"}, \"policy_validity\": [\"1900-01-01\", \"2029-12-31\"], \"calculator_version\": \"1.2.1\", \"epoch\": \"not supplied\", \"uncertainty\": \"not supplied; no uncertainty inferred\", \"requested_start\": \"2024-02-29\", \"requested_end\": \"2024-02-29\", \"latitude\": -33.9, \"longitude\": 151.2, \"elevation_km\": 0, \"elevation_reference\": \"MSL\", \"interpretation\": \"Model estimates, not observations. IGRF 2025 onward and WMM are predictive. Requested family does not establish the server model version.\", \"calculator_url\": \"https://www.ngdc.noaa.gov/geomag-web/calculators/calculateIgrfwmm\"}, \"uncertainty_units\": {}}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "noaa_mag_api",
+      "id": "d2dc6bfb-77ca-43aa-a7f5-94b51f46e987",
+      "tool_call_id": "6d97c941-843a-4fc7-a492-08e7414f3f36",
+      "artifact": null,
+      "status": "success"
+    },
+    {
+      "content": "**Magnetic inclination at\u202f\u201333.9\u202f\u00b0,\u202f151.2\u202f\u00b0 on\u202f2024\u201102\u201129**\n\n| Date | Latitude | Longitude | Inclination |\n|------|----------|-----------|-------------|\n| 2024\u201102\u201129 | \u201333.9\u202f\u00b0\u202fS | 151.2\u202f\u00b0\u202fE | **\u201364.40\u202f\u00b0** |\n\n- **Units:** degrees (positive downwards, i.e., into the Earth).  \n- **Coordinate system:** WGS\u202f84 geographic coordinates (geodetic latitude/longitude).  \n- **Model:** DGRF\u202f2020 (the latest IGRF\u2011derived model available for that date).  \n- **Source:** NOAA National Centers for Environmental Information (NCEI) \u2013 IGRF/WMM calculator.  \n\n**Interpretation**\n\n- A negative inclination of \u201364.4\u202f\u00b0 means the magnetic field vector points **downward** into the Earth at this location.  \n- For navigation, the magnetic inclination is used in determining the magnetic dip angle for compass corrections and in calculating the magnetic field\u2019s vertical component.\n\nIf you need the inclination for a different date or location, let me know!",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "gpt-oss:20b",
+        "created_at": "2026-11-15T23:52:35.1713706Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2478310485,
+        "load_duration": 275695461,
+        "prompt_eval_count": 1632,
+        "prompt_eval_duration": 108248394,
+        "eval_count": 278,
+        "eval_duration": 1876852221,
+        "model_name": "gpt-oss:20b"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "run--b6f409fd-e149-4bfd-ae62-3e6628cb252b-0",
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1632,
+        "output_tokens": 278,
+        "total_tokens": 1910
+      }
+    }
+  ],
+  "id": "T06",
+  "condition": "tools_only",
+  "question": "Give inclination at -33.9,151.2 on 2024-02-29."
+}

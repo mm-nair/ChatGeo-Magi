@@ -18,7 +18,7 @@ numpy
 pillow
 python-dateutil
 
-streamlit
+streamlit[auth]>=1.46
 tqdm
 ipython
 python-dotenv
