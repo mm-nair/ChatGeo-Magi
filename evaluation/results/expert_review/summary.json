@@ -1,0 +1,35 @@
+{
+  "methodology": {
+    "question_pairs": 50,
+    "expert_score_divisor": 10,
+    "paired_difference": "rag minus no_rag",
+    "bootstrap_unit": "question pair",
+    "bootstrap_seed": 20261115,
+    "bootstrap_resamples": 100000,
+    "bootstrap_percentiles": [
+      2.5,
+      97.5
+    ],
+    "includes_empty_responses": true
+  },
+  "expert": {
+    "no_rag_mean": 0.554,
+    "rag_mean": 0.762,
+    "mean_diff": 0.208,
+    "ci95_low": 0.116,
+    "ci95_high": 0.304,
+    "improved_count": 32,
+    "unchanged_count": 8,
+    "worsened_count": 10
+  },
+  "gpt-4o-mini": {
+    "no_rag_mean": 0.682,
+    "rag_mean": 0.836,
+    "mean_diff": 0.154,
+    "ci95_low": 0.058,
+    "ci95_high": 0.256,
+    "improved_count": 25,
+    "unchanged_count": 13,
+    "worsened_count": 12
+  }
+}

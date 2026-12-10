@@ -44,6 +44,7 @@ This folder holds the data, scripts and results for the evaluation in the revise
 - **Judge:** GPT-4o-mini (`gpt-4o-mini-2024-07-18`) scored each response 0–10 against the reference answer, using the rubric and five calibration cases in [`openai_reference_judge.py`](openai_reference_judge.py).
 - **Scores:** normalized to 0–1. Empty responses score 0.
 - **Confidence intervals:** percentile bootstraps over question pairs, 100,000 resamples, seed 20261115 ([`benchmark_metrics.py`](benchmark_metrics.py)).
+- A geomagnetism expert independently scored all 100 model responses.
 
 **Tool calling.**
 - **Run:** same model and settings, with calculator and plotting tools only.
@@ -64,6 +65,8 @@ This folder holds the data, scripts and results for the evaluation in the revise
 | `results/balanced_50q/retrieval/` | Per-question top-4 retrieval traces and metrics |
 | `results/balanced_50q/inference/` | All 100 traces (messages, tool calls, final answers, model metadata), the judge inputs, and run metadata with package versions and source hashes |
 | `results/balanced_50q/judge/` | Raw judge scores and reasons for all 100 responses, calibration results, and judge metadata |
+| [`results/expert_review/scores.csv`](results/expert_review/scores.csv) | Independent expert scores |
+| [`score_expert_review.py`](score_expert_review.py) | Reproduces expert evaluation statistics from the saved scores |
 | `results/balanced_50q/index/` | Metadata of the Chroma index used (configuration hash, document hashes, chunk count, dimension) |
 | `results/balanced_50q/run_pipeline.sh` | The exact commands executed on the evaluation VM |
 | `results/tool_calling/` | The 20 raw tool-calling traces with run metadata and generated plots, and the raw NOAA reference responses |
@@ -96,6 +99,8 @@ What to expect:
 - **RAG statistics.** The judge script rebuilds them from the saved scores, and the `diff` loop should print nothing. The script reads per-question retrieval hits from `--results-dir`, which is why that file is copied first.
 - **Token-limited pairs.** The 11-pair result is not written by any script. It excludes pairs where either trace's last model message has `done_reason` `length`.
 - **Tool metrics.** The re-scored `tool_summary.json` matches `results/tool_summary.json` except for the manually added `invalid_request_handling` block.
+
+Reproduce the expert evaluation statistics with `nix develop --command python evaluation/score_expert_review.py`.
 
 ### Regenerate the publication figures
 
