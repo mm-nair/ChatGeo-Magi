@@ -1,6 +1,6 @@
 # ChatGeo-Magi
 
-<a href="https://doi.org/10.5281/zenodo.21535623"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.21535623.svg" alt="DOI"></a>
+<a href="https://doi.org/10.5281/zenodo.25169997"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25169997.svg" alt="DOI"></a>
 
 ChatGeo-Magi is an AI agent for natural-language access to NOAA/CIRES geomagnetic data, models, and resources. It combines RAG with structured tool calling to answer questions, run API calculations, and generate visualizations. This repository contains the agentic and two-LLM implementations, the evaluation, and the testing website.
 
